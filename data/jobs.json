@@ -1,7 +1,227 @@
 {
-  "run_at": "2026-11-27T19:02:24Z",
-  "count": 69,
+  "run_at": "2026-11-28T17:37:32Z",
+  "count": 74,
   "jobs": {
+    "simplify:hirehawk:f41572e6-04cd-4d41-9f8e-e95b73b9724b": {
+      "company": "HireHawk",
+      "company_size": null,
+      "first_seen": "2026-11-28",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-11-27T23:03:49Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Associate Software Engineer",
+      "uid": "simplify:hirehawk:f41572e6-04cd-4d41-9f8e-e95b73b9724b",
+      "url": "https://apply.workable.com/hirehawk/j/E300AE4F78/apply"
+    },
+    "simplify:humana:43df0106-07f1-4fd6-91d2-4ef65de3c5f6": {
+      "company": "Humana",
+      "company_size": null,
+      "first_seen": "2026-11-28",
+      "locations": [
+        "Louisville, KY",
+        "Nashville, TN",
+        "Tampa, FL",
+        "Dallas, TX"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's",
+          "Master's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-11-25T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Big Data Software Engineer",
+      "uid": "simplify:humana:43df0106-07f1-4fd6-91d2-4ef65de3c5f6",
+      "url": "https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Louisville-KY/Big-Data-Software-Engineer_R-436474"
+    },
+    "simplify:globalfoundries:41fdc6bf-66b0-47b4-930d-c43bb5409259": {
+      "company": "GlobalFoundries",
+      "company_size": null,
+      "first_seen": "2026-11-28",
+      "locations": [
+        "Austin, TX"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-11-23T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Analyst New Grad - Data Systems and Automation",
+      "uid": "simplify:globalfoundries:41fdc6bf-66b0-47b4-930d-c43bb5409259",
+      "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Analyst--Data-Systems-and-Automation--2027-New-College-Graduate--_JR-2604458"
+    },
+    "simplify:hewlett-packard-enterprise:04b42b31-fcfb-44ab-b30e-2c963528e7ad": {
+      "company": "Hewlett Packard Enterprise",
+      "company_size": null,
+      "first_seen": "2026-11-28",
+      "locations": [
+        "Spring, TX"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's",
+          "Master's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-11-22T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "AI Automation Engineer Graduate",
+      "uid": "simplify:hewlett-packard-enterprise:04b42b31-fcfb-44ab-b30e-2c963528e7ad",
+      "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Spring-Texas-United-States-of-America/AI-Automation-Engineer-Graduate_1213068"
+    },
+    "simplify:hewlett-packard-enterprise:3cb57587-6165-46e6-a74b-7f7c4db8c584": {
+      "company": "Hewlett Packard Enterprise",
+      "company_size": null,
+      "first_seen": "2026-11-28",
+      "locations": [
+        "Spring, TX",
+        "Chippewa Falls, WI",
+        "Fort Collins, CO"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's",
+          "Master's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-11-22T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Embedded Software Developer",
+      "uid": "simplify:hewlett-packard-enterprise:3cb57587-6165-46e6-a74b-7f7c4db8c584",
+      "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679"
+    },
+    "simplify:hewlett-packard-enterprise:5c352266-e6af-44a1-953e-796a7198b064": {
+      "company": "Hewlett Packard Enterprise",
+      "company_size": null,
+      "first_seen": "2026-11-28",
+      "locations": [
+        "Spring, TX"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's",
+          "Master's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-11-22T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "AI Automation Engineer Graduate",
+      "uid": "simplify:hewlett-packard-enterprise:5c352266-e6af-44a1-953e-796a7198b064",
+      "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/AI-Automation-Engineer-Graduate_1213068-1"
+    },
+    "simplify:hewlett-packard-enterprise:acc4ff9a-885b-4a5a-b793-68fd6cd9898c": {
+      "company": "Hewlett Packard Enterprise",
+      "company_size": null,
+      "first_seen": "2026-11-28",
+      "locations": [
+        "Spring, TX",
+        "Chippewa Falls, WI",
+        "Fort Collins, CO"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's",
+          "Master's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-11-22T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Embedded Software Developer",
+      "uid": "simplify:hewlett-packard-enterprise:acc4ff9a-885b-4a5a-b793-68fd6cd9898c",
+      "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679-2"
+    },
+    "simplify:guidehouse:cddc911e-416a-48bd-908b-05206f85f234": {
+      "company": "Guidehouse",
+      "company_size": null,
+      "first_seen": "2026-11-28",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-11-20T00:00:00Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Data Analyst - Dashboard Developer",
+      "uid": "simplify:guidehouse:cddc911e-416a-48bd-908b-05206f85f234",
+      "url": "https://guidehouse.wd1.myworkdayjobs.com/external/job/US---Remote-Any-location/Data-Analyst--Dashboard-Developer-_46807"
+    },
     "simplify:toyota:0c96f624-8843-4aa7-818e-5d2f023f18fd": {
       "company": "Toyota",
       "company_size": null,
@@ -1215,58 +1435,6 @@
       "uid": "simplify:multi-media:12e1fe90-2686-45e5-a2cb-28ea043f4489",
       "url": "https://apply.workable.com/multimediallc/j/24DBCDDF27/apply#jobs"
     },
-    "simplify:kyndryl:c2d2ad15-8c15-41f3-a588-da205f5d342a": {
-      "company": "Kyndryl",
-      "company_size": null,
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Frisco, TX"
-      ],
-      "meta": {
-        "category": "AI/ML/Data",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-09T23:27:25Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "Early Career Consult Program - Associate Data Engineer",
-      "uid": "simplify:kyndryl:c2d2ad15-8c15-41f3-a588-da205f5d342a",
-      "url": "https://kyndryl.wd5.myworkdayjobs.com/en-US/KyndrylProfessionalCareers/job/Dallas-USDALFRI-Frisco-AI-HUB/Data-Engineer_R-66870"
-    },
-    "simplify:kyndryl:7e76f4ab-d701-446b-b1ee-ec844bfc91eb": {
-      "company": "Kyndryl",
-      "company_size": null,
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Frisco, TX"
-      ],
-      "meta": {
-        "category": "AI/ML/Data",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-09T23:15:24Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "Associate Data Engineer",
-      "uid": "simplify:kyndryl:7e76f4ab-d701-446b-b1ee-ec844bfc91eb",
-      "url": "https://kyndryl.wd5.myworkdayjobs.com/KyndrylEarlyCareers/job/Dallas-USDALFRI-Frisco-AI-HUB/Data-Engineer_R-66870-1"
-    },
     "simplify:d-r-horton:102184b9-d71f-4afa-8f8e-48699a21e735": {
       "company": "D.R. Horton",
       "company_size": null,
@@ -1732,9 +1900,6 @@
         "Dallas, TX"
       ],
       "meta": {
-        "alt_uids": [
-          "simplify:isembard:db2e73d9-53a4-44ad-8d27-d8c6bc00acd8"
-        ],
         "feed": "ashby:isembard",
         "workplace_type": "OnSite"
       },
@@ -1743,40 +1908,11 @@
       "source": "ashby",
       "tags": [
         "loc-acceptable",
-        "simplify",
         "watchlist"
       ],
       "title": "Forward Deployed Engineer",
       "uid": "ashby:isembard:c676e261-3792-4564-96f7-934a696fc104",
       "url": "https://jobs.ashbyhq.com/isembard/c676e261-3792-4564-96f7-934a696fc104"
-    },
-    "simplify:amd:0727f717-7671-410b-a2ce-72856c4f8adb": {
-      "company": "AMD",
-      "company_size": null,
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Austin, TX",
-        "San Jose, CA"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's",
-          "Master's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-10-28T18:06:00Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "Distributed Systems Software Engineer - Collectives",
-      "uid": "simplify:amd:0727f717-7671-410b-a2ce-72856c4f8adb",
-      "url": "https://careers.amd.com/jobs/93894?icims=1"
     }
   }
 }

@@ -1,14 +1,14 @@
 {
-  "run_at": "2026-11-27T19:02:24Z",
-  "run_date": "2026-11-27",
+  "run_at": "2026-11-28T17:37:32Z",
+  "run_date": "2026-11-28",
   "bootstrap": false,
-  "runtime_seconds": 1.1,
+  "runtime_seconds": 1.0,
   "totals": {
     "feeds": 27,
     "errored": 0,
-    "matching": 69,
-    "new": 2,
-    "reported_new": 2
+    "matching": 74,
+    "new": 8,
+    "reported_new": 8
   },
   "errored_feeds": [],
   "failed": false,
@@ -40,7 +40,7 @@
     "ashby:fluidstack": {
       "source": "ashby",
       "company": "Fluidstack",
-      "fetched": 247,
+      "fetched": 246,
       "kept": 2,
       "new": 0,
       "error": null
@@ -184,7 +184,7 @@
     "greenhouse:spacex": {
       "source": "greenhouse",
       "company": "SpaceX",
-      "fetched": 2890,
+      "fetched": 2891,
       "kept": 0,
       "new": 0,
       "error": null
@@ -224,9 +224,9 @@
     "simplify": {
       "source": "simplify",
       "company": null,
-      "fetched": 18345,
-      "kept": 56,
-      "new": 2,
+      "fetched": 18410,
+      "kept": 60,
+      "new": 8,
       "error": null
     }
   }
