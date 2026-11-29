@@ -1,14 +1,14 @@
 {
-  "run_at": "2026-11-28T17:37:32Z",
-  "run_date": "2026-11-28",
+  "run_at": "2026-11-29T17:56:30Z",
+  "run_date": "2026-11-29",
   "bootstrap": false,
   "runtime_seconds": 1.0,
   "totals": {
     "feeds": 27,
     "errored": 0,
-    "matching": 74,
-    "new": 8,
-    "reported_new": 8
+    "matching": 69,
+    "new": 0,
+    "reported_new": 0
   },
   "errored_feeds": [],
   "failed": false,
@@ -57,7 +57,7 @@
       "source": "ashby",
       "company": "Isembard",
       "fetched": 51,
-      "kept": 1,
+      "kept": 0,
       "new": 0,
       "error": null
     },
@@ -89,7 +89,7 @@
       "source": "ashby",
       "company": "Saronic",
       "fetched": 312,
-      "kept": 2,
+      "kept": 1,
       "new": 0,
       "error": null
     },
@@ -192,7 +192,7 @@
     "greenhouse:torcrobotics": {
       "source": "greenhouse",
       "company": "Torc Robotics",
-      "fetched": 50,
+      "fetched": 49,
       "kept": 1,
       "new": 0,
       "error": null
@@ -224,9 +224,9 @@
     "simplify": {
       "source": "simplify",
       "company": null,
-      "fetched": 18410,
-      "kept": 60,
-      "new": 8,
+      "fetched": 18326,
+      "kept": 57,
+      "new": 0,
       "error": null
     }
   }

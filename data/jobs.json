@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-11-28T17:37:32Z",
-  "count": 74,
+  "run_at": "2026-11-29T17:56:30Z",
+  "count": 69,
   "jobs": {
     "simplify:hirehawk:f41572e6-04cd-4d41-9f8e-e95b73b9724b": {
       "company": "HireHawk",
@@ -1791,128 +1791,6 @@
       "title": "Junior Software Engineer",
       "uid": "simplify:bodyspec:f7888bad-462c-451b-a9e7-6c7506eea223",
       "url": "https://bodyspec.applytojob.com/apply/YsrsS9yEg7/Junior-Developer"
-    },
-    "simplify:neurohire-ai:c43fb91d-ea1e-4f4a-8ad9-b288107149ff": {
-      "company": "neurohire.ai",
-      "company_size": null,
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "AI/ML/Data",
-        "degrees": [
-          "Master's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-10-29T22:47:17Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Business Data Analyst",
-      "uid": "simplify:neurohire-ai:c43fb91d-ea1e-4f4a-8ad9-b288107149ff",
-      "url": "https://apply.workable.com/neurohire-dot-a-i/j/DE75CD20B8/apply"
-    },
-    "simplify:neurohire-ai:e9a3bdc4-ee68-432d-a3e3-c7172f37b90b": {
-      "company": "neurohire.ai",
-      "company_size": null,
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "AI/ML/Data",
-        "degrees": [
-          "Master's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-10-29T22:47:16Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Business Data Analyst",
-      "uid": "simplify:neurohire-ai:e9a3bdc4-ee68-432d-a3e3-c7172f37b90b",
-      "url": "https://apply.workable.com/neurohire-dot-a-i/j/516C3CF516/apply"
-    },
-    "simplify:utilisave:3708ca93-5d5b-4e4a-b5a7-24888d41515e": {
-      "company": "UtiliSave",
-      "company_size": null,
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "AI/ML/Data",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-10-29T22:24:39Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Forensic Regulatory Data Analyst",
-      "uid": "simplify:utilisave:3708ca93-5d5b-4e4a-b5a7-24888d41515e",
-      "url": "https://apply.workable.com/utilisave-llc-1/j/9ED27658CC/apply"
-    },
-    "ashby:saronic:96c1f534-bd49-481c-88c5-85d344b20c82": {
-      "company": "Saronic",
-      "company_size": "M",
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Austin, TX"
-      ],
-      "meta": {
-        "feed": "ashby:saronic",
-        "workplace_type": "OnSite"
-      },
-      "posted_at": "2026-10-29T19:45:18Z",
-      "remote": false,
-      "source": "ashby",
-      "tags": [
-        "loc-acceptable",
-        "watchlist"
-      ],
-      "title": "Forward Deployed Build Engineer",
-      "uid": "ashby:saronic:96c1f534-bd49-481c-88c5-85d344b20c82",
-      "url": "https://jobs.ashbyhq.com/saronic/96c1f534-bd49-481c-88c5-85d344b20c82"
-    },
-    "ashby:isembard:c676e261-3792-4564-96f7-934a696fc104": {
-      "company": "Isembard",
-      "company_size": "S",
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Dallas, TX"
-      ],
-      "meta": {
-        "feed": "ashby:isembard",
-        "workplace_type": "OnSite"
-      },
-      "posted_at": "2026-10-29T14:55:57Z",
-      "remote": false,
-      "source": "ashby",
-      "tags": [
-        "loc-acceptable",
-        "watchlist"
-      ],
-      "title": "Forward Deployed Engineer",
-      "uid": "ashby:isembard:c676e261-3792-4564-96f7-934a696fc104",
-      "url": "https://jobs.ashbyhq.com/isembard/c676e261-3792-4564-96f7-934a696fc104"
     }
   }
 }
