@@ -1,50 +1,163 @@
 {
-  "run_at": "2026-11-30T22:40:56Z",
-  "count": 2,
+  "run_at": "2026-12-02T07:01:05Z",
+  "count": 6,
   "jobs": [
     {
-      "company": "SpaceX",
-      "company_size": "L",
-      "first_seen": "2026-11-30",
+      "company": "Affirm",
+      "company_size": "M",
+      "first_seen": "2026-12-02",
       "locations": [
-        "Remote, United States"
+        "Remote US"
       ],
       "meta": {
-        "feed": "greenhouse:spacex",
+        "alt_uids": [
+          "simplify:affirm:8ff01746-c1e3-4a0d-9864-652fd913adc7"
+        ],
+        "feed": "greenhouse:affirm",
         "posted_at_field": "first_published"
       },
-      "posted_at": "2026-11-30T04:08:18Z",
+      "posted_at": "2026-12-02T01:53:33Z",
       "remote": true,
       "source": "greenhouse",
       "tags": [
         "loc-preferred",
+        "simplify",
         "watchlist"
       ],
-      "title": "Forward Deployed Engineer",
-      "uid": "greenhouse:spacex:8953004002",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8953004002?gh_jid=8953004002"
+      "title": "Software Engineer I, Fullstack (Disputes Platform)",
+      "uid": "greenhouse:affirm:8221921003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003"
     },
     {
-      "company": "SpaceX",
-      "company_size": "L",
-      "first_seen": "2026-11-30",
+      "company": "Eide Bailly",
+      "company_size": null,
+      "first_seen": "2026-12-02",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-11-30T00:00:00Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "AI Engineer",
+      "uid": "simplify:eide-bailly:8031cb65-408a-4978-abf9-b86f85d503d9",
+      "url": "https://eb-eidebailly.icims.com/jobs/10092/job?mobile=true&needsRedirect=false"
+    },
+    {
+      "company": "NVIDIA",
+      "company_size": null,
+      "first_seen": "2026-12-02",
+      "locations": [
+        "Remote in USA",
+        "United States"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [
+          "Master's",
+          "PhD"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-11-30T00:00:00Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Deep Learning Software Engineer New Grad - Inference and Model Optimization",
+      "uid": "simplify:nvidia:bd8218bc-d8fc-4228-9db2-0e017f743011",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928"
+    },
+    {
+      "company": "UMB",
+      "company_size": null,
+      "first_seen": "2026-12-02",
+      "locations": [
+        "Remote in USA",
+        "Kansas City, MO"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-11-30T00:00:00Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Fraud Data Strategy Analyst",
+      "uid": "simplify:umb:e703d9b9-a3de-4b3b-a0b2-f8bf811c4cf9",
+      "url": "https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Fraud-Data-Strategy-Analyst_R-9760"
+    },
+    {
+      "company": "PowerSchool Group",
+      "company_size": null,
+      "first_seen": "2026-12-02",
+      "locations": [
+        "Plano, TX"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-01T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Associate Software Engineer",
+      "uid": "simplify:powerschool-group:d062290a-e9c2-4f17-86d9-cb19e959476e",
+      "url": "https://careers-powerschool.icims.com/jobs/53182/job?mobile=true&needsRedirect=false"
+    },
+    {
+      "company": "Sante",
+      "company_size": null,
+      "first_seen": "2026-12-02",
       "locations": [
         "Austin, TX"
       ],
       "meta": {
-        "feed": "greenhouse:spacex",
-        "posted_at_field": "first_published"
+        "category": "Software",
+        "degrees": [],
+        "feed": "simplify",
+        "sponsorship": "Other"
       },
-      "posted_at": "2026-11-30T20:20:54Z",
+      "posted_at": "2026-11-20T07:54:39Z",
       "remote": false,
-      "source": "greenhouse",
+      "source": "simplify",
       "tags": [
         "loc-acceptable",
-        "watchlist"
+        "simplify"
       ],
-      "title": "Application Security Engineer, X Money",
-      "uid": "greenhouse:spacex:8946183002",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8946183002?gh_jid=8946183002"
+      "title": "AI Engineer",
+      "uid": "simplify:sante:b84e71f0-da1d-40e1-809e-312f13a0dd2c",
+      "url": "https://workforcenow.adp.com/job?cid=6045a3c5-9cfb-4d71-9c06-80a911514305&jobId=274361596777_1"
     }
   ]
 }

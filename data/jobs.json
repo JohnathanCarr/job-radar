@@ -1,7 +1,164 @@
 {
-  "run_at": "2026-11-30T22:40:56Z",
-  "count": 64,
+  "run_at": "2026-12-02T07:01:05Z",
+  "count": 65,
   "jobs": {
+    "greenhouse:affirm:8221921003": {
+      "company": "Affirm",
+      "company_size": "M",
+      "first_seen": "2026-12-02",
+      "locations": [
+        "Remote US"
+      ],
+      "meta": {
+        "alt_uids": [
+          "simplify:affirm:8ff01746-c1e3-4a0d-9864-652fd913adc7"
+        ],
+        "feed": "greenhouse:affirm",
+        "posted_at_field": "first_published"
+      },
+      "posted_at": "2026-12-02T01:53:33Z",
+      "remote": true,
+      "source": "greenhouse",
+      "tags": [
+        "loc-preferred",
+        "simplify",
+        "watchlist"
+      ],
+      "title": "Software Engineer I, Fullstack (Disputes Platform)",
+      "uid": "greenhouse:affirm:8221921003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003"
+    },
+    "simplify:powerschool-group:d062290a-e9c2-4f17-86d9-cb19e959476e": {
+      "company": "PowerSchool Group",
+      "company_size": null,
+      "first_seen": "2026-12-02",
+      "locations": [
+        "Plano, TX"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-01T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Associate Software Engineer",
+      "uid": "simplify:powerschool-group:d062290a-e9c2-4f17-86d9-cb19e959476e",
+      "url": "https://careers-powerschool.icims.com/jobs/53182/job?mobile=true&needsRedirect=false"
+    },
+    "simplify:eide-bailly:8031cb65-408a-4978-abf9-b86f85d503d9": {
+      "company": "Eide Bailly",
+      "company_size": null,
+      "first_seen": "2026-12-02",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-11-30T00:00:00Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "AI Engineer",
+      "uid": "simplify:eide-bailly:8031cb65-408a-4978-abf9-b86f85d503d9",
+      "url": "https://eb-eidebailly.icims.com/jobs/10092/job?mobile=true&needsRedirect=false"
+    },
+    "simplify:nvidia:bd8218bc-d8fc-4228-9db2-0e017f743011": {
+      "company": "NVIDIA",
+      "company_size": null,
+      "first_seen": "2026-12-02",
+      "locations": [
+        "Remote in USA",
+        "United States"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [
+          "Master's",
+          "PhD"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-11-30T00:00:00Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Deep Learning Software Engineer New Grad - Inference and Model Optimization",
+      "uid": "simplify:nvidia:bd8218bc-d8fc-4228-9db2-0e017f743011",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928"
+    },
+    "simplify:umb:e703d9b9-a3de-4b3b-a0b2-f8bf811c4cf9": {
+      "company": "UMB",
+      "company_size": null,
+      "first_seen": "2026-12-02",
+      "locations": [
+        "Remote in USA",
+        "Kansas City, MO"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-11-30T00:00:00Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Fraud Data Strategy Analyst",
+      "uid": "simplify:umb:e703d9b9-a3de-4b3b-a0b2-f8bf811c4cf9",
+      "url": "https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Fraud-Data-Strategy-Analyst_R-9760"
+    },
+    "simplify:sante:b84e71f0-da1d-40e1-809e-312f13a0dd2c": {
+      "company": "Sante",
+      "company_size": null,
+      "first_seen": "2026-12-02",
+      "locations": [
+        "Austin, TX"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-11-20T07:54:39Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "AI Engineer",
+      "uid": "simplify:sante:b84e71f0-da1d-40e1-809e-312f13a0dd2c",
+      "url": "https://workforcenow.adp.com/job?cid=6045a3c5-9cfb-4d71-9c06-80a911514305&jobId=274361596777_1"
+    },
     "greenhouse:spacex:8946183002": {
       "company": "SpaceX",
       "company_size": "L",
@@ -23,28 +180,6 @@
       "title": "Application Security Engineer, X Money",
       "uid": "greenhouse:spacex:8946183002",
       "url": "https://boards.greenhouse.io/spacex/jobs/8946183002?gh_jid=8946183002"
-    },
-    "greenhouse:spacex:8953004002": {
-      "company": "SpaceX",
-      "company_size": "L",
-      "first_seen": "2026-11-30",
-      "locations": [
-        "Remote, United States"
-      ],
-      "meta": {
-        "feed": "greenhouse:spacex",
-        "posted_at_field": "first_published"
-      },
-      "posted_at": "2026-11-30T04:08:18Z",
-      "remote": true,
-      "source": "greenhouse",
-      "tags": [
-        "loc-preferred",
-        "watchlist"
-      ],
-      "title": "Forward Deployed Engineer",
-      "uid": "greenhouse:spacex:8953004002",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8953004002?gh_jid=8953004002"
     },
     "simplify:hirehawk:f41572e6-04cd-4d41-9f8e-e95b73b9724b": {
       "company": "HireHawk",
@@ -239,32 +374,6 @@
       "title": "Embedded Software Developer",
       "uid": "simplify:hewlett-packard-enterprise:acc4ff9a-885b-4a5a-b793-68fd6cd9898c",
       "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679-2"
-    },
-    "simplify:guidehouse:cddc911e-416a-48bd-908b-05206f85f234": {
-      "company": "Guidehouse",
-      "company_size": null,
-      "first_seen": "2026-11-28",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "AI/ML/Data",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-20T00:00:00Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Data Analyst - Dashboard Developer",
-      "uid": "simplify:guidehouse:cddc911e-416a-48bd-908b-05206f85f234",
-      "url": "https://guidehouse.wd1.myworkdayjobs.com/external/job/US---Remote-Any-location/Data-Analyst--Dashboard-Developer-_46807"
     },
     "simplify:toyota:0c96f624-8843-4aa7-818e-5d2f023f18fd": {
       "company": "Toyota",
@@ -555,36 +664,6 @@
       "title": "Entry Level Developer New Grad",
       "uid": "simplify:further:29d166bb-6682-4439-8684-406f6714ed82",
       "url": "https://job-boards.greenhouse.io/furtherearlycareer/jobs/8906198002"
-    },
-    "simplify:rise-internet:2826d282-8f4d-4136-ac55-8b63c5942327": {
-      "company": "Rise Internet",
-      "company_size": null,
-      "first_seen": "2026-11-20",
-      "locations": [
-        "Texas",
-        "Irving, TX"
-      ],
-      "meta": {
-        "alt_uids": [
-          "simplify:sante:b84e71f0-da1d-40e1-809e-312f13a0dd2c"
-        ],
-        "category": "Software",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-20T07:09:37Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "Software Engineer 1",
-      "uid": "simplify:rise-internet:2826d282-8f4d-4136-ac55-8b63c5942327",
-      "url": "https://workforcenow.adp.com/job?cid=025c6b1c-d982-48ca-a361-edd0625dd097&jobId=9204447887026_1"
     },
     "simplify:neurohire-ai:af19d8f3-e4eb-443f-9668-3e0c5ba8d5f1": {
       "company": "neurohire.ai",
@@ -1606,54 +1685,6 @@
       "title": "Application Integration Engineer 1",
       "uid": "greenhouse:torcrobotics:8924000002",
       "url": "https://job-boards.greenhouse.io/torcrobotics/jobs/8924000002"
-    },
-    "ashby:zetta2:796c94d6-a370-41fd-a2a7-a2d9e19a0f59": {
-      "company": "ZettaSquared",
-      "company_size": "S",
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Houston HQ"
-      ],
-      "meta": {
-        "feed": "ashby:zetta2",
-        "workplace_type": "Hybrid"
-      },
-      "posted_at": "2026-11-02T05:30:17Z",
-      "remote": true,
-      "source": "ashby",
-      "tags": [
-        "loc-preferred",
-        "watchlist"
-      ],
-      "title": "Forward Deployed Engineer",
-      "uid": "ashby:zetta2:796c94d6-a370-41fd-a2a7-a2d9e19a0f59",
-      "url": "https://jobs.ashbyhq.com/zetta2/796c94d6-a370-41fd-a2a7-a2d9e19a0f59"
-    },
-    "simplify:brown-brown-insurance:50699bdf-eacb-419e-8a11-b9803c46092e": {
-      "company": "Brown & Brown Insurance",
-      "company_size": null,
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Plano, TX"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-01T00:00:00Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "Junior HubSpot Developer",
-      "uid": "simplify:brown-brown-insurance:50699bdf-eacb-419e-8a11-b9803c46092e",
-      "url": "https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Plano-TX-USA/Junior-HubSpot-Developer_R26_0000003694"
     }
   }
 }
