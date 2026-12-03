@@ -1,7 +1,105 @@
 {
-  "run_at": "2026-12-02T07:01:05Z",
-  "count": 65,
+  "run_at": "2026-12-03T11:42:32Z",
+  "count": 60,
   "jobs": {
+    "ashby:horizon3ai:1ef345da-358f-44fd-af01-88ef76a4e6da": {
+      "company": "Horizon3.ai",
+      "company_size": "M",
+      "first_seen": "2026-12-03",
+      "locations": [
+        "US, Remote"
+      ],
+      "meta": {
+        "feed": "ashby:horizon3ai",
+        "workplace_type": "Remote"
+      },
+      "posted_at": "2026-12-02T17:14:26Z",
+      "remote": true,
+      "source": "ashby",
+      "tags": [
+        "loc-preferred",
+        "watchlist"
+      ],
+      "title": "Backend Engineer",
+      "uid": "ashby:horizon3ai:1ef345da-358f-44fd-af01-88ef76a4e6da",
+      "url": "https://jobs.ashbyhq.com/horizon3ai/1ef345da-358f-44fd-af01-88ef76a4e6da"
+    },
+    "ashby:fluidstack:8fb2a52c-9d51-4291-91ba-45b06919417d": {
+      "company": "Fluidstack",
+      "company_size": "M",
+      "first_seen": "2026-12-03",
+      "locations": [
+        "Austin, TX",
+        "Phoenix, AZ",
+        "U.S. Remote"
+      ],
+      "meta": {
+        "feed": "ashby:fluidstack",
+        "workplace_type": "OnSite"
+      },
+      "posted_at": "2026-12-02T16:04:28Z",
+      "remote": true,
+      "source": "ashby",
+      "tags": [
+        "loc-preferred",
+        "watchlist"
+      ],
+      "title": "PLM Solutions Engineer",
+      "uid": "ashby:fluidstack:8fb2a52c-9d51-4291-91ba-45b06919417d",
+      "url": "https://jobs.ashbyhq.com/fluidstack/8fb2a52c-9d51-4291-91ba-45b06919417d"
+    },
+    "simplify:cotiviti:55c81698-7c96-4416-a407-d50dd5bc93fb": {
+      "company": "Cotiviti",
+      "company_size": null,
+      "first_seen": "2026-12-03",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-02T00:00:00Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Associate Software Engineer",
+      "uid": "simplify:cotiviti:55c81698-7c96-4416-a407-d50dd5bc93fb",
+      "url": "https://careers-cotiviti.icims.com/jobs/20757/job?mobile=true&needsRedirect=false"
+    },
+    "simplify:leidos:188a38a1-4785-459b-a478-891d98adf1d6": {
+      "company": "Leidos",
+      "company_size": null,
+      "first_seen": "2026-12-03",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-02T00:00:00Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Data Engineer",
+      "uid": "simplify:leidos:188a38a1-4785-459b-a478-891d98adf1d6",
+      "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Data-Engineer_R-00198147-1"
+    },
     "greenhouse:affirm:8221921003": {
       "company": "Affirm",
       "company_size": "M",
@@ -107,33 +205,6 @@
       "title": "Deep Learning Software Engineer New Grad - Inference and Model Optimization",
       "uid": "simplify:nvidia:bd8218bc-d8fc-4228-9db2-0e017f743011",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928"
-    },
-    "simplify:umb:e703d9b9-a3de-4b3b-a0b2-f8bf811c4cf9": {
-      "company": "UMB",
-      "company_size": null,
-      "first_seen": "2026-12-02",
-      "locations": [
-        "Remote in USA",
-        "Kansas City, MO"
-      ],
-      "meta": {
-        "category": "AI/ML/Data",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-30T00:00:00Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Fraud Data Strategy Analyst",
-      "uid": "simplify:umb:e703d9b9-a3de-4b3b-a0b2-f8bf811c4cf9",
-      "url": "https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Fraud-Data-Strategy-Analyst_R-9760"
     },
     "simplify:sante:b84e71f0-da1d-40e1-809e-312f13a0dd2c": {
       "company": "Sante",
@@ -290,35 +361,6 @@
       "uid": "simplify:hewlett-packard-enterprise:04b42b31-fcfb-44ab-b30e-2c963528e7ad",
       "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Spring-Texas-United-States-of-America/AI-Automation-Engineer-Graduate_1213068"
     },
-    "simplify:hewlett-packard-enterprise:3cb57587-6165-46e6-a74b-7f7c4db8c584": {
-      "company": "Hewlett Packard Enterprise",
-      "company_size": null,
-      "first_seen": "2026-11-28",
-      "locations": [
-        "Spring, TX",
-        "Chippewa Falls, WI",
-        "Fort Collins, CO"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's",
-          "Master's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-22T00:00:00Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Embedded Software Developer",
-      "uid": "simplify:hewlett-packard-enterprise:3cb57587-6165-46e6-a74b-7f7c4db8c584",
-      "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679"
-    },
     "simplify:hewlett-packard-enterprise:5c352266-e6af-44a1-953e-796a7198b064": {
       "company": "Hewlett Packard Enterprise",
       "company_size": null,
@@ -345,61 +387,6 @@
       "title": "AI Automation Engineer Graduate",
       "uid": "simplify:hewlett-packard-enterprise:5c352266-e6af-44a1-953e-796a7198b064",
       "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/AI-Automation-Engineer-Graduate_1213068-1"
-    },
-    "simplify:hewlett-packard-enterprise:acc4ff9a-885b-4a5a-b793-68fd6cd9898c": {
-      "company": "Hewlett Packard Enterprise",
-      "company_size": null,
-      "first_seen": "2026-11-28",
-      "locations": [
-        "Spring, TX",
-        "Chippewa Falls, WI",
-        "Fort Collins, CO"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's",
-          "Master's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-22T00:00:00Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Embedded Software Developer",
-      "uid": "simplify:hewlett-packard-enterprise:acc4ff9a-885b-4a5a-b793-68fd6cd9898c",
-      "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679-2"
-    },
-    "simplify:toyota:0c96f624-8843-4aa7-818e-5d2f023f18fd": {
-      "company": "Toyota",
-      "company_size": null,
-      "first_seen": "2026-11-27",
-      "locations": [
-        "Plano, TX"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-25T00:00:00Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "Software Engineer",
-      "uid": "simplify:toyota:0c96f624-8843-4aa7-818e-5d2f023f18fd",
-      "url": "https://toyota.wd503.myworkdayjobs.com/tmna/job/Plano-Texas/Software-Engineer_10325070"
     },
     "simplify:toyota:f5de8d35-3ebe-4a7b-9eac-bdc9b583dc88": {
       "company": "Toyota",
@@ -794,87 +781,6 @@
       "uid": "simplify:qualcomm:372dccd9-1f30-4e08-89c6-71ef714dfb33",
       "url": "https://qualcomm.eightfold.ai/careers/job/446722177119"
     },
-    "simplify:h2o-ai:17655aa4-584e-4622-b4b0-8b989c753d72": {
-      "company": "H2O.ai",
-      "company_size": null,
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's",
-          "Master's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-13T23:39:09Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Software Engineer",
-      "uid": "simplify:h2o-ai:17655aa4-584e-4622-b4b0-8b989c753d72",
-      "url": "https://h2oai.applytojob.com/apply/QwA3SV58KB/Software-Engineer"
-    },
-    "simplify:h2o-ai:2d9bedb8-eb1a-403c-84d0-2384a7ddf03f": {
-      "company": "H2O.ai",
-      "company_size": null,
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's",
-          "Master's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-13T23:39:08Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Software Engineer",
-      "uid": "simplify:h2o-ai:2d9bedb8-eb1a-403c-84d0-2384a7ddf03f",
-      "url": "https://h2oai.applytojob.com/apply/FQrRrbP34W/Software-Engineer"
-    },
-    "simplify:h2o-ai:b2c16e55-dd3b-43dd-9b19-da69aff7bfb9": {
-      "company": "H2O.ai",
-      "company_size": null,
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's",
-          "Master's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-13T23:39:08Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Software Engineer",
-      "uid": "simplify:h2o-ai:b2c16e55-dd3b-43dd-9b19-da69aff7bfb9",
-      "url": "https://h2oai.applytojob.com/apply/8EzSCyZJDw/Software-Engineer"
-    },
     "simplify:emerson-electric:2bfd33ca-a576-43cf-b83d-428a0f935f05": {
       "company": "Emerson Electric",
       "company_size": null,
@@ -1100,32 +1006,6 @@
       "title": "Junior Design Engineer",
       "uid": "simplify:bask-health:33b98fd9-daf3-45e9-9fd7-4ea7b235bf9c",
       "url": "https://apply.workable.com/bask-health-1/j/E8EA53DF48/apply"
-    },
-    "simplify:dell-technologies:66a3fd3d-a721-4dc6-9c48-bb23e6e6e507": {
-      "company": "Dell Technologies",
-      "company_size": null,
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Round Rock, TX"
-      ],
-      "meta": {
-        "category": "AI/ML/Data",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-11T23:31:06Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "Data Science Analyst",
-      "uid": "simplify:dell-technologies:66a3fd3d-a721-4dc6-9c48-bb23e6e6e507",
-      "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/R271283"
     },
     "simplify:bask-health:74d82beb-3517-4872-9c8b-d941ed96a360": {
       "company": "Bask Health",
@@ -1663,28 +1543,6 @@
       "title": "Data Acquisition Analyst",
       "uid": "simplify:brillio:eb83c731-b7fa-48a9-ae84-e2b8d4591878",
       "url": "https://jobs.lever.co/brillio-2/0663c1d8-d32a-4f52-a0ce-71fb6b5f0966/apply"
-    },
-    "greenhouse:torcrobotics:8924000002": {
-      "company": "Torc Robotics",
-      "company_size": "M",
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Remote - US"
-      ],
-      "meta": {
-        "feed": "greenhouse:torcrobotics",
-        "posted_at_field": "first_published"
-      },
-      "posted_at": "2026-11-02T19:12:15Z",
-      "remote": true,
-      "source": "greenhouse",
-      "tags": [
-        "loc-preferred",
-        "watchlist"
-      ],
-      "title": "Application Integration Engineer 1",
-      "uid": "greenhouse:torcrobotics:8924000002",
-      "url": "https://job-boards.greenhouse.io/torcrobotics/jobs/8924000002"
     }
   }
 }
