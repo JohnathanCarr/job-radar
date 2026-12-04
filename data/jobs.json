@@ -1,28 +1,158 @@
 {
-  "run_at": "2026-12-03T11:42:32Z",
+  "run_at": "2026-12-04T18:05:54Z",
   "count": 60,
   "jobs": {
-    "ashby:horizon3ai:1ef345da-358f-44fd-af01-88ef76a4e6da": {
-      "company": "Horizon3.ai",
-      "company_size": "M",
-      "first_seen": "2026-12-03",
+    "ashby:zello:509737e9-edae-4666-a3d0-bd22976b8e2e": {
+      "company": "Zello",
+      "company_size": "S",
+      "first_seen": "2026-12-04",
       "locations": [
-        "US, Remote"
+        "Austin, Texas"
       ],
       "meta": {
-        "feed": "ashby:horizon3ai",
-        "workplace_type": "Remote"
+        "feed": "ashby:Zello",
+        "workplace_type": "Hybrid"
       },
-      "posted_at": "2026-12-02T17:14:26Z",
+      "posted_at": "2026-12-04T15:46:38Z",
       "remote": true,
       "source": "ashby",
       "tags": [
         "loc-preferred",
         "watchlist"
       ],
-      "title": "Backend Engineer",
-      "uid": "ashby:horizon3ai:1ef345da-358f-44fd-af01-88ef76a4e6da",
-      "url": "https://jobs.ashbyhq.com/horizon3ai/1ef345da-358f-44fd-af01-88ef76a4e6da"
+      "title": "Channel Solutions Engineer",
+      "uid": "ashby:zello:509737e9-edae-4666-a3d0-bd22976b8e2e",
+      "url": "https://jobs.ashbyhq.com/Zello/509737e9-edae-4666-a3d0-bd22976b8e2e"
+    },
+    "simplify:visa:1e678e0a-5028-43fe-81fe-6e7dd5546922": {
+      "company": "Visa",
+      "company_size": null,
+      "first_seen": "2026-12-04",
+      "locations": [
+        "Austin, TX"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-04T03:02:42Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Software Engineer - Oracle ERP - Junior level",
+      "uid": "simplify:visa:1e678e0a-5028-43fe-81fe-6e7dd5546922",
+      "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/SW-Engineer--Oracle-ERP_REF089448W"
+    },
+    "simplify:neurohire-ai:7d129901-669c-47f8-bef9-b772926f4811": {
+      "company": "neurohire.ai",
+      "company_size": null,
+      "first_seen": "2026-12-04",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [
+          "Master's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-03T19:20:22Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Data Analyst",
+      "uid": "simplify:neurohire-ai:7d129901-669c-47f8-bef9-b772926f4811",
+      "url": "https://apply.workable.com/neurohire-dot-a-i/j/EFA503D5EE/apply"
+    },
+    "simplify:aurora-innovation:9d565854-e38d-4ddd-aca0-b1bebd056765": {
+      "company": "Aurora Innovation",
+      "company_size": null,
+      "first_seen": "2026-12-04",
+      "locations": [
+        "Dallas, TX"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-03T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Software Engineer - Customer Experience",
+      "uid": "simplify:aurora-innovation:9d565854-e38d-4ddd-aca0-b1bebd056765",
+      "url": "https://jobs.ashbyhq.com/aurora-operations-inc/dff3de6a-d620-46ce-88b6-347f433f370e/application?embed=true"
+    },
+    "simplify:bcbst:01d6f284-838b-4e6b-9d48-1049f46ba65b": {
+      "company": "BCBST",
+      "company_size": null,
+      "first_seen": "2026-12-04",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-03T00:00:00Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Associate Data Engineer 1",
+      "uid": "simplify:bcbst:01d6f284-838b-4e6b-9d48-1049f46ba65b",
+      "url": "https://bcbst.wd1.myworkdayjobs.com/External/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-I_R-52187"
+    },
+    "simplify:fedex-freight:c9a6fbf4-53e7-4d5b-afd2-752aec093105": {
+      "company": "FedEx Freight",
+      "company_size": null,
+      "first_seen": "2026-12-04",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-03T00:00:00Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Full Stack Developer 1",
+      "uid": "simplify:fedex-freight:c9a6fbf4-53e7-4d5b-afd2-752aec093105",
+      "url": "https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFGOCorporate-Headquarters/Full-Stack-Developer-I_RC6650"
     },
     "ashby:fluidstack:8fb2a52c-9d51-4291-91ba-45b06919417d": {
       "company": "Fluidstack",
@@ -73,32 +203,6 @@
       "title": "Associate Software Engineer",
       "uid": "simplify:cotiviti:55c81698-7c96-4416-a407-d50dd5bc93fb",
       "url": "https://careers-cotiviti.icims.com/jobs/20757/job?mobile=true&needsRedirect=false"
-    },
-    "simplify:leidos:188a38a1-4785-459b-a478-891d98adf1d6": {
-      "company": "Leidos",
-      "company_size": null,
-      "first_seen": "2026-12-03",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "AI/ML/Data",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-02T00:00:00Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Data Engineer",
-      "uid": "simplify:leidos:188a38a1-4785-459b-a478-891d98adf1d6",
-      "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Data-Engineer_R-00198147-1"
     },
     "greenhouse:affirm:8221921003": {
       "company": "Affirm",
@@ -1436,113 +1540,6 @@
       "title": "Application Security Engineer",
       "uid": "greenhouse:vestwell:8196645003",
       "url": "https://job-boards.greenhouse.io/vestwell/jobs/8196645003"
-    },
-    "ashby:fluidstack:559542ae-2c39-450b-af41-cb87c97796c1": {
-      "company": "Fluidstack",
-      "company_size": "M",
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Austin, TX",
-        "Phoenix, AZ",
-        "San Francisco, CA",
-        "Seattle, WA"
-      ],
-      "meta": {
-        "feed": "ashby:fluidstack",
-        "workplace_type": "OnSite"
-      },
-      "posted_at": "2026-11-03T19:31:30Z",
-      "remote": false,
-      "source": "ashby",
-      "tags": [
-        "loc-acceptable",
-        "watchlist"
-      ],
-      "title": "Software Engineer, Infrastructure Modelling",
-      "uid": "ashby:fluidstack:559542ae-2c39-450b-af41-cb87c97796c1",
-      "url": "https://jobs.ashbyhq.com/fluidstack/559542ae-2c39-450b-af41-cb87c97796c1"
-    },
-    "simplify:sambanova-systems:20eef2b5-2b76-436c-be94-9a14b28c9a90": {
-      "company": "SambaNova Systems",
-      "company_size": null,
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Austin, TX",
-        "San Jose, CA"
-      ],
-      "meta": {
-        "category": "AI/ML/Data",
-        "degrees": [
-          "Bachelor's",
-          "Master's",
-          "PhD"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-03T17:21:30Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "Machine Learning Engineer New Grad",
-      "uid": "simplify:sambanova-systems:20eef2b5-2b76-436c-be94-9a14b28c9a90",
-      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6240725004"
-    },
-    "greenhouse:vestwell:8108684003": {
-      "company": "Vestwell",
-      "company_size": "M",
-      "first_seen": "2026-11-18",
-      "locations": [
-        "New York, NY",
-        "Austin, TX",
-        "King of Prussia, PA",
-        "Scottsdale, AZ"
-      ],
-      "meta": {
-        "alt_uids": [
-          "simplify:vestwell:be79eb94-affb-4e0a-8d40-c2d2b2987b53"
-        ],
-        "feed": "greenhouse:vestwell",
-        "posted_at_field": "first_published"
-      },
-      "posted_at": "2026-11-03T15:50:54Z",
-      "remote": false,
-      "source": "greenhouse",
-      "tags": [
-        "loc-acceptable",
-        "simplify",
-        "watchlist"
-      ],
-      "title": "Data Analyst",
-      "uid": "greenhouse:vestwell:8108684003",
-      "url": "https://job-boards.greenhouse.io/vestwell/jobs/8108684003"
-    },
-    "simplify:brillio:eb83c731-b7fa-48a9-ae84-e2b8d4591878": {
-      "company": "Brillio",
-      "company_size": null,
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Frisco, TX"
-      ],
-      "meta": {
-        "category": "AI/ML/Data",
-        "degrees": [],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-03T07:31:04Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "Data Acquisition Analyst",
-      "uid": "simplify:brillio:eb83c731-b7fa-48a9-ae84-e2b8d4591878",
-      "url": "https://jobs.lever.co/brillio-2/0663c1d8-d32a-4f52-a0ce-71fb6b5f0966/apply"
     }
   }
 }
