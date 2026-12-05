@@ -1,85 +1,37 @@
 {
-  "run_at": "2026-12-04T18:05:54Z",
-  "count": 6,
+  "run_at": "2026-12-05T18:06:59Z",
+  "count": 4,
   "jobs": [
     {
-      "company": "Zello",
-      "company_size": "S",
-      "first_seen": "2026-12-04",
+      "company": "Affirm",
+      "company_size": "M",
+      "first_seen": "2026-12-05",
       "locations": [
-        "Austin, Texas"
+        "Remote US"
       ],
       "meta": {
-        "feed": "ashby:Zello",
-        "workplace_type": "Hybrid"
+        "alt_uids": [
+          "simplify:affirm:c73832c2-dbf3-49aa-b1df-463ac0f69338"
+        ],
+        "feed": "greenhouse:affirm",
+        "posted_at_field": "first_published"
       },
-      "posted_at": "2026-12-04T15:46:38Z",
+      "posted_at": "2026-12-04T19:22:46Z",
       "remote": true,
-      "source": "ashby",
+      "source": "greenhouse",
       "tags": [
         "loc-preferred",
+        "simplify",
         "watchlist"
       ],
-      "title": "Channel Solutions Engineer",
-      "uid": "ashby:zello:509737e9-edae-4666-a3d0-bd22976b8e2e",
-      "url": "https://jobs.ashbyhq.com/Zello/509737e9-edae-4666-a3d0-bd22976b8e2e"
+      "title": "Software Engineer I, Backend",
+      "uid": "greenhouse:affirm:8222697003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8222697003"
     },
     {
-      "company": "neurohire.ai",
+      "company": "CACI",
       "company_size": null,
-      "first_seen": "2026-12-04",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "AI/ML/Data",
-        "degrees": [
-          "Master's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-03T19:20:22Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Data Analyst",
-      "uid": "simplify:neurohire-ai:7d129901-669c-47f8-bef9-b772926f4811",
-      "url": "https://apply.workable.com/neurohire-dot-a-i/j/EFA503D5EE/apply"
-    },
-    {
-      "company": "BCBST",
-      "company_size": null,
-      "first_seen": "2026-12-04",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "AI/ML/Data",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-03T00:00:00Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Associate Data Engineer 1",
-      "uid": "simplify:bcbst:01d6f284-838b-4e6b-9d48-1049f46ba65b",
-      "url": "https://bcbst.wd1.myworkdayjobs.com/External/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-I_R-52187"
-    },
-    {
-      "company": "FedEx Freight",
-      "company_size": null,
-      "first_seen": "2026-12-04",
+      "first_seen": "2026-12-05",
       "locations": [
         "Remote in USA"
       ],
@@ -91,68 +43,68 @@
         "feed": "simplify",
         "sponsorship": "Other"
       },
-      "posted_at": "2026-12-03T00:00:00Z",
+      "posted_at": "2026-12-04T00:00:00Z",
       "remote": true,
       "source": "simplify",
       "tags": [
         "loc-preferred",
         "simplify"
       ],
-      "title": "Full Stack Developer 1",
-      "uid": "simplify:fedex-freight:c9a6fbf4-53e7-4d5b-afd2-752aec093105",
-      "url": "https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFGOCorporate-Headquarters/Full-Stack-Developer-I_RC6650"
+      "title": "Systems/Software Engineer - Interface Development",
+      "uid": "simplify:caci:d7b5011c-3918-4460-a79e-e9a7d83d949a",
+      "url": "https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Systems-Software-Engineer---Interface-Development_335775"
     },
     {
-      "company": "Visa",
+      "company": "Invesco",
       "company_size": null,
-      "first_seen": "2026-12-04",
-      "locations": [
-        "Austin, TX"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-04T03:02:42Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "Software Engineer - Oracle ERP - Junior level",
-      "uid": "simplify:visa:1e678e0a-5028-43fe-81fe-6e7dd5546922",
-      "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/SW-Engineer--Oracle-ERP_REF089448W"
-    },
-    {
-      "company": "Aurora Innovation",
-      "company_size": null,
-      "first_seen": "2026-12-04",
+      "first_seen": "2026-12-05",
       "locations": [
         "Dallas, TX"
       ],
       "meta": {
-        "category": "Software",
+        "category": "AI/ML/Data",
         "degrees": [
           "Bachelor's"
         ],
         "feed": "simplify",
         "sponsorship": "Other"
       },
-      "posted_at": "2026-12-03T00:00:00Z",
+      "posted_at": "2026-12-04T00:00:00Z",
       "remote": false,
       "source": "simplify",
       "tags": [
         "loc-acceptable",
         "simplify"
       ],
-      "title": "Software Engineer - Customer Experience",
-      "uid": "simplify:aurora-innovation:9d565854-e38d-4ddd-aca0-b1bebd056765",
-      "url": "https://jobs.ashbyhq.com/aurora-operations-inc/dff3de6a-d620-46ce-88b6-347f433f370e/application?embed=true"
+      "title": "Early Career Analyst - Real Estate - Data Science",
+      "uid": "simplify:invesco:6928373d-a803-4768-8002-eccfe408b430",
+      "url": "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-2"
+    },
+    {
+      "company": "Invesco",
+      "company_size": null,
+      "first_seen": "2026-12-05",
+      "locations": [
+        "Dallas, TX"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-04T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Early Career Analyst - Real Estate - Data Science",
+      "uid": "simplify:invesco:8b26914b-b550-4115-ab08-b1eb46a84c0e",
+      "url": "https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-1"
     }
   ]
 }

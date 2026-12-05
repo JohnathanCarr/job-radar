@@ -1,7 +1,111 @@
 {
-  "run_at": "2026-12-04T18:05:54Z",
-  "count": 60,
+  "run_at": "2026-12-05T18:06:59Z",
+  "count": 63,
   "jobs": {
+    "greenhouse:affirm:8222697003": {
+      "company": "Affirm",
+      "company_size": "M",
+      "first_seen": "2026-12-05",
+      "locations": [
+        "Remote US"
+      ],
+      "meta": {
+        "alt_uids": [
+          "simplify:affirm:c73832c2-dbf3-49aa-b1df-463ac0f69338"
+        ],
+        "feed": "greenhouse:affirm",
+        "posted_at_field": "first_published"
+      },
+      "posted_at": "2026-12-04T19:22:46Z",
+      "remote": true,
+      "source": "greenhouse",
+      "tags": [
+        "loc-preferred",
+        "simplify",
+        "watchlist"
+      ],
+      "title": "Software Engineer I, Backend",
+      "uid": "greenhouse:affirm:8222697003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8222697003"
+    },
+    "simplify:caci:d7b5011c-3918-4460-a79e-e9a7d83d949a": {
+      "company": "CACI",
+      "company_size": null,
+      "first_seen": "2026-12-05",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-04T00:00:00Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Systems/Software Engineer - Interface Development",
+      "uid": "simplify:caci:d7b5011c-3918-4460-a79e-e9a7d83d949a",
+      "url": "https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Systems-Software-Engineer---Interface-Development_335775"
+    },
+    "simplify:invesco:6928373d-a803-4768-8002-eccfe408b430": {
+      "company": "Invesco",
+      "company_size": null,
+      "first_seen": "2026-12-05",
+      "locations": [
+        "Dallas, TX"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-04T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Early Career Analyst - Real Estate - Data Science",
+      "uid": "simplify:invesco:6928373d-a803-4768-8002-eccfe408b430",
+      "url": "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-2"
+    },
+    "simplify:invesco:8b26914b-b550-4115-ab08-b1eb46a84c0e": {
+      "company": "Invesco",
+      "company_size": null,
+      "first_seen": "2026-12-05",
+      "locations": [
+        "Dallas, TX"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-04T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Early Career Analyst - Real Estate - Data Science",
+      "uid": "simplify:invesco:8b26914b-b550-4115-ab08-b1eb46a84c0e",
+      "url": "https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-1"
+    },
     "ashby:zello:509737e9-edae-4666-a3d0-bd22976b8e2e": {
       "company": "Zello",
       "company_size": "S",
@@ -177,32 +281,6 @@
       "title": "PLM Solutions Engineer",
       "uid": "ashby:fluidstack:8fb2a52c-9d51-4291-91ba-45b06919417d",
       "url": "https://jobs.ashbyhq.com/fluidstack/8fb2a52c-9d51-4291-91ba-45b06919417d"
-    },
-    "simplify:cotiviti:55c81698-7c96-4416-a407-d50dd5bc93fb": {
-      "company": "Cotiviti",
-      "company_size": null,
-      "first_seen": "2026-12-03",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-02T00:00:00Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Associate Software Engineer",
-      "uid": "simplify:cotiviti:55c81698-7c96-4416-a407-d50dd5bc93fb",
-      "url": "https://careers-cotiviti.icims.com/jobs/20757/job?mobile=true&needsRedirect=false"
     },
     "greenhouse:affirm:8221921003": {
       "company": "Affirm",
