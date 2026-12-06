@@ -1,14 +1,14 @@
 {
-  "run_at": "2026-12-05T18:06:59Z",
-  "run_date": "2026-12-05",
+  "run_at": "2026-12-06T17:57:40Z",
+  "run_date": "2026-12-06",
   "bootstrap": false,
-  "runtime_seconds": 22.0,
+  "runtime_seconds": 0.7,
   "totals": {
     "feeds": 27,
     "errored": 0,
-    "matching": 63,
-    "new": 4,
-    "reported_new": 4
+    "matching": 60,
+    "new": 0,
+    "reported_new": 0
   },
   "errored_feeds": [],
   "failed": false,
@@ -112,16 +112,16 @@
     "greenhouse:affirm": {
       "source": "greenhouse",
       "company": "Affirm",
-      "fetched": 225,
+      "fetched": 226,
       "kept": 4,
-      "new": 1,
+      "new": 0,
       "error": null
     },
     "greenhouse:avride": {
       "source": "greenhouse",
       "company": "Avride",
       "fetched": 53,
-      "kept": 1,
+      "kept": 0,
       "new": 0,
       "error": null
     },
@@ -201,7 +201,7 @@
       "source": "greenhouse",
       "company": "Vestwell",
       "fetched": 35,
-      "kept": 3,
+      "kept": 2,
       "new": 0,
       "error": null
     },
@@ -224,9 +224,9 @@
     "simplify": {
       "source": "simplify",
       "company": null,
-      "fetched": 18243,
-      "kept": 52,
-      "new": 3,
+      "fetched": 18138,
+      "kept": 51,
+      "new": 0,
       "error": null
     }
   }

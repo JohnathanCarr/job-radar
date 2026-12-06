@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-12-05T18:06:59Z",
-  "count": 63,
+  "run_at": "2026-12-06T17:57:40Z",
+  "count": 60,
   "jobs": {
     "greenhouse:affirm:8222697003": {
       "company": "Affirm",
@@ -1012,30 +1012,6 @@
       "uid": "ashby:contoro:68192423-05e1-40fa-aa2b-f40ced4cb87b",
       "url": "https://jobs.ashbyhq.com/contoro/68192423-05e1-40fa-aa2b-f40ced4cb87b"
     },
-    "simplify:empowerly:48575bc5-b3c7-42b6-b136-7df9d7bd0791": {
-      "company": "Empowerly",
-      "company_size": null,
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-13T07:38:43Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Full Stack Software Engineer",
-      "uid": "simplify:empowerly:48575bc5-b3c7-42b6-b136-7df9d7bd0791",
-      "url": "https://ats.rippling.com/empowerly/jobs/bf9b3e41-e94a-409e-8dc6-620f2cc0171b"
-    },
     "simplify:q2:e83b2b8a-4be2-4964-85be-319d2e951209": {
       "company": "Q2",
       "company_size": null,
@@ -1571,53 +1547,6 @@
       "title": "Software Engineer 1",
       "uid": "simplify:planview:4db68403-cd75-4370-8b2b-304162a154ba",
       "url": "https://careers.planview.com/jobs/5149?icims=1&lang=en-us"
-    },
-    "greenhouse:avride:4483495009": {
-      "company": "Avride",
-      "company_size": "M",
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Austin, Texas"
-      ],
-      "meta": {
-        "feed": "greenhouse:avride",
-        "posted_at_field": "first_published"
-      },
-      "posted_at": "2026-11-06T02:06:22Z",
-      "remote": false,
-      "source": "greenhouse",
-      "tags": [
-        "loc-acceptable",
-        "watchlist"
-      ],
-      "title": "Software Engineer, Sensors and System Software (C++, Linux)",
-      "uid": "greenhouse:avride:4483495009",
-      "url": "https://job-boards.greenhouse.io/avride/jobs/4483495009"
-    },
-    "greenhouse:vestwell:8196645003": {
-      "company": "Vestwell",
-      "company_size": "M",
-      "first_seen": "2026-11-18",
-      "locations": [
-        "New York, NY",
-        "Austin, TX",
-        "King of Prussia, PA",
-        "Scottsdale, AZ"
-      ],
-      "meta": {
-        "feed": "greenhouse:vestwell",
-        "posted_at_field": "first_published"
-      },
-      "posted_at": "2026-11-05T21:40:48Z",
-      "remote": false,
-      "source": "greenhouse",
-      "tags": [
-        "loc-acceptable",
-        "watchlist"
-      ],
-      "title": "Application Security Engineer",
-      "uid": "greenhouse:vestwell:8196645003",
-      "url": "https://job-boards.greenhouse.io/vestwell/jobs/8196645003"
     }
   }
 }
