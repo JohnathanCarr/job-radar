@@ -1,7 +1,102 @@
 {
-  "run_at": "2026-12-06T17:57:40Z",
-  "count": 60,
+  "run_at": "2026-12-07T22:58:07Z",
+  "count": 62,
   "jobs": {
+    "ashby:fluidstack:cfe88c41-c069-49b3-81be-3a7cc9141e58": {
+      "company": "Fluidstack",
+      "company_size": "M",
+      "first_seen": "2026-12-07",
+      "locations": [
+        "Austin, TX",
+        "New York, NY",
+        "San Francisco, CA"
+      ],
+      "meta": {
+        "feed": "ashby:fluidstack",
+        "workplace_type": "OnSite"
+      },
+      "posted_at": "2026-12-07T19:44:07Z",
+      "remote": false,
+      "source": "ashby",
+      "tags": [
+        "loc-acceptable",
+        "watchlist"
+      ],
+      "title": "Machine Learning Engineer",
+      "uid": "ashby:fluidstack:cfe88c41-c069-49b3-81be-3a7cc9141e58",
+      "url": "https://jobs.ashbyhq.com/fluidstack/cfe88c41-c069-49b3-81be-3a7cc9141e58"
+    },
+    "greenhouse:avride:4536841009": {
+      "company": "Avride",
+      "company_size": "M",
+      "first_seen": "2026-12-07",
+      "locations": [
+        "Austin, Texas"
+      ],
+      "meta": {
+        "feed": "greenhouse:avride",
+        "posted_at_field": "first_published"
+      },
+      "posted_at": "2026-12-07T02:16:34Z",
+      "remote": false,
+      "source": "greenhouse",
+      "tags": [
+        "loc-acceptable",
+        "watchlist"
+      ],
+      "title": "Data Quality Analyst- Autonomous Vehicles",
+      "uid": "greenhouse:avride:4536841009",
+      "url": "https://job-boards.greenhouse.io/avride/jobs/4536841009"
+    },
+    "simplify:caci:3bb51d88-83db-4713-9144-9c6a62d6d226": {
+      "company": "CACI",
+      "company_size": null,
+      "first_seen": "2026-12-07",
+      "locations": [
+        "Houston, TX"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's",
+          "Master's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-07T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Early Career Spacecraft Data Services Web Software Developer",
+      "uid": "simplify:caci:3bb51d88-83db-4713-9144-9c6a62d6d226",
+      "url": "https://caci.wd1.myworkdayjobs.com/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Data-Services-Web-Software-Developer_335816"
+    },
+    "ashby:saronic:1543898a-e263-4057-87ca-c404f728aaa2": {
+      "company": "Saronic",
+      "company_size": "M",
+      "first_seen": "2026-12-07",
+      "locations": [
+        "Austin, TX"
+      ],
+      "meta": {
+        "feed": "ashby:saronic",
+        "workplace_type": "OnSite"
+      },
+      "posted_at": "2026-12-03T19:13:47Z",
+      "remote": false,
+      "source": "ashby",
+      "tags": [
+        "loc-acceptable",
+        "watchlist"
+      ],
+      "title": "Data Visualization Engineer",
+      "uid": "ashby:saronic:1543898a-e263-4057-87ca-c404f728aaa2",
+      "url": "https://jobs.ashbyhq.com/saronic/1543898a-e263-4057-87ca-c404f728aaa2"
+    },
     "greenhouse:affirm:8222697003": {
       "company": "Affirm",
       "company_size": "M",
@@ -127,32 +222,6 @@
       "title": "Channel Solutions Engineer",
       "uid": "ashby:zello:509737e9-edae-4666-a3d0-bd22976b8e2e",
       "url": "https://jobs.ashbyhq.com/Zello/509737e9-edae-4666-a3d0-bd22976b8e2e"
-    },
-    "simplify:visa:1e678e0a-5028-43fe-81fe-6e7dd5546922": {
-      "company": "Visa",
-      "company_size": null,
-      "first_seen": "2026-12-04",
-      "locations": [
-        "Austin, TX"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-04T03:02:42Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "Software Engineer - Oracle ERP - Junior level",
-      "uid": "simplify:visa:1e678e0a-5028-43fe-81fe-6e7dd5546922",
-      "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/SW-Engineer--Oracle-ERP_REF089448W"
     },
     "simplify:neurohire-ai:7d129901-669c-47f8-bef9-b772926f4811": {
       "company": "neurohire.ai",
@@ -489,32 +558,6 @@
       "title": "Big Data Software Engineer",
       "uid": "simplify:humana:43df0106-07f1-4fd6-91d2-4ef65de3c5f6",
       "url": "https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Louisville-KY/Big-Data-Software-Engineer_R-436474"
-    },
-    "simplify:globalfoundries:41fdc6bf-66b0-47b4-930d-c43bb5409259": {
-      "company": "GlobalFoundries",
-      "company_size": null,
-      "first_seen": "2026-11-28",
-      "locations": [
-        "Austin, TX"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-23T00:00:00Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "Analyst New Grad - Data Systems and Automation",
-      "uid": "simplify:globalfoundries:41fdc6bf-66b0-47b4-930d-c43bb5409259",
-      "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Analyst--Data-Systems-and-Automation--2027-New-College-Graduate--_JR-2604458"
     },
     "simplify:hewlett-packard-enterprise:04b42b31-fcfb-44ab-b30e-2c963528e7ad": {
       "company": "Hewlett Packard Enterprise",
