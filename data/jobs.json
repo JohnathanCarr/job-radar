@@ -1,7 +1,108 @@
 {
-  "run_at": "2026-12-07T22:58:07Z",
-  "count": 62,
+  "run_at": "2026-12-08T21:26:39Z",
+  "count": 65,
   "jobs": {
+    "greenhouse:selffinancial:6283166004": {
+      "company": "Self Financial",
+      "company_size": "S",
+      "first_seen": "2026-12-08",
+      "locations": [
+        "Austin"
+      ],
+      "meta": {
+        "feed": "greenhouse:selffinancial",
+        "posted_at_field": "first_published"
+      },
+      "posted_at": "2026-12-08T14:19:59Z",
+      "remote": false,
+      "source": "greenhouse",
+      "tags": [
+        "loc-acceptable",
+        "watchlist"
+      ],
+      "title": "Backend Software Engineer",
+      "uid": "greenhouse:selffinancial:6283166004",
+      "url": "https://job-boards.greenhouse.io/selffinancial/jobs/6283166004"
+    },
+    "simplify:ion-group:546b6462-6dbf-4660-9844-f0e047196d87": {
+      "company": "ION Group",
+      "company_size": null,
+      "first_seen": "2026-12-08",
+      "locations": [
+        "Houston, TX"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's",
+          "Master's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-08T10:07:52Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Software Developer - 2027 Leadership Development Program",
+      "uid": "simplify:ion-group:546b6462-6dbf-4660-9844-f0e047196d87",
+      "url": "https://jobs.lever.co/ion/3ce4e48e-ad33-4492-8109-25b34f34ee41/apply"
+    },
+    "simplify:dhi-group:c04ecdf1-d5a2-4f0b-93ef-10b07851120b": {
+      "company": "DHI Group",
+      "company_size": null,
+      "first_seen": "2026-12-08",
+      "locations": [
+        "Des Moines, IA",
+        "Remote in USA",
+        "Denver, CO"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-07T23:44:25Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Associate Software Engineer",
+      "uid": "simplify:dhi-group:c04ecdf1-d5a2-4f0b-93ef-10b07851120b",
+      "url": "https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003"
+    },
+    "simplify:everfox:e4c9afac-dcb1-4148-a536-45c045b8ed97": {
+      "company": "Everfox",
+      "company_size": null,
+      "first_seen": "2026-12-08",
+      "locations": [
+        "Richardson, TX"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-07T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Software Engineer 1",
+      "uid": "simplify:everfox:e4c9afac-dcb1-4148-a536-45c045b8ed97",
+      "url": "https://evergreenix.wd1.myworkdayjobs.com/external-careers2/job/USA_TX_Richardson/Software-Engineer-I_JR500763"
+    },
     "ashby:fluidstack:cfe88c41-c069-49b3-81be-3a7cc9141e58": {
       "company": "Fluidstack",
       "company_size": "M",
@@ -248,32 +349,6 @@
       "title": "Data Analyst",
       "uid": "simplify:neurohire-ai:7d129901-669c-47f8-bef9-b772926f4811",
       "url": "https://apply.workable.com/neurohire-dot-a-i/j/EFA503D5EE/apply"
-    },
-    "simplify:aurora-innovation:9d565854-e38d-4ddd-aca0-b1bebd056765": {
-      "company": "Aurora Innovation",
-      "company_size": null,
-      "first_seen": "2026-12-04",
-      "locations": [
-        "Dallas, TX"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-03T00:00:00Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "Software Engineer - Customer Experience",
-      "uid": "simplify:aurora-innovation:9d565854-e38d-4ddd-aca0-b1bebd056765",
-      "url": "https://jobs.ashbyhq.com/aurora-operations-inc/dff3de6a-d620-46ce-88b6-347f433f370e/application?embed=true"
     },
     "simplify:bcbst:01d6f284-838b-4e6b-9d48-1049f46ba65b": {
       "company": "BCBST",

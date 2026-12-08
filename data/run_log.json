@@ -1,12 +1,12 @@
 {
-  "run_at": "2026-12-07T22:58:07Z",
-  "run_date": "2026-12-07",
+  "run_at": "2026-12-08T21:26:39Z",
+  "run_date": "2026-12-08",
   "bootstrap": false,
-  "runtime_seconds": 1.0,
+  "runtime_seconds": 0.7,
   "totals": {
     "feeds": 27,
     "errored": 0,
-    "matching": 62,
+    "matching": 65,
     "new": 4,
     "reported_new": 4
   },
@@ -32,7 +32,7 @@
     "ashby:fab2": {
       "source": "ashby",
       "company": "Fab2",
-      "fetched": 55,
+      "fetched": 54,
       "kept": 0,
       "new": 0,
       "error": null
@@ -40,15 +40,15 @@
     "ashby:fluidstack": {
       "source": "ashby",
       "company": "Fluidstack",
-      "fetched": 229,
+      "fetched": 222,
       "kept": 2,
-      "new": 1,
+      "new": 0,
       "error": null
     },
     "ashby:horizon3ai": {
       "source": "ashby",
       "company": "Horizon3.ai",
-      "fetched": 202,
+      "fetched": 199,
       "kept": 0,
       "new": 0,
       "error": null
@@ -64,7 +64,7 @@
     "ashby:marianaminerals": {
       "source": "ashby",
       "company": "Mariana Minerals",
-      "fetched": 94,
+      "fetched": 93,
       "kept": 0,
       "new": 0,
       "error": null
@@ -80,7 +80,7 @@
     "ashby:quora": {
       "source": "ashby",
       "company": "Quora",
-      "fetched": 8,
+      "fetched": 7,
       "kept": 0,
       "new": 0,
       "error": null
@@ -88,9 +88,9 @@
     "ashby:saronic": {
       "source": "ashby",
       "company": "Saronic",
-      "fetched": 323,
+      "fetched": 322,
       "kept": 2,
-      "new": 1,
+      "new": 0,
       "error": null
     },
     "ashby:spruceid": {
@@ -112,7 +112,7 @@
     "greenhouse:affirm": {
       "source": "greenhouse",
       "company": "Affirm",
-      "fetched": 230,
+      "fetched": 227,
       "kept": 4,
       "new": 0,
       "error": null
@@ -120,9 +120,9 @@
     "greenhouse:avride": {
       "source": "greenhouse",
       "company": "Avride",
-      "fetched": 54,
+      "fetched": 55,
       "kept": 1,
-      "new": 1,
+      "new": 0,
       "error": null
     },
     "greenhouse:botauto": {
@@ -136,7 +136,7 @@
     "greenhouse:clear": {
       "source": "greenhouse",
       "company": "CLEAR",
-      "fetched": 61,
+      "fetched": 59,
       "kept": 0,
       "new": 0,
       "error": null
@@ -144,7 +144,7 @@
     "greenhouse:fourhands": {
       "source": "greenhouse",
       "company": "Four Hands",
-      "fetched": 30,
+      "fetched": 29,
       "kept": 0,
       "new": 0,
       "error": null
@@ -160,7 +160,7 @@
     "greenhouse:orbisoperations": {
       "source": "greenhouse",
       "company": "Orbis Operations",
-      "fetched": 25,
+      "fetched": 26,
       "kept": 1,
       "new": 0,
       "error": null
@@ -168,7 +168,7 @@
     "greenhouse:pmg": {
       "source": "greenhouse",
       "company": "PMG",
-      "fetched": 83,
+      "fetched": 81,
       "kept": 0,
       "new": 0,
       "error": null
@@ -176,15 +176,15 @@
     "greenhouse:selffinancial": {
       "source": "greenhouse",
       "company": "Self Financial",
-      "fetched": 10,
-      "kept": 1,
-      "new": 0,
+      "fetched": 11,
+      "kept": 2,
+      "new": 1,
       "error": null
     },
     "greenhouse:spacex": {
       "source": "greenhouse",
       "company": "SpaceX",
-      "fetched": 3395,
+      "fetched": 3396,
       "kept": 1,
       "new": 0,
       "error": null
@@ -192,7 +192,7 @@
     "greenhouse:torcrobotics": {
       "source": "greenhouse",
       "company": "Torc Robotics",
-      "fetched": 46,
+      "fetched": 45,
       "kept": 0,
       "new": 0,
       "error": null
@@ -200,7 +200,7 @@
     "greenhouse:vestwell": {
       "source": "greenhouse",
       "company": "Vestwell",
-      "fetched": 37,
+      "fetched": 36,
       "kept": 2,
       "new": 0,
       "error": null
@@ -224,9 +224,9 @@
     "simplify": {
       "source": "simplify",
       "company": null,
-      "fetched": 18045,
-      "kept": 50,
-      "new": 1,
+      "fetched": 18119,
+      "kept": 52,
+      "new": 3,
       "error": null
     }
   }
