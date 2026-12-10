@@ -1,7 +1,192 @@
 {
-  "run_at": "2026-12-08T21:26:39Z",
-  "count": 65,
+  "run_at": "2026-12-10T00:10:46Z",
+  "count": 67,
   "jobs": {
+    "ashby:fluidstack:6da5fc86-c891-46e4-86df-7e9b14e345b9": {
+      "company": "Fluidstack",
+      "company_size": "M",
+      "first_seen": "2026-12-09",
+      "locations": [
+        "Austin, TX",
+        "New York, NY",
+        "San Francisco, CA"
+      ],
+      "meta": {
+        "feed": "ashby:fluidstack",
+        "workplace_type": "OnSite"
+      },
+      "posted_at": "2026-12-09T23:17:55Z",
+      "remote": false,
+      "source": "ashby",
+      "tags": [
+        "loc-acceptable",
+        "watchlist"
+      ],
+      "title": "Cx, QA, & Field Engineer, Fire Protection",
+      "uid": "ashby:fluidstack:6da5fc86-c891-46e4-86df-7e9b14e345b9",
+      "url": "https://jobs.ashbyhq.com/fluidstack/6da5fc86-c891-46e4-86df-7e9b14e345b9"
+    },
+    "simplify:northrop-grumman:e769df77-f78f-44e9-9366-58fc08c75905": {
+      "company": "Northrop Grumman",
+      "company_size": null,
+      "first_seen": "2026-12-09",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [
+          "Bachelor's",
+          "Master's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-09T00:00:00Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Associate Data Insight Analyst / Data Insight Analyst",
+      "uid": "simplify:northrop-grumman:e769df77-f78f-44e9-9366-58fc08c75905",
+      "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Remote/Associate-Data-Insight-Analyst---Data-Insight-Analyst_R10263452"
+    },
+    "simplify:ctg:b3306615-0079-4c58-9488-9dee109b234b": {
+      "company": "CTG",
+      "company_size": null,
+      "first_seen": "2026-12-09",
+      "locations": [
+        "Dallas, TX",
+        "Virginia"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-08T19:41:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Junior Software Developer",
+      "uid": "simplify:ctg:b3306615-0079-4c58-9488-9dee109b234b",
+      "url": "https://careers.ctg.com/jobs/20643?icims=1&lang=en-us"
+    },
+    "simplify:pathward:047a78e5-b88c-4c90-8614-dd43ab6e23f6": {
+      "company": "Pathward",
+      "company_size": null,
+      "first_seen": "2026-12-09",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-08T18:55:44Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Software Engineer 1",
+      "uid": "simplify:pathward:047a78e5-b88c-4c90-8614-dd43ab6e23f6",
+      "url": "https://job-boards.greenhouse.io/pathward/jobs/6275418004"
+    },
+    "simplify:persona-ai:5669685c-45ca-4d8b-acd7-65645313f361": {
+      "company": "Persona AI",
+      "company_size": null,
+      "first_seen": "2026-12-09",
+      "locations": [
+        "Houston, TX"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [
+          "Bachelor's",
+          "Master's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-08T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Machine Learning Engineer 1",
+      "uid": "simplify:persona-ai:5669685c-45ca-4d8b-acd7-65645313f361",
+      "url": "https://jobs.ashbyhq.com/persona.ai/1835440e-bd08-4c06-a0f5-4865017c7376/application?embed=true"
+    },
+    "simplify:t-mobile:4545316d-c4da-4630-863b-999b376cf6dd": {
+      "company": "T-Mobile",
+      "company_size": null,
+      "first_seen": "2026-12-09",
+      "locations": [
+        "Frisco, TX",
+        "Bellevue, WA"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-08T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Associate Software Engineer",
+      "uid": "simplify:t-mobile:4545316d-c4da-4630-863b-999b376cf6dd",
+      "url": "https://tmobile.wd1.myworkdayjobs.com/contractorconversion/job/Bellevue-Washington/Associate-Engineer--Software_REQ383432"
+    },
+    "simplify:gruve:a882788f-e959-49ab-960a-bcc496421c91": {
+      "company": "Gruve",
+      "company_size": null,
+      "first_seen": "2026-12-09",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's",
+          "Master's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-01T15:03:32Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Junior Full Stack Developer",
+      "uid": "simplify:gruve:a882788f-e959-49ab-960a-bcc496421c91",
+      "url": "https://gruve.ai/careers/?gh_jid=5496553008"
+    },
     "greenhouse:selffinancial:6283166004": {
       "company": "Self Financial",
       "company_size": "S",
@@ -224,32 +409,6 @@
       "uid": "greenhouse:affirm:8222697003",
       "url": "https://job-boards.greenhouse.io/affirm/jobs/8222697003"
     },
-    "simplify:caci:d7b5011c-3918-4460-a79e-e9a7d83d949a": {
-      "company": "CACI",
-      "company_size": null,
-      "first_seen": "2026-12-05",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-04T00:00:00Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Systems/Software Engineer - Interface Development",
-      "uid": "simplify:caci:d7b5011c-3918-4460-a79e-e9a7d83d949a",
-      "url": "https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Systems-Software-Engineer---Interface-Development_335775"
-    },
     "simplify:invesco:6928373d-a803-4768-8002-eccfe408b430": {
       "company": "Invesco",
       "company_size": null,
@@ -375,32 +534,6 @@
       "title": "Associate Data Engineer 1",
       "uid": "simplify:bcbst:01d6f284-838b-4e6b-9d48-1049f46ba65b",
       "url": "https://bcbst.wd1.myworkdayjobs.com/External/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-I_R-52187"
-    },
-    "simplify:fedex-freight:c9a6fbf4-53e7-4d5b-afd2-752aec093105": {
-      "company": "FedEx Freight",
-      "company_size": null,
-      "first_seen": "2026-12-04",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-03T00:00:00Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Full Stack Developer 1",
-      "uid": "simplify:fedex-freight:c9a6fbf4-53e7-4d5b-afd2-752aec093105",
-      "url": "https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFGOCorporate-Headquarters/Full-Stack-Developer-I_RC6650"
     },
     "ashby:fluidstack:8fb2a52c-9d51-4291-91ba-45b06919417d": {
       "company": "Fluidstack",
@@ -633,60 +766,6 @@
       "title": "Big Data Software Engineer",
       "uid": "simplify:humana:43df0106-07f1-4fd6-91d2-4ef65de3c5f6",
       "url": "https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Louisville-KY/Big-Data-Software-Engineer_R-436474"
-    },
-    "simplify:hewlett-packard-enterprise:04b42b31-fcfb-44ab-b30e-2c963528e7ad": {
-      "company": "Hewlett Packard Enterprise",
-      "company_size": null,
-      "first_seen": "2026-11-28",
-      "locations": [
-        "Spring, TX"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's",
-          "Master's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-22T00:00:00Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "AI Automation Engineer Graduate",
-      "uid": "simplify:hewlett-packard-enterprise:04b42b31-fcfb-44ab-b30e-2c963528e7ad",
-      "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Spring-Texas-United-States-of-America/AI-Automation-Engineer-Graduate_1213068"
-    },
-    "simplify:hewlett-packard-enterprise:5c352266-e6af-44a1-953e-796a7198b064": {
-      "company": "Hewlett Packard Enterprise",
-      "company_size": null,
-      "first_seen": "2026-11-28",
-      "locations": [
-        "Spring, TX"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's",
-          "Master's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-22T00:00:00Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "AI Automation Engineer Graduate",
-      "uid": "simplify:hewlett-packard-enterprise:5c352266-e6af-44a1-953e-796a7198b064",
-      "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/AI-Automation-Engineer-Graduate_1213068-1"
     },
     "simplify:toyota:f5de8d35-3ebe-4a7b-9eac-bdc9b583dc88": {
       "company": "Toyota",
@@ -1182,32 +1261,6 @@
       "title": "AI Engineer",
       "uid": "simplify:senseye:f28de8cd-1902-4fee-969b-6defdce6acd3",
       "url": "https://apply.workable.com/senseye/j/56F6BB2046/apply"
-    },
-    "greenhouse:affirm:8181183003": {
-      "company": "Affirm",
-      "company_size": "M",
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Remote US"
-      ],
-      "meta": {
-        "alt_uids": [
-          "simplify:affirm:6aeeb00d-88c5-4ee8-871e-ff119dee63bb"
-        ],
-        "feed": "greenhouse:affirm",
-        "posted_at_field": "first_published"
-      },
-      "posted_at": "2026-11-12T23:15:54Z",
-      "remote": true,
-      "source": "greenhouse",
-      "tags": [
-        "loc-preferred",
-        "simplify",
-        "watchlist"
-      ],
-      "title": "Software Engineer I, Backend (Continuous Delivery)",
-      "uid": "greenhouse:affirm:8181183003",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8181183003"
     },
     "ashby:zetta2:28a44d44-b138-476f-acda-65384f1623dc": {
       "company": "ZettaSquared",

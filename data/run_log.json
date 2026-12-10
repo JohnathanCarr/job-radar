@@ -1,14 +1,14 @@
 {
-  "run_at": "2026-12-08T21:26:39Z",
-  "run_date": "2026-12-08",
+  "run_at": "2026-12-10T00:10:46Z",
+  "run_date": "2026-12-09",
   "bootstrap": false,
-  "runtime_seconds": 0.7,
+  "runtime_seconds": 3.1,
   "totals": {
     "feeds": 27,
     "errored": 0,
-    "matching": 65,
-    "new": 4,
-    "reported_new": 4
+    "matching": 67,
+    "new": 7,
+    "reported_new": 7
   },
   "errored_feeds": [],
   "failed": false,
@@ -32,7 +32,7 @@
     "ashby:fab2": {
       "source": "ashby",
       "company": "Fab2",
-      "fetched": 54,
+      "fetched": 53,
       "kept": 0,
       "new": 0,
       "error": null
@@ -40,15 +40,15 @@
     "ashby:fluidstack": {
       "source": "ashby",
       "company": "Fluidstack",
-      "fetched": 222,
-      "kept": 2,
-      "new": 0,
+      "fetched": 220,
+      "kept": 3,
+      "new": 1,
       "error": null
     },
     "ashby:horizon3ai": {
       "source": "ashby",
       "company": "Horizon3.ai",
-      "fetched": 199,
+      "fetched": 195,
       "kept": 0,
       "new": 0,
       "error": null
@@ -64,7 +64,7 @@
     "ashby:marianaminerals": {
       "source": "ashby",
       "company": "Mariana Minerals",
-      "fetched": 93,
+      "fetched": 92,
       "kept": 0,
       "new": 0,
       "error": null
@@ -72,7 +72,7 @@
     "ashby:pariveda": {
       "source": "ashby",
       "company": "Pariveda",
-      "fetched": 20,
+      "fetched": 18,
       "kept": 0,
       "new": 0,
       "error": null
@@ -88,7 +88,7 @@
     "ashby:saronic": {
       "source": "ashby",
       "company": "Saronic",
-      "fetched": 322,
+      "fetched": 321,
       "kept": 2,
       "new": 0,
       "error": null
@@ -112,8 +112,8 @@
     "greenhouse:affirm": {
       "source": "greenhouse",
       "company": "Affirm",
-      "fetched": 227,
-      "kept": 4,
+      "fetched": 223,
+      "kept": 3,
       "new": 0,
       "error": null
     },
@@ -144,7 +144,7 @@
     "greenhouse:fourhands": {
       "source": "greenhouse",
       "company": "Four Hands",
-      "fetched": 29,
+      "fetched": 30,
       "kept": 0,
       "new": 0,
       "error": null
@@ -152,7 +152,7 @@
     "greenhouse:neuralink": {
       "source": "greenhouse",
       "company": "Neuralink",
-      "fetched": 76,
+      "fetched": 77,
       "kept": 0,
       "new": 0,
       "error": null
@@ -160,7 +160,7 @@
     "greenhouse:orbisoperations": {
       "source": "greenhouse",
       "company": "Orbis Operations",
-      "fetched": 26,
+      "fetched": 25,
       "kept": 1,
       "new": 0,
       "error": null
@@ -168,7 +168,7 @@
     "greenhouse:pmg": {
       "source": "greenhouse",
       "company": "PMG",
-      "fetched": 81,
+      "fetched": 80,
       "kept": 0,
       "new": 0,
       "error": null
@@ -178,13 +178,13 @@
       "company": "Self Financial",
       "fetched": 11,
       "kept": 2,
-      "new": 1,
+      "new": 0,
       "error": null
     },
     "greenhouse:spacex": {
       "source": "greenhouse",
       "company": "SpaceX",
-      "fetched": 3396,
+      "fetched": 3400,
       "kept": 1,
       "new": 0,
       "error": null
@@ -192,7 +192,7 @@
     "greenhouse:torcrobotics": {
       "source": "greenhouse",
       "company": "Torc Robotics",
-      "fetched": 45,
+      "fetched": 43,
       "kept": 0,
       "new": 0,
       "error": null
@@ -200,7 +200,7 @@
     "greenhouse:vestwell": {
       "source": "greenhouse",
       "company": "Vestwell",
-      "fetched": 36,
+      "fetched": 38,
       "kept": 2,
       "new": 0,
       "error": null
@@ -208,7 +208,7 @@
     "lever:meds": {
       "source": "lever",
       "company": "Meds",
-      "fetched": 20,
+      "fetched": 21,
       "kept": 0,
       "new": 0,
       "error": null
@@ -216,7 +216,7 @@
     "lever:waabi": {
       "source": "lever",
       "company": "Waabi",
-      "fetched": 72,
+      "fetched": 70,
       "kept": 0,
       "new": 0,
       "error": null
@@ -224,9 +224,9 @@
     "simplify": {
       "source": "simplify",
       "company": null,
-      "fetched": 18119,
-      "kept": 52,
-      "new": 3,
+      "fetched": 18109,
+      "kept": 53,
+      "new": 6,
       "error": null
     }
   }
