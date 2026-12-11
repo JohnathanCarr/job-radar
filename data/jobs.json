@@ -1,30 +1,58 @@
 {
-  "run_at": "2026-12-10T00:10:46Z",
-  "count": 67,
+  "run_at": "2026-12-11T02:42:47Z",
+  "count": 63,
   "jobs": {
-    "ashby:fluidstack:6da5fc86-c891-46e4-86df-7e9b14e345b9": {
-      "company": "Fluidstack",
-      "company_size": "M",
-      "first_seen": "2026-12-09",
+    "simplify:liberty-university:5dfe46e6-7c04-4dc3-81a2-054b9973ed1e": {
+      "company": "Liberty University",
+      "company_size": null,
+      "first_seen": "2026-12-10",
       "locations": [
-        "Austin, TX",
-        "New York, NY",
-        "San Francisco, CA"
+        "Remote in USA"
       ],
       "meta": {
-        "feed": "ashby:fluidstack",
-        "workplace_type": "OnSite"
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
       },
-      "posted_at": "2026-12-09T23:17:55Z",
-      "remote": false,
-      "source": "ashby",
+      "posted_at": "2026-12-10T00:00:00Z",
+      "remote": true,
+      "source": "simplify",
       "tags": [
-        "loc-acceptable",
-        "watchlist"
+        "loc-preferred",
+        "simplify"
       ],
-      "title": "Cx, QA, & Field Engineer, Fire Protection",
-      "uid": "ashby:fluidstack:6da5fc86-c891-46e4-86df-7e9b14e345b9",
-      "url": "https://jobs.ashbyhq.com/fluidstack/6da5fc86-c891-46e4-86df-7e9b14e345b9"
+      "title": "Software Developer 1",
+      "uid": "simplify:liberty-university:5dfe46e6-7c04-4dc3-81a2-054b9973ed1e",
+      "url": "https://liberty.wd5.myworkdayjobs.com/lu_job_board_staff/job/Remote-Location/Software-Developer-I-for-Information-Services_R0013531"
+    },
+    "simplify:affirm:8ff01746-c1e3-4a0d-9864-652fd913adc7": {
+      "company": "Affirm",
+      "company_size": null,
+      "first_seen": "2026-12-10",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-02T01:53:33Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Software Engineer 1 - Fullstack - Disputes Platform",
+      "uid": "simplify:affirm:8ff01746-c1e3-4a0d-9864-652fd913adc7",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003"
     },
     "simplify:northrop-grumman:e769df77-f78f-44e9-9366-58fc08c75905": {
       "company": "Northrop Grumman",
@@ -334,33 +362,6 @@
       "uid": "greenhouse:avride:4536841009",
       "url": "https://job-boards.greenhouse.io/avride/jobs/4536841009"
     },
-    "simplify:caci:3bb51d88-83db-4713-9144-9c6a62d6d226": {
-      "company": "CACI",
-      "company_size": null,
-      "first_seen": "2026-12-07",
-      "locations": [
-        "Houston, TX"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's",
-          "Master's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-07T00:00:00Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Early Career Spacecraft Data Services Web Software Developer",
-      "uid": "simplify:caci:3bb51d88-83db-4713-9144-9c6a62d6d226",
-      "url": "https://caci.wd1.myworkdayjobs.com/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Data-Services-Web-Software-Developer_335816"
-    },
     "ashby:saronic:1543898a-e263-4057-87ca-c404f728aaa2": {
       "company": "Saronic",
       "company_size": "M",
@@ -558,32 +559,6 @@
       "title": "PLM Solutions Engineer",
       "uid": "ashby:fluidstack:8fb2a52c-9d51-4291-91ba-45b06919417d",
       "url": "https://jobs.ashbyhq.com/fluidstack/8fb2a52c-9d51-4291-91ba-45b06919417d"
-    },
-    "greenhouse:affirm:8221921003": {
-      "company": "Affirm",
-      "company_size": "M",
-      "first_seen": "2026-12-02",
-      "locations": [
-        "Remote US"
-      ],
-      "meta": {
-        "alt_uids": [
-          "simplify:affirm:8ff01746-c1e3-4a0d-9864-652fd913adc7"
-        ],
-        "feed": "greenhouse:affirm",
-        "posted_at_field": "first_published"
-      },
-      "posted_at": "2026-12-02T01:53:33Z",
-      "remote": true,
-      "source": "greenhouse",
-      "tags": [
-        "loc-preferred",
-        "simplify",
-        "watchlist"
-      ],
-      "title": "Software Engineer I, Fullstack (Disputes Platform)",
-      "uid": "greenhouse:affirm:8221921003",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003"
     },
     "simplify:powerschool-group:d062290a-e9c2-4f17-86d9-cb19e959476e": {
       "company": "PowerSchool Group",
@@ -930,32 +905,6 @@
       "uid": "simplify:webai:84db8e17-900f-400d-8947-fe2a4d952995",
       "url": "https://jobs.ashbyhq.com/webai/571ff25a-c3ad-44f5-8f35-f4a7944899df/application?embed=true"
     },
-    "greenhouse:affirm:8201469003": {
-      "company": "Affirm",
-      "company_size": "M",
-      "first_seen": "2026-11-21",
-      "locations": [
-        "Remote US"
-      ],
-      "meta": {
-        "alt_uids": [
-          "simplify:affirm:1dcb493b-6303-4588-bbca-137c506354f5"
-        ],
-        "feed": "greenhouse:affirm",
-        "posted_at_field": "first_published"
-      },
-      "posted_at": "2026-11-21T01:09:09Z",
-      "remote": true,
-      "source": "greenhouse",
-      "tags": [
-        "loc-preferred",
-        "simplify",
-        "watchlist"
-      ],
-      "title": "Software Engineer I, Backend (Streaming Infra)",
-      "uid": "greenhouse:affirm:8201469003",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8201469003"
-    },
     "greenhouse:botauto:5491569008": {
       "company": "Bot Auto",
       "company_size": "S",
@@ -1030,6 +979,32 @@
       "title": "Entry Level Developer New Grad",
       "uid": "simplify:further:29d166bb-6682-4439-8684-406f6714ed82",
       "url": "https://job-boards.greenhouse.io/furtherearlycareer/jobs/8906198002"
+    },
+    "simplify:toyota:a8173e49-9529-464c-ac9f-d73516392948": {
+      "company": "Toyota",
+      "company_size": null,
+      "first_seen": "2026-11-21",
+      "locations": [
+        "Plano, TX"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-11-20T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Software Engineer",
+      "uid": "simplify:toyota:a8173e49-9529-464c-ac9f-d73516392948",
+      "url": "https://toyota.wd503.myworkdayjobs.com/tmna/job/Plano-Texas/Software-Engineer_10340846"
     },
     "simplify:neurohire-ai:af19d8f3-e4eb-443f-9668-3e0c5ba8d5f1": {
       "company": "neurohire.ai",
@@ -1640,84 +1615,6 @@
       "title": "Software Engineer, Simulation & Reinforcement Learning",
       "uid": "greenhouse:botauto:5478642008",
       "url": "https://job-boards.greenhouse.io/botauto/jobs/5478642008"
-    },
-    "simplify:multi-media:12e1fe90-2686-45e5-a2cb-28ea043f4489": {
-      "company": "Multi Media",
-      "company_size": null,
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-10T02:16:08Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Software Engineer 1/2",
-      "uid": "simplify:multi-media:12e1fe90-2686-45e5-a2cb-28ea043f4489",
-      "url": "https://apply.workable.com/multimediallc/j/24DBCDDF27/apply#jobs"
-    },
-    "simplify:d-r-horton:102184b9-d71f-4afa-8f8e-48699a21e735": {
-      "company": "D.R. Horton",
-      "company_size": null,
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Arlington, TX"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-09T23:05:11Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "Application Developer 1",
-      "uid": "simplify:d-r-horton:102184b9-d71f-4afa-8f8e-48699a21e735",
-      "url": "https://drhorton.taleo.net/careersection/2/jobdetail.ftl?job=2605503"
-    },
-    "simplify:planview:4db68403-cd75-4370-8b2b-304162a154ba": {
-      "company": "Planview",
-      "company_size": null,
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Austin, TX"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-09T16:55:00Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "Software Engineer 1",
-      "uid": "simplify:planview:4db68403-cd75-4370-8b2b-304162a154ba",
-      "url": "https://careers.planview.com/jobs/5149?icims=1&lang=en-us"
     }
   }
 }
