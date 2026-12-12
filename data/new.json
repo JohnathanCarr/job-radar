@@ -1,58 +1,59 @@
 {
-  "run_at": "2026-12-11T02:42:47Z",
+  "run_at": "2026-12-12T02:34:14Z",
   "count": 2,
   "jobs": [
     {
-      "company": "Liberty University",
+      "company": "BNSF Railway",
       "company_size": null,
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "locations": [
         "Remote in USA"
       ],
       "meta": {
         "category": "Software",
         "degrees": [
-          "Bachelor's"
+          "Bachelor's",
+          "Master's"
         ],
         "feed": "simplify",
         "sponsorship": "Other"
       },
-      "posted_at": "2026-12-10T00:00:00Z",
+      "posted_at": "2026-12-11T08:02:33Z",
       "remote": true,
       "source": "simplify",
       "tags": [
         "loc-preferred",
         "simplify"
       ],
-      "title": "Software Developer 1",
-      "uid": "simplify:liberty-university:5dfe46e6-7c04-4dc3-81a2-054b9973ed1e",
-      "url": "https://liberty.wd5.myworkdayjobs.com/lu_job_board_staff/job/Remote-Location/Software-Developer-I-for-Information-Services_R0013531"
+      "title": "Product – Platform & Enterprise Full Stack Software Engineer",
+      "uid": "simplify:bnsf-railway:0ec07291-13ab-4c54-9e72-6cd5860c6f55",
+      "url": "https://bnsf.jobs2web.com/job/REMOTE-Product,-Platform-&-Enterprise-Full-Stack-Software-Engineer-III-(Remote-US)-US-76131/1413334400/?ats=successfactors"
     },
     {
-      "company": "Affirm",
+      "company": "CameraMatics",
       "company_size": null,
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "locations": [
-        "Remote in USA"
+        "Austin, TX"
       ],
       "meta": {
-        "category": "Software",
+        "category": "AI/ML/Data",
         "degrees": [
           "Bachelor's"
         ],
         "feed": "simplify",
         "sponsorship": "Other"
       },
-      "posted_at": "2026-12-02T01:53:33Z",
-      "remote": true,
+      "posted_at": "2026-11-26T11:32:16Z",
+      "remote": false,
       "source": "simplify",
       "tags": [
-        "loc-preferred",
+        "loc-acceptable",
         "simplify"
       ],
-      "title": "Software Engineer 1 - Fullstack - Disputes Platform",
-      "uid": "simplify:affirm:8ff01746-c1e3-4a0d-9864-652fd913adc7",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003"
+      "title": "AI Graduate",
+      "uid": "simplify:cameramatics:b6d6a66c-0152-4244-b4a4-ffc6b89822ca",
+      "url": "https://cameramatics-1639649453.teamtailor.com/jobs/8799822-ai-graduate-on-site?ats=teamtailor"
     }
   ]
 }
