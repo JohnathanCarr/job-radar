@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-12-12T02:34:14Z",
-  "count": 54,
+  "run_at": "2026-12-13T01:15:37Z",
+  "count": 47,
   "jobs": {
     "simplify:bnsf-railway:0ec07291-13ab-4c54-9e72-6cd5860c6f55": {
       "company": "BNSF Railway",
@@ -54,32 +54,6 @@
       "title": "AI Graduate",
       "uid": "simplify:cameramatics:b6d6a66c-0152-4244-b4a4-ffc6b89822ca",
       "url": "https://cameramatics-1639649453.teamtailor.com/jobs/8799822-ai-graduate-on-site?ats=teamtailor"
-    },
-    "simplify:liberty-university:5dfe46e6-7c04-4dc3-81a2-054b9973ed1e": {
-      "company": "Liberty University",
-      "company_size": null,
-      "first_seen": "2026-12-10",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-10T00:00:00Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Software Developer 1",
-      "uid": "simplify:liberty-university:5dfe46e6-7c04-4dc3-81a2-054b9973ed1e",
-      "url": "https://liberty.wd5.myworkdayjobs.com/lu_job_board_staff/job/Remote-Location/Software-Developer-I-for-Information-Services_R0013531"
     },
     "simplify:northrop-grumman:e769df77-f78f-44e9-9366-58fc08c75905": {
       "company": "Northrop Grumman",
@@ -1167,9 +1141,6 @@
         "Houston HQ"
       ],
       "meta": {
-        "alt_uids": [
-          "simplify:zettasquared:5c0bcf75-8935-487e-84af-65b44d75fae9"
-        ],
         "feed": "ashby:zetta2",
         "workplace_type": "Hybrid"
       },
@@ -1178,7 +1149,6 @@
       "source": "ashby",
       "tags": [
         "loc-preferred",
-        "simplify",
         "watchlist"
       ],
       "title": "Forward Engineer / AI Developer - College Graduate Program",
@@ -1232,152 +1202,6 @@
       "title": "Junior Design Engineer",
       "uid": "simplify:bask-health:33b98fd9-daf3-45e9-9fd7-4ea7b235bf9c",
       "url": "https://apply.workable.com/bask-health-1/j/E8EA53DF48/apply"
-    },
-    "simplify:bask-health:74d82beb-3517-4872-9c8b-d941ed96a360": {
-      "company": "Bask Health",
-      "company_size": null,
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-11T23:07:48Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Junior Full Stack Engineer",
-      "uid": "simplify:bask-health:74d82beb-3517-4872-9c8b-d941ed96a360",
-      "url": "https://apply.workable.com/bask-health-1/j/DFC51193B4/apply"
-    },
-    "simplify:bask-health:7c1b04da-848d-41e2-a4a0-f31fa0dac003": {
-      "company": "Bask Health",
-      "company_size": null,
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-11T23:07:48Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Junior Product Engineer - Interactive Experiences",
-      "uid": "simplify:bask-health:7c1b04da-848d-41e2-a4a0-f31fa0dac003",
-      "url": "https://apply.workable.com/bask-health-1/j/7B69E15EFA/apply"
-    },
-    "simplify:bask-health:f2780a21-a21c-43d2-97ce-2c496ab82c90": {
-      "company": "Bask Health",
-      "company_size": null,
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-11T23:07:48Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Software Engineer",
-      "uid": "simplify:bask-health:f2780a21-a21c-43d2-97ce-2c496ab82c90",
-      "url": "https://apply.workable.com/bask-health-1/j/3AC4353728/apply"
-    },
-    "simplify:bask-health:1fe26744-2400-47ae-b1f3-2a14bde6b7f8": {
-      "company": "Bask Health",
-      "company_size": null,
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-11T23:07:47Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Product Engineer New Grad",
-      "uid": "simplify:bask-health:1fe26744-2400-47ae-b1f3-2a14bde6b7f8",
-      "url": "https://apply.workable.com/bask-health-1/j/E7E44CA0FC/apply"
-    },
-    "simplify:bask-health:c23aab68-23dc-4a16-8eb3-ccc62a259ab3": {
-      "company": "Bask Health",
-      "company_size": null,
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-11T23:07:47Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Backend Engineer New Grad",
-      "uid": "simplify:bask-health:c23aab68-23dc-4a16-8eb3-ccc62a259ab3",
-      "url": "https://apply.workable.com/bask-health-1/j/472CF47F60/apply"
-    },
-    "greenhouse:selffinancial:6255478004": {
-      "company": "Self Financial",
-      "company_size": "S",
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Austin, TX"
-      ],
-      "meta": {
-        "alt_uids": [
-          "simplify:self-financial:617aa92a-141d-4ff8-b0b2-c8c28019e164"
-        ],
-        "feed": "greenhouse:selffinancial",
-        "posted_at_field": "first_published"
-      },
-      "posted_at": "2026-11-11T19:44:01Z",
-      "remote": false,
-      "source": "greenhouse",
-      "tags": [
-        "loc-acceptable",
-        "simplify",
-        "watchlist"
-      ],
-      "title": "Associate Software Engineer",
-      "uid": "greenhouse:selffinancial:6255478004",
-      "url": "https://job-boards.greenhouse.io/selffinancial/jobs/6255478004"
     }
   }
 }
