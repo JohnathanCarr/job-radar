@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-12-13T01:15:37Z",
-  "count": 47,
+  "run_at": "2026-12-14T01:04:19Z",
+  "count": 42,
   "jobs": {
     "simplify:bnsf-railway:0ec07291-13ab-4c54-9e72-6cd5860c6f55": {
       "company": "BNSF Railway",
@@ -976,28 +976,6 @@
       "uid": "ashby:saronic:5c8201ff-6da7-47a1-a6d4-d698372ded00",
       "url": "https://jobs.ashbyhq.com/saronic/5c8201ff-6da7-47a1-a6d4-d698372ded00"
     },
-    "greenhouse:orbisoperations:4505540009": {
-      "company": "Orbis Operations",
-      "company_size": "S",
-      "first_seen": "2026-11-19",
-      "locations": [
-        "Remote-US"
-      ],
-      "meta": {
-        "feed": "greenhouse:orbisoperations",
-        "posted_at_field": "first_published"
-      },
-      "posted_at": "2026-11-12T21:02:59Z",
-      "remote": true,
-      "source": "greenhouse",
-      "tags": [
-        "loc-preferred",
-        "watchlist"
-      ],
-      "title": "Full Stack Engineer",
-      "uid": "greenhouse:orbisoperations:4505540009",
-      "url": "https://job-boards.greenhouse.io/orbisoperations/jobs/4505540009"
-    },
     "simplify:amazon:2ebe6dc0-7a17-40c2-a840-c58c312185d9": {
       "company": "Amazon",
       "company_size": null,
@@ -1105,103 +1083,6 @@
       "title": "Remote Support Engineer, Deployment",
       "uid": "ashby:contoro:68192423-05e1-40fa-aa2b-f40ced4cb87b",
       "url": "https://jobs.ashbyhq.com/contoro/68192423-05e1-40fa-aa2b-f40ced4cb87b"
-    },
-    "simplify:senseye:f28de8cd-1902-4fee-969b-6defdce6acd3": {
-      "company": "Senseye",
-      "company_size": null,
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Austin, TX"
-      ],
-      "meta": {
-        "category": "AI/ML/Data",
-        "degrees": [
-          "Master's",
-          "PhD"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-12T23:19:52Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "AI Engineer",
-      "uid": "simplify:senseye:f28de8cd-1902-4fee-969b-6defdce6acd3",
-      "url": "https://apply.workable.com/senseye/j/56F6BB2046/apply"
-    },
-    "ashby:zetta2:28a44d44-b138-476f-acda-65384f1623dc": {
-      "company": "ZettaSquared",
-      "company_size": "S",
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Houston HQ"
-      ],
-      "meta": {
-        "feed": "ashby:zetta2",
-        "workplace_type": "Hybrid"
-      },
-      "posted_at": "2026-11-12T22:13:44Z",
-      "remote": true,
-      "source": "ashby",
-      "tags": [
-        "loc-preferred",
-        "watchlist"
-      ],
-      "title": "Forward Engineer / AI Developer - College Graduate Program",
-      "uid": "ashby:zetta2:28a44d44-b138-476f-acda-65384f1623dc",
-      "url": "https://jobs.ashbyhq.com/zetta2/28a44d44-b138-476f-acda-65384f1623dc"
-    },
-    "simplify:bask-health:ca8d4e99-7c1a-43f6-9730-cb0083351686": {
-      "company": "Bask Health",
-      "company_size": null,
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-12T07:12:04Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Frontend Engineer New Grad",
-      "uid": "simplify:bask-health:ca8d4e99-7c1a-43f6-9730-cb0083351686",
-      "url": "https://apply.workable.com/bask-health-1/j/95FB1074E4/apply"
-    },
-    "simplify:bask-health:33b98fd9-daf3-45e9-9fd7-4ea7b235bf9c": {
-      "company": "Bask Health",
-      "company_size": null,
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-12T07:12:03Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Junior Design Engineer",
-      "uid": "simplify:bask-health:33b98fd9-daf3-45e9-9fd7-4ea7b235bf9c",
-      "url": "https://apply.workable.com/bask-health-1/j/E8EA53DF48/apply"
     }
   }
 }

@@ -1,12 +1,12 @@
 {
-  "run_at": "2026-12-13T01:15:37Z",
-  "run_date": "2026-12-12",
+  "run_at": "2026-12-14T01:04:19Z",
+  "run_date": "2026-12-13",
   "bootstrap": false,
-  "runtime_seconds": 1.7,
+  "runtime_seconds": 0.6,
   "totals": {
     "feeds": 27,
     "errored": 0,
-    "matching": 47,
+    "matching": 42,
     "new": 0,
     "reported_new": 0
   },
@@ -40,7 +40,7 @@
     "ashby:fluidstack": {
       "source": "ashby",
       "company": "Fluidstack",
-      "fetched": 214,
+      "fetched": 213,
       "kept": 2,
       "new": 0,
       "error": null
@@ -64,7 +64,7 @@
     "ashby:marianaminerals": {
       "source": "ashby",
       "company": "Mariana Minerals",
-      "fetched": 98,
+      "fetched": 97,
       "kept": 0,
       "new": 0,
       "error": null
@@ -105,7 +105,7 @@
       "source": "ashby",
       "company": "ZettaSquared",
       "fetched": 5,
-      "kept": 1,
+      "kept": 0,
       "new": 0,
       "error": null
     },
@@ -161,7 +161,7 @@
       "source": "greenhouse",
       "company": "Orbis Operations",
       "fetched": 26,
-      "kept": 1,
+      "kept": 0,
       "new": 0,
       "error": null
     },
@@ -184,7 +184,7 @@
     "greenhouse:spacex": {
       "source": "greenhouse",
       "company": "SpaceX",
-      "fetched": 3481,
+      "fetched": 3483,
       "kept": 1,
       "new": 0,
       "error": null
@@ -224,8 +224,8 @@
     "simplify": {
       "source": "simplify",
       "company": null,
-      "fetched": 17965,
-      "kept": 34,
+      "fetched": 17884,
+      "kept": 31,
       "new": 0,
       "error": null
     }
