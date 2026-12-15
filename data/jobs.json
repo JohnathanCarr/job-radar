@@ -1,7 +1,216 @@
 {
-  "run_at": "2026-12-14T01:04:19Z",
-  "count": 42,
+  "run_at": "2026-12-15T06:46:17Z",
+  "count": 43,
   "jobs": {
+    "simplify:celestica:95ed956b-cce6-4ac7-92e6-4710d56abf6d": {
+      "company": "Celestica",
+      "company_size": null,
+      "first_seen": "2026-12-15",
+      "locations": [
+        "Austin, TX"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-15T02:54:05Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Software Engineer Graduate Development Program - Software",
+      "uid": "simplify:celestica:95ed956b-cce6-4ac7-92e6-4710d56abf6d",
+      "url": "https://careers.celestica.com/job/Austin-Engineer,-Software-Graduate-Development-Program-TX-73301/1458031533/?ats=successfactors"
+    },
+    "simplify:ryan:e1c3fea7-6fd4-4f7d-8b4b-4705b90a4596": {
+      "company": "Ryan",
+      "company_size": null,
+      "first_seen": "2026-12-15",
+      "locations": [
+        "Washington",
+        "Houston, TX",
+        "Plano, TX",
+        "Atlanta, GA"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's",
+          "Master's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-14T23:54:02Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Full Stack AI Engineer",
+      "uid": "simplify:ryan:e1c3fea7-6fd4-4f7d-8b4b-4705b90a4596",
+      "url": "https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1"
+    },
+    "simplify:european-dynamics:d22dbb51-a4fc-4ec2-95bc-c4b4194cda64": {
+      "company": "EUROPEAN DYNAMICS",
+      "company_size": null,
+      "first_seen": "2026-12-15",
+      "locations": [
+        "Remote in Finland",
+        "Remote in Poland",
+        "Remote in Portugal",
+        "Remote in Russia",
+        "Remote in Czechia",
+        "Remote in Slovenia",
+        "Remote in Germany",
+        "Remote in Belgium",
+        "Remote in North Macedonia",
+        "Remote in Norway",
+        "Remote in Slovakia",
+        "Remote in Belarus",
+        "Remote in Iceland",
+        "Remote in Monaco",
+        "Remote in Guernsey",
+        "Remote in Jersey",
+        "Remote in UK",
+        "Remote in Ireland",
+        "Remote in Ukraine",
+        "Remote in Greece",
+        "Remote in Faroe Islands",
+        "Remote in Andorra",
+        "Remote in Netherlands",
+        "Remote in Svalbard and Jan Mayen",
+        "Remote in Liechtenstein",
+        "Remote in Hungary",
+        "Remote in San Marino",
+        "Remote in Holy See (Vatican City State)",
+        "Remote in Bulgaria",
+        "Remote in Denmark",
+        "Remote in Malta",
+        "Remote in Albania",
+        "Remote in Serbia",
+        "Remote in Moldova",
+        "Remote in Isle of Man",
+        "Remote in Spain",
+        "Remote in Luxembourg",
+        "Remote in Sweden",
+        "Remote in Switzerland",
+        "Remote in Åland Islands",
+        "Remote in Gibraltar",
+        "Remote in Croatia",
+        "Remote in Montenegro",
+        "Remote in Romania",
+        "Remote in Latvia",
+        "Remote in Bosnia and Herzegovina",
+        "Remote in Austria",
+        "Remote in Italy",
+        "Remote in Lithuania",
+        "Remote in Estonia",
+        "Remote in France"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-14T15:31:31Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Junior Java Web Developer with German",
+      "uid": "simplify:european-dynamics:d22dbb51-a4fc-4ec2-95bc-c4b4194cda64",
+      "url": "https://apply.workable.com/european-dynamics/j/FB5FEAB4D8/apply"
+    },
+    "simplify:weekday-ai:33ef5292-f99c-4a01-89fc-c928185a05dd": {
+      "company": "Weekday AI",
+      "company_size": null,
+      "first_seen": "2026-12-15",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's",
+          "Master's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-14T09:32:45Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Software Engineer - AI Expert",
+      "uid": "simplify:weekday-ai:33ef5292-f99c-4a01-89fc-c928185a05dd",
+      "url": "https://apply.workable.com/weekday-1/j/06CE642BF0/apply"
+    },
+    "simplify:kafene:536f609d-0148-42fb-83f9-d7fbfc4ce289": {
+      "company": "Kafene",
+      "company_size": null,
+      "first_seen": "2026-12-15",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-14T00:00:00Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Revenue Operations Automation Engineer",
+      "uid": "simplify:kafene:536f609d-0148-42fb-83f9-d7fbfc4ce289",
+      "url": "https://jobs.ashbyhq.com/kafene/31972f87-adeb-482f-a44e-1af758ff1d7c/application?embed=true"
+    },
+    "simplify:procore-technologies:1a35e96e-0626-456d-9ada-a84cb1c66009": {
+      "company": "Procore Technologies",
+      "company_size": null,
+      "first_seen": "2026-12-15",
+      "locations": [
+        "Austin, TX"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-14T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Software Engineer - UIAM Permissions",
+      "uid": "simplify:procore-technologies:1a35e96e-0626-456d-9ada-a84cb1c66009",
+      "url": "https://procore.wd12.myworkdayjobs.com/Procore_External_Careers/job/US---Texas---Austin/Software-Engineer_R0019205"
+    },
     "simplify:bnsf-railway:0ec07291-13ab-4c54-9e72-6cd5860c6f55": {
       "company": "BNSF Railway",
       "company_size": null,
@@ -82,33 +291,6 @@
       "uid": "simplify:northrop-grumman:e769df77-f78f-44e9-9366-58fc08c75905",
       "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Remote/Associate-Data-Insight-Analyst---Data-Insight-Analyst_R10263452"
     },
-    "simplify:ctg:b3306615-0079-4c58-9488-9dee109b234b": {
-      "company": "CTG",
-      "company_size": null,
-      "first_seen": "2026-12-09",
-      "locations": [
-        "Dallas, TX",
-        "Virginia"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-08T19:41:00Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "Junior Software Developer",
-      "uid": "simplify:ctg:b3306615-0079-4c58-9488-9dee109b234b",
-      "url": "https://careers.ctg.com/jobs/20643?icims=1&lang=en-us"
-    },
     "simplify:pathward:047a78e5-b88c-4c90-8614-dd43ab6e23f6": {
       "company": "Pathward",
       "company_size": null,
@@ -134,33 +316,6 @@
       "title": "Software Engineer 1",
       "uid": "simplify:pathward:047a78e5-b88c-4c90-8614-dd43ab6e23f6",
       "url": "https://job-boards.greenhouse.io/pathward/jobs/6275418004"
-    },
-    "simplify:t-mobile:4545316d-c4da-4630-863b-999b376cf6dd": {
-      "company": "T-Mobile",
-      "company_size": null,
-      "first_seen": "2026-12-09",
-      "locations": [
-        "Frisco, TX",
-        "Bellevue, WA"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-08T00:00:00Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "Associate Software Engineer",
-      "uid": "simplify:t-mobile:4545316d-c4da-4630-863b-999b376cf6dd",
-      "url": "https://tmobile.wd1.myworkdayjobs.com/contractorconversion/job/Bellevue-Washington/Associate-Engineer--Software_REQ383432"
     },
     "simplify:gruve:a882788f-e959-49ab-960a-bcc496421c91": {
       "company": "Gruve",
@@ -483,32 +638,6 @@
       "title": "Data Analyst",
       "uid": "simplify:neurohire-ai:7d129901-669c-47f8-bef9-b772926f4811",
       "url": "https://apply.workable.com/neurohire-dot-a-i/j/EFA503D5EE/apply"
-    },
-    "simplify:bcbst:01d6f284-838b-4e6b-9d48-1049f46ba65b": {
-      "company": "BCBST",
-      "company_size": null,
-      "first_seen": "2026-12-04",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "AI/ML/Data",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-03T00:00:00Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Associate Data Engineer 1",
-      "uid": "simplify:bcbst:01d6f284-838b-4e6b-9d48-1049f46ba65b",
-      "url": "https://bcbst.wd1.myworkdayjobs.com/External/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-I_R-52187"
     },
     "ashby:fluidstack:8fb2a52c-9d51-4291-91ba-45b06919417d": {
       "company": "Fluidstack",
@@ -1034,55 +1163,6 @@
       "title": "Machine Learning Compiler Engineer - Machine Learning Engineering",
       "uid": "simplify:qualcomm:372dccd9-1f30-4e08-89c6-71ef714dfb33",
       "url": "https://qualcomm.eightfold.ai/careers/job/446722177119"
-    },
-    "simplify:emerson-electric:2bfd33ca-a576-43cf-b83d-428a0f935f05": {
-      "company": "Emerson Electric",
-      "company_size": null,
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Austin, TX"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Master's",
-          "PhD"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-13T23:04:51Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "Software Engineer - Applied AI",
-      "uid": "simplify:emerson-electric:2bfd33ca-a576-43cf-b83d-428a0f935f05",
-      "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013909"
-    },
-    "ashby:contoro:68192423-05e1-40fa-aa2b-f40ced4cb87b": {
-      "company": "Contoro",
-      "company_size": "S",
-      "first_seen": "2026-11-18",
-      "locations": [
-        "Austin, TX"
-      ],
-      "meta": {
-        "feed": "ashby:contoro",
-        "workplace_type": "OnSite"
-      },
-      "posted_at": "2026-11-13T17:35:56Z",
-      "remote": false,
-      "source": "ashby",
-      "tags": [
-        "loc-acceptable",
-        "watchlist"
-      ],
-      "title": "Remote Support Engineer, Deployment",
-      "uid": "ashby:contoro:68192423-05e1-40fa-aa2b-f40ced4cb87b",
-      "url": "https://jobs.ashbyhq.com/contoro/68192423-05e1-40fa-aa2b-f40ced4cb87b"
     }
   }
 }

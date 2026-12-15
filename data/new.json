@@ -1,5 +1,215 @@
 {
-  "run_at": "2026-12-14T01:04:19Z",
-  "count": 0,
-  "jobs": []
+  "run_at": "2026-12-15T06:46:17Z",
+  "count": 6,
+  "jobs": [
+    {
+      "company": "Ryan",
+      "company_size": null,
+      "first_seen": "2026-12-15",
+      "locations": [
+        "Washington",
+        "Houston, TX",
+        "Plano, TX",
+        "Atlanta, GA"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's",
+          "Master's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-14T23:54:02Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Full Stack AI Engineer",
+      "uid": "simplify:ryan:e1c3fea7-6fd4-4f7d-8b4b-4705b90a4596",
+      "url": "https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1"
+    },
+    {
+      "company": "EUROPEAN DYNAMICS",
+      "company_size": null,
+      "first_seen": "2026-12-15",
+      "locations": [
+        "Remote in Finland",
+        "Remote in Poland",
+        "Remote in Portugal",
+        "Remote in Russia",
+        "Remote in Czechia",
+        "Remote in Slovenia",
+        "Remote in Germany",
+        "Remote in Belgium",
+        "Remote in North Macedonia",
+        "Remote in Norway",
+        "Remote in Slovakia",
+        "Remote in Belarus",
+        "Remote in Iceland",
+        "Remote in Monaco",
+        "Remote in Guernsey",
+        "Remote in Jersey",
+        "Remote in UK",
+        "Remote in Ireland",
+        "Remote in Ukraine",
+        "Remote in Greece",
+        "Remote in Faroe Islands",
+        "Remote in Andorra",
+        "Remote in Netherlands",
+        "Remote in Svalbard and Jan Mayen",
+        "Remote in Liechtenstein",
+        "Remote in Hungary",
+        "Remote in San Marino",
+        "Remote in Holy See (Vatican City State)",
+        "Remote in Bulgaria",
+        "Remote in Denmark",
+        "Remote in Malta",
+        "Remote in Albania",
+        "Remote in Serbia",
+        "Remote in Moldova",
+        "Remote in Isle of Man",
+        "Remote in Spain",
+        "Remote in Luxembourg",
+        "Remote in Sweden",
+        "Remote in Switzerland",
+        "Remote in Åland Islands",
+        "Remote in Gibraltar",
+        "Remote in Croatia",
+        "Remote in Montenegro",
+        "Remote in Romania",
+        "Remote in Latvia",
+        "Remote in Bosnia and Herzegovina",
+        "Remote in Austria",
+        "Remote in Italy",
+        "Remote in Lithuania",
+        "Remote in Estonia",
+        "Remote in France"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-14T15:31:31Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Junior Java Web Developer with German",
+      "uid": "simplify:european-dynamics:d22dbb51-a4fc-4ec2-95bc-c4b4194cda64",
+      "url": "https://apply.workable.com/european-dynamics/j/FB5FEAB4D8/apply"
+    },
+    {
+      "company": "Weekday AI",
+      "company_size": null,
+      "first_seen": "2026-12-15",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's",
+          "Master's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-14T09:32:45Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Software Engineer - AI Expert",
+      "uid": "simplify:weekday-ai:33ef5292-f99c-4a01-89fc-c928185a05dd",
+      "url": "https://apply.workable.com/weekday-1/j/06CE642BF0/apply"
+    },
+    {
+      "company": "Kafene",
+      "company_size": null,
+      "first_seen": "2026-12-15",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-14T00:00:00Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Revenue Operations Automation Engineer",
+      "uid": "simplify:kafene:536f609d-0148-42fb-83f9-d7fbfc4ce289",
+      "url": "https://jobs.ashbyhq.com/kafene/31972f87-adeb-482f-a44e-1af758ff1d7c/application?embed=true"
+    },
+    {
+      "company": "Celestica",
+      "company_size": null,
+      "first_seen": "2026-12-15",
+      "locations": [
+        "Austin, TX"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-15T02:54:05Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Software Engineer Graduate Development Program - Software",
+      "uid": "simplify:celestica:95ed956b-cce6-4ac7-92e6-4710d56abf6d",
+      "url": "https://careers.celestica.com/job/Austin-Engineer,-Software-Graduate-Development-Program-TX-73301/1458031533/?ats=successfactors"
+    },
+    {
+      "company": "Procore Technologies",
+      "company_size": null,
+      "first_seen": "2026-12-15",
+      "locations": [
+        "Austin, TX"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-14T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Software Engineer - UIAM Permissions",
+      "uid": "simplify:procore-technologies:1a35e96e-0626-456d-9ada-a84cb1c66009",
+      "url": "https://procore.wd12.myworkdayjobs.com/Procore_External_Careers/job/US---Texas---Austin/Software-Engineer_R0019205"
+    }
+  ]
 }
