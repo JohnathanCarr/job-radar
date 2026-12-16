@@ -61,3 +61,19 @@
   ats: workday
   careers_url: https://westlake.wd1.myworkdayjobs.com/westlake
   why: "Houston industrial/chemicals"
+
+# --- Houston energy tech without a pollable ATS (added 2026-12-16) ----------
+- name: Sage Geosystems
+  ats: none
+  careers_url: https://www.sagegeosystems.com/contact
+  why: "Houston geothermal / energy storage; no job board, applications go to careers@sagegeosystems.com. Cold-emailed 2026-12-16"
+
+- name: Quidnet Energy
+  ats: custom
+  careers_url: https://quidnetenergy.com/careers/
+  why: "Houston geothermal energy storage startup"
+
+- name: Syzygy Plasmonics
+  ats: custom
+  careers_url: https://plasmonics.tech/
+  why: "Houston light-driven chemical reactors; careers page on company site"

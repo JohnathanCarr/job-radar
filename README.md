@@ -8,6 +8,40 @@ not a job board's "posted" date.
 No LLM calls, scoring, or personal data. Output is read by a separate triage task from
 `https://raw.githubusercontent.com/<owner>/job-radar/main/data/new.json`.
 
+## Pipeline
+
+| Time (CT) | Step | Writes |
+|---|---|---|
+| ~03:17 | `job-radar` (this repo, GitHub Actions) polls ATS boards + Simplify | `data/new.json` |
+| ~06:30 | Agency sweep (Claude Duet) browses the enabled agencies in `config/agencies.yaml` | tracker tab **Agency Staging** |
+| 08:00 | Triage (scheduled Claude task) dedupes both inputs, applies gates, scores Fit 1-5 | tracker tab **Inbox** |
+
+Agency job boards have no shared ATS or public API, and several sit behind bot protection, so
+they are browsed by an agent rather than polled from GitHub Actions. All scoring stays in triage
+so every source is judged by the same rules.
+
+### Agency Staging contract
+
+One row per posting, written by the sweep, read by triage. Columns in order:
+
+| Column | Notes |
+|---|---|
+| `uid` | `agency:<slug>:<job id from the posting URL>` |
+| `source` | always `agency` |
+| `agency` | name as in `agencies.yaml` |
+| `title` | as posted |
+| `location` | as posted |
+| `employment_type` | `contract`, `contract-to-hire`, `permanent`, or blank |
+| `pay` | as posted, e.g. `57-66 USD/hr` |
+| `url` | posting URL |
+| `posted_at` | `YYYY-MM-DD` or blank |
+| `first_seen` | `YYYY-MM-DD`, date the sweep first wrote the row |
+| `recruiter` | only if the posting names one |
+| `client_hidden` | `true` when the posting only says "our client" |
+| `processed` | blank; triage sets `YYYY-MM-DD` after reading the row |
+
+Triage applies `config/filters.yaml` title and location rules to agency rows too.
+
 ## Run
 
 ```bash
@@ -53,6 +87,8 @@ Simplify sponsorship tags `us-citizen-required`, `no-sponsorship`, `offers-spons
 - `config/watchlist.yaml`: companies polled directly. Workday `site` can be a list.
 - `config/filters.yaml`: title/location/age rules.
 - `config/unsupported.yaml`: companies on iCIMS/Oracle/SuccessFactors, to check by hand.
+- `config/agencies.yaml`: staffing agencies for the agency sweep, with search URLs per metro and
+  the LinkedIn search string triage uses for "Find a contact". Not read by `radar.main`.
 
 ## Where live data differed from the brief (verified 2026-11-18)
 

@@ -1,0 +1,135 @@
+# Staffing agencies that post client roles on their own job boards.
+# Not polled by radar.main. Read from the raw GitHub URL by:
+#   - the Duet agency sweep (browses each enabled agency, writes rows to the tracker's
+#     "Agency Staging" tab)
+#   - the triage task (fills "Find a contact" from `linkedin` for agency rows)
+#
+# tier:     duet (browser sweep) | scrape (future radar adapter) | manual (check by hand)
+# enabled:  only enabled agencies are swept. Start small: Duet's runs count toward plan usage.
+# searches: job-search page per metro. Houston ~45 mi covers Katy, Clear Lake, Pearland,
+#           The Woodlands and Sugar Land. Austin ~30 mi. Blank = Duet finds the page on its
+#           first run and reports the URL so it can be filled in here.
+# verified: date a search URL was confirmed to load the expected listings.
+
+metros:
+  houston: {center: "Houston, TX", radius_mi: 45}
+  austin:  {center: "Austin, TX",  radius_mi: 30}
+
+keywords: [software developer, software engineer, full stack, python developer,
+           react developer, AI engineer, application developer, integration developer]
+
+agencies:
+  - name: Robert Half
+    tier: duet
+    enabled: true
+    site: https://www.roberthalf.com
+    searches:
+      houston: https://www.roberthalf.com/us/en/jobs/houston-tx/technology
+      austin: https://www.roberthalf.com/us/en/jobs/austin-tx/technology
+    verified: {houston: 2026-12-16}
+    linkedin: '"Robert Half" technology recruiter Houston'
+    notes: "Server-rendered list, ?pagenumber=N for more pages. Job ID is in the URL path."
+
+  - name: Insight Global
+    tier: duet
+    enabled: true
+    site: https://insightglobal.com
+    searches:
+      houston: https://insightglobal.com/jobs/results.aspx?zip=Houston,%20Texas&rd=45&miles=False&remote=False
+      austin: https://insightglobal.com/jobs/results.aspx?zip=Austin,%20Texas&rd=30&miles=False&remote=False
+    verified: {}
+    linkedin: '"Insight Global" technical recruiter Houston'
+    notes: "Job detail links carry atlis_id=<GUID>; use it as the job ID."
+
+  - name: TEKsystems
+    tier: duet
+    enabled: true
+    site: https://www.teksystems.com
+    searches: {houston: "", austin: ""}
+    verified: {}
+    linkedin: 'TEKsystems technical recruiter Houston'
+    notes: "Postings usually say W2 only, no sponsorship."
+
+  - name: Kforce
+    tier: duet
+    enabled: true
+    site: https://www.kforce.com
+    searches: {houston: "", austin: ""}
+    verified: {}
+    linkedin: 'Kforce technology recruiter Houston'
+
+  - name: Apex Systems
+    tier: duet
+    enabled: true
+    site: https://www.apexsystems.com
+    searches: {houston: "", austin: ""}
+    verified: {}
+    linkedin: '"Apex Systems" technical recruiter Houston'
+
+  - name: Motion Recruitment
+    tier: duet
+    enabled: true
+    site: https://motionrecruitment.com
+    searches: {houston: "", austin: ""}
+    verified: {}
+    linkedin: '"Motion Recruitment" technical recruiter Houston'
+
+  # --- Enable after the first week, once usage and accuracy look right ------------
+  - name: Frontline Source Group
+    tier: duet
+    enabled: false
+    site: https://www.frontlinesourcegroup.com
+    searches: {houston: "", austin: ""}
+    verified: {}
+    linkedin: '"Frontline Source Group" IT recruiter Houston'
+    notes: "Texas-based; Houston Galleria office."
+
+  - name: Procom
+    tier: duet
+    enabled: false
+    site: https://procomservices.com
+    searches: {houston: "", austin: ""}
+    verified: {}
+    linkedin: 'Procom technical recruiter Houston'
+
+  - name: Jobot
+    tier: duet
+    enabled: false
+    site: https://jobot.com
+    searches: {houston: "", austin: ""}
+    verified: {}
+    linkedin: 'Jobot software recruiter Houston'
+
+  - name: Beacon Hill
+    tier: duet
+    enabled: false
+    site: https://www.beaconhillstaffing.com
+    searches: {houston: "", austin: ""}
+    verified: {}
+    linkedin: '"Beacon Hill" technology recruiter Houston'
+
+  - name: Airswift
+    tier: duet
+    enabled: false
+    site: https://www.airswift.com
+    searches: {houston: "", austin: ""}
+    verified: {}
+    linkedin: 'Airswift recruiter Houston software'
+    notes: "Energy-sector staffing."
+
+  - name: Paladin
+    tier: manual
+    enabled: false
+    site: ""
+    searches: {houston: "", austin: ""}
+    verified: {}
+    linkedin: 'Paladin Consulting recruiter Houston'
+    notes: "Existing recruiter relationship; contact directly rather than sweeping."
+
+  - name: Harvey Nash
+    tier: manual
+    enabled: false
+    site: ""
+    searches: {houston: "", austin: ""}
+    verified: {}
+    linkedin: '"Harvey Nash" recruiter Houston'

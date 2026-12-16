@@ -92,6 +92,21 @@
   city: Remote
   why: "radar.suggest: remote-US full stack roles"
 
+# --- Houston energy tech on Greenhouse (added 2026-12-16; slugs seen on live job-board URLs) ---
+- name: Fervo Energy
+  ats: greenhouse
+  slug: fervoenergy
+  size: M
+  city: Houston
+  why: "Houston next-gen geothermal; mostly field roles, catch the occasional software/data opening"
+
+- name: ON.energy
+  ats: greenhouse
+  slug: onenergy
+  size: S
+  city: Houston
+  why: "Houston energy storage / power for data centers; software and controls roles"
+
 # --- Texas companies on Lever --------------------------------------------
 - name: Waabi
   ats: lever
