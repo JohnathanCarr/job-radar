@@ -14,9 +14,12 @@ location:
   # Word boundaries (\b) keep e.g. 'addison' from matching 'Madison, WI'.
   preferred:   # scores higher in triage; all are kept
     - '(?i)\b(houston|katy|sugar land|the woodlands|spring, tx|cypress, tx|pearland|conroe|humble|league city)\b'
+    # Clear Lake / NASA corridor, southwest, north and east suburbs. City names shared with
+    # other states carry ", tx" (normalize_location turns "Texas" into "TX").
+    - '(?i)\b(clear lake|webster|friendswood|seabrook|nassau bay|kemah|missouri city|richmond, tx|rosenberg|fulshear|tomball|kingwood|baytown|pasadena, tx|deer park|la porte|stafford, tx|bellaire, tx)\b'
     - '(?i)\bremote\b'
   acceptable:
-    - '(?i)\b(austin|round rock|cedar park|georgetown, tx|san marcos)\b'
+    - '(?i)\b(austin|round rock|cedar park|georgetown, tx|san marcos|pflugerville|leander|kyle, tx|buda)\b'
     - '(?i)\b(dallas|fort worth|plano|frisco|irving|richardson|addison|arlington, tx|mckinney|allen, tx)\b'
   include_other_us: false     # if true, keep other US locations tagged "other-us"
   remote_must_be_us: true     # drop "Remote in Canada", "Remote - UK", etc. when no US option exists
