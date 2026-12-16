@@ -1,127 +1,52 @@
 {
-  "run_at": "2026-12-16T04:23:39Z",
-  "count": 4,
+  "run_at": "2026-12-16T19:29:52Z",
+  "count": 2,
   "jobs": [
     {
-      "company": "Impiricus",
-      "company_size": null,
-      "first_seen": "2026-12-15",
+      "company": "Quora",
+      "company_size": "M",
+      "first_seen": "2026-12-16",
       "locations": [
-        "Remote in USA",
-        "NYC",
-        "Atlanta, GA"
+        "Remote - Multiple Locations",
+        "United States",
+        "Canada"
       ],
       "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
+        "feed": "ashby:quora",
+        "workplace_type": "Remote"
       },
-      "posted_at": "2026-12-15T21:44:23Z",
+      "posted_at": "2026-12-16T18:13:24Z",
       "remote": true,
-      "source": "simplify",
+      "source": "ashby",
       "tags": [
         "loc-preferred",
-        "simplify"
+        "watchlist"
       ],
-      "title": "Software Engineer",
-      "uid": "simplify:impiricus:f41dd550-f235-4648-9c05-2b8594a6430f",
-      "url": "https://job-boards.greenhouse.io/impiricus/jobs/5511994008"
+      "title": "Software Engineer New Grad, Machine Learning Platform - Quora (Remote)",
+      "uid": "ashby:quora:cf34f80e-fe5c-454d-bc9a-4c59993ffda0",
+      "url": "https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0"
     },
     {
-      "company": "Accenture",
-      "company_size": null,
-      "first_seen": "2026-12-15",
+      "company": "SpaceX",
+      "company_size": "L",
+      "first_seen": "2026-12-16",
       "locations": [
-        "Boston, MA",
-        "Seattle, WA",
-        "Houston, TX",
-        "SF",
-        "Austin, TX",
-        "Detroit, MI",
-        "LA",
-        "Morristown, NJ",
-        "Dallas, TX",
-        "Philadelphia, PA",
-        "Chicago, IL",
-        "Charlotte, NC",
-        "Arlington County, Arlington, VA",
-        "Minneapolis, MN",
-        "Atlanta, GA"
+        "Austin, TX"
       ],
       "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
+        "feed": "greenhouse:spacex",
+        "posted_at_field": "first_published"
       },
-      "posted_at": "2026-12-15T00:00:00Z",
+      "posted_at": "2026-12-16T17:50:39Z",
       "remote": false,
-      "source": "simplify",
+      "source": "greenhouse",
       "tags": [
-        "loc-preferred",
-        "simplify"
+        "loc-acceptable",
+        "watchlist"
       ],
-      "title": "AI Native Engineer - Technology",
-      "uid": "simplify:accenture:0a7be47b-cac7-43f0-969f-5e7d93def818",
-      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/IL---Chicago/Entry-Level-Technology-Development-Program---Full-Time-AI-Native-Analyst---NAELFY27_R00372691"
-    },
-    {
-      "company": "CoW DAO",
-      "company_size": null,
-      "first_seen": "2026-12-15",
-      "locations": [
-        "Remote in Portugal",
-        "Remote in Germany",
-        "Remote in UK",
-        "Remote in Italy"
-      ],
-      "meta": {
-        "category": "AI/ML/Data",
-        "degrees": [],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-15T00:00:00Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Software/Data Engineer",
-      "uid": "simplify:cow-dao:f5ed0634-c631-4daa-aec2-8c222d83926e",
-      "url": "https://jobs.ashbyhq.com/cow-dao/c4e8320d-9032-4777-84d5-95abc29f8ad8/application?embed=true"
-    },
-    {
-      "company": "Vermeer",
-      "company_size": null,
-      "first_seen": "2026-12-15",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-15T00:00:00Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "IT Software Engineer",
-      "uid": "simplify:vermeer:0fc8f5f3-65a5-4714-a171-a04daa447771",
-      "url": "https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/USA---Remote/IT-Software-Engineer_REQ-22659"
+      "title": "Full Stack Analyst, Marketing",
+      "uid": "greenhouse:spacex:8989102002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8989102002?gh_jid=8989102002"
     }
   ]
 }

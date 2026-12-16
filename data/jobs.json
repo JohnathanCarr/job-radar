@@ -1,7 +1,53 @@
 {
-  "run_at": "2026-12-16T04:23:39Z",
-  "count": 45,
+  "run_at": "2026-12-16T19:29:52Z",
+  "count": 47,
   "jobs": {
+    "ashby:quora:cf34f80e-fe5c-454d-bc9a-4c59993ffda0": {
+      "company": "Quora",
+      "company_size": "M",
+      "first_seen": "2026-12-16",
+      "locations": [
+        "Remote - Multiple Locations",
+        "United States",
+        "Canada"
+      ],
+      "meta": {
+        "feed": "ashby:quora",
+        "workplace_type": "Remote"
+      },
+      "posted_at": "2026-12-16T18:13:24Z",
+      "remote": true,
+      "source": "ashby",
+      "tags": [
+        "loc-preferred",
+        "watchlist"
+      ],
+      "title": "Software Engineer New Grad, Machine Learning Platform - Quora (Remote)",
+      "uid": "ashby:quora:cf34f80e-fe5c-454d-bc9a-4c59993ffda0",
+      "url": "https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0"
+    },
+    "greenhouse:spacex:8989102002": {
+      "company": "SpaceX",
+      "company_size": "L",
+      "first_seen": "2026-12-16",
+      "locations": [
+        "Austin, TX"
+      ],
+      "meta": {
+        "feed": "greenhouse:spacex",
+        "posted_at_field": "first_published"
+      },
+      "posted_at": "2026-12-16T17:50:39Z",
+      "remote": false,
+      "source": "greenhouse",
+      "tags": [
+        "loc-acceptable",
+        "watchlist"
+      ],
+      "title": "Full Stack Analyst, Marketing",
+      "uid": "greenhouse:spacex:8989102002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8989102002?gh_jid=8989102002"
+    },
     "simplify:impiricus:f41dd550-f235-4648-9c05-2b8594a6430f": {
       "company": "Impiricus",
       "company_size": null,
