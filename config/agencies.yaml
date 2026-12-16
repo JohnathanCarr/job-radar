@@ -39,7 +39,7 @@ agencies:
       austin: https://insightglobal.com/jobs/results.aspx?zip=Austin,%20Texas&rd=30&miles=False&remote=False
     verified: {}
     linkedin: '"Insight Global" technical recruiter Houston'
-    notes: "Job detail links carry atlis_id=<GUID>; use it as the job ID."
+    notes: "New job board (2026-12) shows no job ID or per-posting link. Old results.aspx link redirects to the Houston developer search, 45 mi. If no ID: uid = agency:insight-global:<title-slug>:<location-slug>, url = the search page."
 
   - name: TEKsystems
     tier: duet
@@ -57,6 +57,7 @@ agencies:
     searches: {houston: "", austin: ""}
     verified: {}
     linkedin: 'Kforce technology recruiter Houston'
+    notes: "Search page did not finish loading on 2026-12-16. Disable if it fails 3 runs in a row."
 
   - name: Apex Systems
     tier: duet
@@ -67,17 +68,19 @@ agencies:
     linkedin: '"Apex Systems" technical recruiter Houston'
 
   - name: Motion Recruitment
-    tier: duet
-    enabled: true
+    tier: manual
+    enabled: false
     site: https://motionrecruitment.com
     searches: {houston: "", austin: ""}
     verified: {}
     linkedin: '"Motion Recruitment" technical recruiter Houston'
+    notes: "robots.txt blocks Anthropic agents (sweep 2026-12-16). Check by hand or reach a recruiter on LinkedIn."
 
   # --- Enable after the first week, once usage and accuracy look right ------------
+  # (Frontline Source Group enabled 2026-12-16 in place of Motion Recruitment.)
   - name: Frontline Source Group
     tier: duet
-    enabled: false
+    enabled: true
     site: https://www.frontlinesourcegroup.com
     searches: {houston: "", austin: ""}
     verified: {}
