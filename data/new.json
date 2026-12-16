@@ -1,93 +1,55 @@
 {
-  "run_at": "2026-12-15T06:46:17Z",
-  "count": 6,
+  "run_at": "2026-12-16T04:23:39Z",
+  "count": 4,
   "jobs": [
     {
-      "company": "Ryan",
+      "company": "Impiricus",
       "company_size": null,
       "first_seen": "2026-12-15",
       "locations": [
-        "Washington",
-        "Houston, TX",
-        "Plano, TX",
+        "Remote in USA",
+        "NYC",
         "Atlanta, GA"
       ],
       "meta": {
         "category": "Software",
         "degrees": [
-          "Bachelor's",
-          "Master's"
+          "Bachelor's"
         ],
         "feed": "simplify",
         "sponsorship": "Other"
       },
-      "posted_at": "2026-12-14T23:54:02Z",
-      "remote": false,
+      "posted_at": "2026-12-15T21:44:23Z",
+      "remote": true,
       "source": "simplify",
       "tags": [
         "loc-preferred",
         "simplify"
       ],
-      "title": "Full Stack AI Engineer",
-      "uid": "simplify:ryan:e1c3fea7-6fd4-4f7d-8b4b-4705b90a4596",
-      "url": "https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1"
+      "title": "Software Engineer",
+      "uid": "simplify:impiricus:f41dd550-f235-4648-9c05-2b8594a6430f",
+      "url": "https://job-boards.greenhouse.io/impiricus/jobs/5511994008"
     },
     {
-      "company": "EUROPEAN DYNAMICS",
+      "company": "Accenture",
       "company_size": null,
       "first_seen": "2026-12-15",
       "locations": [
-        "Remote in Finland",
-        "Remote in Poland",
-        "Remote in Portugal",
-        "Remote in Russia",
-        "Remote in Czechia",
-        "Remote in Slovenia",
-        "Remote in Germany",
-        "Remote in Belgium",
-        "Remote in North Macedonia",
-        "Remote in Norway",
-        "Remote in Slovakia",
-        "Remote in Belarus",
-        "Remote in Iceland",
-        "Remote in Monaco",
-        "Remote in Guernsey",
-        "Remote in Jersey",
-        "Remote in UK",
-        "Remote in Ireland",
-        "Remote in Ukraine",
-        "Remote in Greece",
-        "Remote in Faroe Islands",
-        "Remote in Andorra",
-        "Remote in Netherlands",
-        "Remote in Svalbard and Jan Mayen",
-        "Remote in Liechtenstein",
-        "Remote in Hungary",
-        "Remote in San Marino",
-        "Remote in Holy See (Vatican City State)",
-        "Remote in Bulgaria",
-        "Remote in Denmark",
-        "Remote in Malta",
-        "Remote in Albania",
-        "Remote in Serbia",
-        "Remote in Moldova",
-        "Remote in Isle of Man",
-        "Remote in Spain",
-        "Remote in Luxembourg",
-        "Remote in Sweden",
-        "Remote in Switzerland",
-        "Remote in Åland Islands",
-        "Remote in Gibraltar",
-        "Remote in Croatia",
-        "Remote in Montenegro",
-        "Remote in Romania",
-        "Remote in Latvia",
-        "Remote in Bosnia and Herzegovina",
-        "Remote in Austria",
-        "Remote in Italy",
-        "Remote in Lithuania",
-        "Remote in Estonia",
-        "Remote in France"
+        "Boston, MA",
+        "Seattle, WA",
+        "Houston, TX",
+        "SF",
+        "Austin, TX",
+        "Detroit, MI",
+        "LA",
+        "Morristown, NJ",
+        "Dallas, TX",
+        "Philadelphia, PA",
+        "Chicago, IL",
+        "Charlotte, NC",
+        "Arlington County, Arlington, VA",
+        "Minneapolis, MN",
+        "Atlanta, GA"
       ],
       "meta": {
         "category": "Software",
@@ -97,74 +59,50 @@
         "feed": "simplify",
         "sponsorship": "Other"
       },
-      "posted_at": "2026-12-14T15:31:31Z",
-      "remote": true,
+      "posted_at": "2026-12-15T00:00:00Z",
+      "remote": false,
       "source": "simplify",
       "tags": [
         "loc-preferred",
         "simplify"
       ],
-      "title": "Junior Java Web Developer with German",
-      "uid": "simplify:european-dynamics:d22dbb51-a4fc-4ec2-95bc-c4b4194cda64",
-      "url": "https://apply.workable.com/european-dynamics/j/FB5FEAB4D8/apply"
+      "title": "AI Native Engineer - Technology",
+      "uid": "simplify:accenture:0a7be47b-cac7-43f0-969f-5e7d93def818",
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/IL---Chicago/Entry-Level-Technology-Development-Program---Full-Time-AI-Native-Analyst---NAELFY27_R00372691"
     },
     {
-      "company": "Weekday AI",
+      "company": "CoW DAO",
       "company_size": null,
       "first_seen": "2026-12-15",
       "locations": [
-        "Remote in USA"
+        "Remote in Portugal",
+        "Remote in Germany",
+        "Remote in UK",
+        "Remote in Italy"
       ],
       "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's",
-          "Master's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-14T09:32:45Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Software Engineer - AI Expert",
-      "uid": "simplify:weekday-ai:33ef5292-f99c-4a01-89fc-c928185a05dd",
-      "url": "https://apply.workable.com/weekday-1/j/06CE642BF0/apply"
-    },
-    {
-      "company": "Kafene",
-      "company_size": null,
-      "first_seen": "2026-12-15",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "Software",
+        "category": "AI/ML/Data",
         "degrees": [],
         "feed": "simplify",
         "sponsorship": "Other"
       },
-      "posted_at": "2026-12-14T00:00:00Z",
+      "posted_at": "2026-12-15T00:00:00Z",
       "remote": true,
       "source": "simplify",
       "tags": [
         "loc-preferred",
         "simplify"
       ],
-      "title": "Revenue Operations Automation Engineer",
-      "uid": "simplify:kafene:536f609d-0148-42fb-83f9-d7fbfc4ce289",
-      "url": "https://jobs.ashbyhq.com/kafene/31972f87-adeb-482f-a44e-1af758ff1d7c/application?embed=true"
+      "title": "Software/Data Engineer",
+      "uid": "simplify:cow-dao:f5ed0634-c631-4daa-aec2-8c222d83926e",
+      "url": "https://jobs.ashbyhq.com/cow-dao/c4e8320d-9032-4777-84d5-95abc29f8ad8/application?embed=true"
     },
     {
-      "company": "Celestica",
+      "company": "Vermeer",
       "company_size": null,
       "first_seen": "2026-12-15",
       "locations": [
-        "Austin, TX"
+        "Remote in USA"
       ],
       "meta": {
         "category": "Software",
@@ -174,42 +112,16 @@
         "feed": "simplify",
         "sponsorship": "Other"
       },
-      "posted_at": "2026-12-15T02:54:05Z",
-      "remote": false,
+      "posted_at": "2026-12-15T00:00:00Z",
+      "remote": true,
       "source": "simplify",
       "tags": [
-        "loc-acceptable",
+        "loc-preferred",
         "simplify"
       ],
-      "title": "Software Engineer Graduate Development Program - Software",
-      "uid": "simplify:celestica:95ed956b-cce6-4ac7-92e6-4710d56abf6d",
-      "url": "https://careers.celestica.com/job/Austin-Engineer,-Software-Graduate-Development-Program-TX-73301/1458031533/?ats=successfactors"
-    },
-    {
-      "company": "Procore Technologies",
-      "company_size": null,
-      "first_seen": "2026-12-15",
-      "locations": [
-        "Austin, TX"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-14T00:00:00Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "Software Engineer - UIAM Permissions",
-      "uid": "simplify:procore-technologies:1a35e96e-0626-456d-9ada-a84cb1c66009",
-      "url": "https://procore.wd12.myworkdayjobs.com/Procore_External_Careers/job/US---Texas---Austin/Software-Engineer_R0019205"
+      "title": "IT Software Engineer",
+      "uid": "simplify:vermeer:0fc8f5f3-65a5-4714-a171-a04daa447771",
+      "url": "https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/USA---Remote/IT-Software-Engineer_REQ-22659"
     }
   ]
 }

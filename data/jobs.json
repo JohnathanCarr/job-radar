@@ -1,7 +1,35 @@
 {
-  "run_at": "2026-12-15T06:46:17Z",
-  "count": 43,
+  "run_at": "2026-12-16T04:23:39Z",
+  "count": 45,
   "jobs": {
+    "simplify:impiricus:f41dd550-f235-4648-9c05-2b8594a6430f": {
+      "company": "Impiricus",
+      "company_size": null,
+      "first_seen": "2026-12-15",
+      "locations": [
+        "Remote in USA",
+        "NYC",
+        "Atlanta, GA"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-15T21:44:23Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Software Engineer",
+      "uid": "simplify:impiricus:f41dd550-f235-4648-9c05-2b8594a6430f",
+      "url": "https://job-boards.greenhouse.io/impiricus/jobs/5511994008"
+    },
     "simplify:celestica:95ed956b-cce6-4ac7-92e6-4710d56abf6d": {
       "company": "Celestica",
       "company_size": null,
@@ -27,6 +55,99 @@
       "title": "Software Engineer Graduate Development Program - Software",
       "uid": "simplify:celestica:95ed956b-cce6-4ac7-92e6-4710d56abf6d",
       "url": "https://careers.celestica.com/job/Austin-Engineer,-Software-Graduate-Development-Program-TX-73301/1458031533/?ats=successfactors"
+    },
+    "simplify:accenture:0a7be47b-cac7-43f0-969f-5e7d93def818": {
+      "company": "Accenture",
+      "company_size": null,
+      "first_seen": "2026-12-15",
+      "locations": [
+        "Boston, MA",
+        "Seattle, WA",
+        "Houston, TX",
+        "SF",
+        "Austin, TX",
+        "Detroit, MI",
+        "LA",
+        "Morristown, NJ",
+        "Dallas, TX",
+        "Philadelphia, PA",
+        "Chicago, IL",
+        "Charlotte, NC",
+        "Arlington County, Arlington, VA",
+        "Minneapolis, MN",
+        "Atlanta, GA"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-15T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "AI Native Engineer - Technology",
+      "uid": "simplify:accenture:0a7be47b-cac7-43f0-969f-5e7d93def818",
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/IL---Chicago/Entry-Level-Technology-Development-Program---Full-Time-AI-Native-Analyst---NAELFY27_R00372691"
+    },
+    "simplify:cow-dao:f5ed0634-c631-4daa-aec2-8c222d83926e": {
+      "company": "CoW DAO",
+      "company_size": null,
+      "first_seen": "2026-12-15",
+      "locations": [
+        "Remote in Portugal",
+        "Remote in Germany",
+        "Remote in UK",
+        "Remote in Italy"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-15T00:00:00Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Software/Data Engineer",
+      "uid": "simplify:cow-dao:f5ed0634-c631-4daa-aec2-8c222d83926e",
+      "url": "https://jobs.ashbyhq.com/cow-dao/c4e8320d-9032-4777-84d5-95abc29f8ad8/application?embed=true"
+    },
+    "simplify:vermeer:0fc8f5f3-65a5-4714-a171-a04daa447771": {
+      "company": "Vermeer",
+      "company_size": null,
+      "first_seen": "2026-12-15",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-15T00:00:00Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "IT Software Engineer",
+      "uid": "simplify:vermeer:0fc8f5f3-65a5-4714-a171-a04daa447771",
+      "url": "https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/USA---Remote/IT-Software-Engineer_REQ-22659"
     },
     "simplify:ryan:e1c3fea7-6fd4-4f7d-8b4b-4705b90a4596": {
       "company": "Ryan",
@@ -161,30 +282,6 @@
       "uid": "simplify:weekday-ai:33ef5292-f99c-4a01-89fc-c928185a05dd",
       "url": "https://apply.workable.com/weekday-1/j/06CE642BF0/apply"
     },
-    "simplify:kafene:536f609d-0148-42fb-83f9-d7fbfc4ce289": {
-      "company": "Kafene",
-      "company_size": null,
-      "first_seen": "2026-12-15",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-14T00:00:00Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Revenue Operations Automation Engineer",
-      "uid": "simplify:kafene:536f609d-0148-42fb-83f9-d7fbfc4ce289",
-      "url": "https://jobs.ashbyhq.com/kafene/31972f87-adeb-482f-a44e-1af758ff1d7c/application?embed=true"
-    },
     "simplify:procore-technologies:1a35e96e-0626-456d-9ada-a84cb1c66009": {
       "company": "Procore Technologies",
       "company_size": null,
@@ -263,33 +360,6 @@
       "title": "AI Graduate",
       "uid": "simplify:cameramatics:b6d6a66c-0152-4244-b4a4-ffc6b89822ca",
       "url": "https://cameramatics-1639649453.teamtailor.com/jobs/8799822-ai-graduate-on-site?ats=teamtailor"
-    },
-    "simplify:northrop-grumman:e769df77-f78f-44e9-9366-58fc08c75905": {
-      "company": "Northrop Grumman",
-      "company_size": null,
-      "first_seen": "2026-12-09",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "AI/ML/Data",
-        "degrees": [
-          "Bachelor's",
-          "Master's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-09T00:00:00Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Associate Data Insight Analyst / Data Insight Analyst",
-      "uid": "simplify:northrop-grumman:e769df77-f78f-44e9-9366-58fc08c75905",
-      "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Remote/Associate-Data-Insight-Analyst---Data-Insight-Analyst_R10263452"
     },
     "simplify:pathward:047a78e5-b88c-4c90-8614-dd43ab6e23f6": {
       "company": "Pathward",
@@ -418,32 +488,6 @@
       "title": "Associate Software Engineer",
       "uid": "simplify:dhi-group:c04ecdf1-d5a2-4f0b-93ef-10b07851120b",
       "url": "https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003"
-    },
-    "simplify:everfox:e4c9afac-dcb1-4148-a536-45c045b8ed97": {
-      "company": "Everfox",
-      "company_size": null,
-      "first_seen": "2026-12-08",
-      "locations": [
-        "Richardson, TX"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-07T00:00:00Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "Software Engineer 1",
-      "uid": "simplify:everfox:e4c9afac-dcb1-4148-a536-45c045b8ed97",
-      "url": "https://evergreenix.wd1.myworkdayjobs.com/external-careers2/job/USA_TX_Richardson/Software-Engineer-I_JR500763"
     },
     "ashby:fluidstack:cfe88c41-c069-49b3-81be-3a7cc9141e58": {
       "company": "Fluidstack",
@@ -955,6 +999,30 @@
       "title": "Junior Software Developer",
       "uid": "simplify:webai:84db8e17-900f-400d-8947-fe2a4d952995",
       "url": "https://jobs.ashbyhq.com/webai/571ff25a-c3ad-44f5-8f35-f4a7944899df/application?embed=true"
+    },
+    "simplify:graymatter-robotics:300a3078-84ab-4ba2-a881-d74186eb9064": {
+      "company": "GrayMatter Robotics",
+      "company_size": null,
+      "first_seen": "2026-11-22",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-11-18T00:00:00Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Forward Deployed Engineer",
+      "uid": "simplify:graymatter-robotics:300a3078-84ab-4ba2-a881-d74186eb9064",
+      "url": "https://jobs.ashbyhq.com/graymatter-robotics/7f806a1c-2874-4a0b-a64c-d8e8e87822bf/application?embed=true"
     },
     "greenhouse:botauto:5491569008": {
       "company": "Bot Auto",
