@@ -1,52 +1,231 @@
 {
-  "run_at": "2026-12-16T19:29:52Z",
-  "count": 2,
+  "run_at": "2026-12-17T15:51:42Z",
+  "count": 9,
   "jobs": [
     {
-      "company": "Quora",
-      "company_size": "M",
-      "first_seen": "2026-12-16",
+      "company": "WhiteMatter",
+      "company_size": null,
+      "first_seen": "2026-12-17",
       "locations": [
-        "Remote - Multiple Locations",
-        "United States",
-        "Canada"
+        "Remote in USA"
       ],
       "meta": {
-        "feed": "ashby:quora",
-        "workplace_type": "Remote"
+        "category": "Software",
+        "degrees": [],
+        "feed": "simplify",
+        "sponsorship": "Other"
       },
-      "posted_at": "2026-12-16T18:13:24Z",
+      "posted_at": "2026-12-17T10:16:32Z",
       "remote": true,
-      "source": "ashby",
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "AI Field Developer",
+      "uid": "simplify:whitematter:41beb771-edf9-41fe-8db8-8fc8a46a58a6",
+      "url": "https://ats.rippling.com/quilr-inc/jobs/86a88386-f1a3-4179-b408-08a9bf6148ae"
+    },
+    {
+      "company": "Oddball",
+      "company_size": null,
+      "first_seen": "2026-12-17",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-17T01:12:56Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Front End Accessibility Engineer",
+      "uid": "simplify:oddball:061a5864-d312-4108-9c2f-d286f7ded3dd",
+      "url": "https://job-boards.greenhouse.io/oddball/jobs/8237487003"
+    },
+    {
+      "company": "ABC Fitness",
+      "company_size": null,
+      "first_seen": "2026-12-17",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-17T00:00:00Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Data Conversion Analyst",
+      "uid": "simplify:abc-fitness:84229004-513c-418a-bba8-436867b3384f",
+      "url": "https://abcfinancial.wd5.myworkdayjobs.com/abcfinancialservices/job/Remote-United-States/Data-Conversion-Analyst_REQ-1696"
+    },
+    {
+      "company": "Red Hawk Technologies",
+      "company_size": null,
+      "first_seen": "2026-12-17",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-16T23:21:45Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "AI Engineer Entry Level",
+      "uid": "simplify:red-hawk-technologies:39667119-9873-4056-9ab6-55558bf51c54",
+      "url": "https://redhawktechnologies.applytojob.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level"
+    },
+    {
+      "company": "neurohire.ai",
+      "company_size": null,
+      "first_seen": "2026-12-17",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [
+          "Master's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-16T19:14:11Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "AI & ML Engineer",
+      "uid": "simplify:neurohire-ai:dcf2b5e7-2e15-4480-bba2-7ceb8bf1d018",
+      "url": "https://apply.workable.com/neurohire-dot-a-i/j/05C3F4EF3F/apply"
+    },
+    {
+      "company": "Hewlett Packard Enterprise",
+      "company_size": null,
+      "first_seen": "2026-12-17",
+      "locations": [
+        "Spring, TX",
+        "Chippewa Falls, WI",
+        "Fort Collins, CO"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's",
+          "Master's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-16T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Embedded Software Developer",
+      "uid": "simplify:hewlett-packard-enterprise:2b74e0b8-516f-48e0-ae9f-ec4663925925",
+      "url": "https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679-1"
+    },
+    {
+      "company": "Republic Services",
+      "company_size": null,
+      "first_seen": "2026-12-17",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-16T00:00:00Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Full Stack Engineer 1",
+      "uid": "simplify:republic-services:6d0c5ff2-e1ad-4ea1-b1b4-2cdcc9a4a75d",
+      "url": "https://republic.wd5.myworkdayjobs.com/Republic/job/Remote---USA/Full-Stack-Engineer-I_R-190283"
+    },
+    {
+      "company": "ON.energy",
+      "company_size": "S",
+      "first_seen": "2026-12-17",
+      "locations": [
+        "Houston, Texas, United States",
+        "Mexico",
+        "Mexico City, Mexico City, Mexico",
+        "Miami, Florida, United States",
+        "Reston, Virginia, United States"
+      ],
+      "meta": {
+        "feed": "greenhouse:onenergy",
+        "posted_at_field": "first_published"
+      },
+      "posted_at": "2026-12-08T22:21:04Z",
+      "remote": false,
+      "source": "greenhouse",
       "tags": [
         "loc-preferred",
         "watchlist"
       ],
-      "title": "Software Engineer New Grad, Machine Learning Platform - Quora (Remote)",
-      "uid": "ashby:quora:cf34f80e-fe5c-454d-bc9a-4c59993ffda0",
-      "url": "https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0"
+      "title": "Applications Engineer",
+      "uid": "greenhouse:onenergy:4538357009",
+      "url": "https://job-boards.greenhouse.io/onenergy/jobs/4538357009"
     },
     {
-      "company": "SpaceX",
-      "company_size": "L",
-      "first_seen": "2026-12-16",
+      "company": "Fervo Energy",
+      "company_size": "M",
+      "first_seen": "2026-12-17",
       "locations": [
-        "Austin, TX"
+        "Golden, CO, Houston, TX, Oakland, CA"
       ],
       "meta": {
-        "feed": "greenhouse:spacex",
+        "feed": "greenhouse:fervoenergy",
         "posted_at_field": "first_published"
       },
-      "posted_at": "2026-12-16T17:50:39Z",
+      "posted_at": "2026-12-01T17:00:37Z",
       "remote": false,
       "source": "greenhouse",
       "tags": [
-        "loc-acceptable",
+        "loc-preferred",
         "watchlist"
       ],
-      "title": "Full Stack Analyst, Marketing",
-      "uid": "greenhouse:spacex:8989102002",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8989102002?gh_jid=8989102002"
+      "title": "Agentic AI Engineer",
+      "uid": "greenhouse:fervoenergy:4528771009",
+      "url": "https://job-boards.greenhouse.io/fervoenergy/jobs/4528771009"
     }
   ]
 }

@@ -1,7 +1,232 @@
 {
-  "run_at": "2026-12-16T19:29:52Z",
-  "count": 47,
+  "run_at": "2026-12-17T15:51:42Z",
+  "count": 55,
   "jobs": {
+    "simplify:whitematter:41beb771-edf9-41fe-8db8-8fc8a46a58a6": {
+      "company": "WhiteMatter",
+      "company_size": null,
+      "first_seen": "2026-12-17",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-17T10:16:32Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "AI Field Developer",
+      "uid": "simplify:whitematter:41beb771-edf9-41fe-8db8-8fc8a46a58a6",
+      "url": "https://ats.rippling.com/quilr-inc/jobs/86a88386-f1a3-4179-b408-08a9bf6148ae"
+    },
+    "simplify:oddball:061a5864-d312-4108-9c2f-d286f7ded3dd": {
+      "company": "Oddball",
+      "company_size": null,
+      "first_seen": "2026-12-17",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-17T01:12:56Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Front End Accessibility Engineer",
+      "uid": "simplify:oddball:061a5864-d312-4108-9c2f-d286f7ded3dd",
+      "url": "https://job-boards.greenhouse.io/oddball/jobs/8237487003"
+    },
+    "simplify:abc-fitness:84229004-513c-418a-bba8-436867b3384f": {
+      "company": "ABC Fitness",
+      "company_size": null,
+      "first_seen": "2026-12-17",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-17T00:00:00Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Data Conversion Analyst",
+      "uid": "simplify:abc-fitness:84229004-513c-418a-bba8-436867b3384f",
+      "url": "https://abcfinancial.wd5.myworkdayjobs.com/abcfinancialservices/job/Remote-United-States/Data-Conversion-Analyst_REQ-1696"
+    },
+    "simplify:red-hawk-technologies:39667119-9873-4056-9ab6-55558bf51c54": {
+      "company": "Red Hawk Technologies",
+      "company_size": null,
+      "first_seen": "2026-12-17",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-16T23:21:45Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "AI Engineer Entry Level",
+      "uid": "simplify:red-hawk-technologies:39667119-9873-4056-9ab6-55558bf51c54",
+      "url": "https://redhawktechnologies.applytojob.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level"
+    },
+    "simplify:neurohire-ai:dcf2b5e7-2e15-4480-bba2-7ceb8bf1d018": {
+      "company": "neurohire.ai",
+      "company_size": null,
+      "first_seen": "2026-12-17",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [
+          "Master's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-16T19:14:11Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "AI & ML Engineer",
+      "uid": "simplify:neurohire-ai:dcf2b5e7-2e15-4480-bba2-7ceb8bf1d018",
+      "url": "https://apply.workable.com/neurohire-dot-a-i/j/05C3F4EF3F/apply"
+    },
+    "simplify:hewlett-packard-enterprise:2b74e0b8-516f-48e0-ae9f-ec4663925925": {
+      "company": "Hewlett Packard Enterprise",
+      "company_size": null,
+      "first_seen": "2026-12-17",
+      "locations": [
+        "Spring, TX",
+        "Chippewa Falls, WI",
+        "Fort Collins, CO"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's",
+          "Master's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-16T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Embedded Software Developer",
+      "uid": "simplify:hewlett-packard-enterprise:2b74e0b8-516f-48e0-ae9f-ec4663925925",
+      "url": "https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679-1"
+    },
+    "simplify:republic-services:6d0c5ff2-e1ad-4ea1-b1b4-2cdcc9a4a75d": {
+      "company": "Republic Services",
+      "company_size": null,
+      "first_seen": "2026-12-17",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-16T00:00:00Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Full Stack Engineer 1",
+      "uid": "simplify:republic-services:6d0c5ff2-e1ad-4ea1-b1b4-2cdcc9a4a75d",
+      "url": "https://republic.wd5.myworkdayjobs.com/Republic/job/Remote---USA/Full-Stack-Engineer-I_R-190283"
+    },
+    "greenhouse:onenergy:4538357009": {
+      "company": "ON.energy",
+      "company_size": "S",
+      "first_seen": "2026-12-17",
+      "locations": [
+        "Houston, Texas, United States",
+        "Mexico",
+        "Mexico City, Mexico City, Mexico",
+        "Miami, Florida, United States",
+        "Reston, Virginia, United States"
+      ],
+      "meta": {
+        "feed": "greenhouse:onenergy",
+        "posted_at_field": "first_published"
+      },
+      "posted_at": "2026-12-08T22:21:04Z",
+      "remote": false,
+      "source": "greenhouse",
+      "tags": [
+        "loc-preferred",
+        "watchlist"
+      ],
+      "title": "Applications Engineer",
+      "uid": "greenhouse:onenergy:4538357009",
+      "url": "https://job-boards.greenhouse.io/onenergy/jobs/4538357009"
+    },
+    "greenhouse:fervoenergy:4528771009": {
+      "company": "Fervo Energy",
+      "company_size": "M",
+      "first_seen": "2026-12-17",
+      "locations": [
+        "Golden, CO, Houston, TX, Oakland, CA"
+      ],
+      "meta": {
+        "feed": "greenhouse:fervoenergy",
+        "posted_at_field": "first_published"
+      },
+      "posted_at": "2026-12-01T17:00:37Z",
+      "remote": false,
+      "source": "greenhouse",
+      "tags": [
+        "loc-preferred",
+        "watchlist"
+      ],
+      "title": "Agentic AI Engineer",
+      "uid": "greenhouse:fervoenergy:4528771009",
+      "url": "https://job-boards.greenhouse.io/fervoenergy/jobs/4528771009"
+    },
     "ashby:quora:cf34f80e-fe5c-454d-bc9a-4c59993ffda0": {
       "company": "Quora",
       "company_size": "M",
@@ -433,33 +658,6 @@
       "uid": "simplify:pathward:047a78e5-b88c-4c90-8614-dd43ab6e23f6",
       "url": "https://job-boards.greenhouse.io/pathward/jobs/6275418004"
     },
-    "simplify:gruve:a882788f-e959-49ab-960a-bcc496421c91": {
-      "company": "Gruve",
-      "company_size": null,
-      "first_seen": "2026-12-09",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's",
-          "Master's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-01T15:03:32Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Junior Full Stack Developer",
-      "uid": "simplify:gruve:a882788f-e959-49ab-960a-bcc496421c91",
-      "url": "https://gruve.ai/careers/?gh_jid=5496553008"
-    },
     "greenhouse:selffinancial:6283166004": {
       "company": "Self Financial",
       "company_size": "S",
@@ -508,32 +706,6 @@
       "title": "Software Developer - 2027 Leadership Development Program",
       "uid": "simplify:ion-group:546b6462-6dbf-4660-9844-f0e047196d87",
       "url": "https://jobs.lever.co/ion/3ce4e48e-ad33-4492-8109-25b34f34ee41/apply"
-    },
-    "simplify:dhi-group:c04ecdf1-d5a2-4f0b-93ef-10b07851120b": {
-      "company": "DHI Group",
-      "company_size": null,
-      "first_seen": "2026-12-08",
-      "locations": [
-        "Des Moines, IA",
-        "Remote in USA",
-        "Denver, CO"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-07T23:44:25Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Associate Software Engineer",
-      "uid": "simplify:dhi-group:c04ecdf1-d5a2-4f0b-93ef-10b07851120b",
-      "url": "https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003"
     },
     "ashby:fluidstack:cfe88c41-c069-49b3-81be-3a7cc9141e58": {
       "company": "Fluidstack",
@@ -909,6 +1081,64 @@
       "uid": "simplify:humana:43df0106-07f1-4fd6-91d2-4ef65de3c5f6",
       "url": "https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Louisville-KY/Big-Data-Software-Engineer_R-436474"
     },
+    "simplify:hewlett-packard-enterprise:3cb57587-6165-46e6-a74b-7f7c4db8c584": {
+      "company": "Hewlett Packard Enterprise",
+      "company_size": null,
+      "first_seen": "2026-11-28",
+      "locations": [
+        "Spring, TX",
+        "Chippewa Falls, WI",
+        "Fort Collins, CO"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's",
+          "Master's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-11-22T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Embedded Software Developer",
+      "uid": "simplify:hewlett-packard-enterprise:3cb57587-6165-46e6-a74b-7f7c4db8c584",
+      "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679"
+    },
+    "simplify:hewlett-packard-enterprise:acc4ff9a-885b-4a5a-b793-68fd6cd9898c": {
+      "company": "Hewlett Packard Enterprise",
+      "company_size": null,
+      "first_seen": "2026-11-28",
+      "locations": [
+        "Spring, TX",
+        "Chippewa Falls, WI",
+        "Fort Collins, CO"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's",
+          "Master's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-11-22T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Embedded Software Developer",
+      "uid": "simplify:hewlett-packard-enterprise:acc4ff9a-885b-4a5a-b793-68fd6cd9898c",
+      "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679-2"
+    },
     "simplify:bluesight:3b02378c-9648-415b-b534-23055904c610": {
       "company": "Bluesight",
       "company_size": null,
@@ -934,35 +1164,6 @@
       "title": "Data Engineer",
       "uid": "simplify:bluesight:3b02378c-9648-415b-b534-23055904c610",
       "url": "https://jobs.lever.co/bluesight/8a3408a8-6909-4b66-92c1-98a5c80ba0a9/apply"
-    },
-    "greenhouse:vestwell:8209363003": {
-      "company": "Vestwell",
-      "company_size": "M",
-      "first_seen": "2026-11-25",
-      "locations": [
-        "New York, NY",
-        "Austin, TX",
-        "King of Prussia, PA",
-        "Scottsdale, AZ"
-      ],
-      "meta": {
-        "alt_uids": [
-          "simplify:vestwell:73abdb25-d3db-4ec4-8ebd-2716bebe3cae"
-        ],
-        "feed": "greenhouse:vestwell",
-        "posted_at_field": "first_published"
-      },
-      "posted_at": "2026-11-25T19:13:40Z",
-      "remote": false,
-      "source": "greenhouse",
-      "tags": [
-        "loc-acceptable",
-        "simplify",
-        "watchlist"
-      ],
-      "title": "Associate, Software Engineer",
-      "uid": "greenhouse:vestwell:8209363003",
-      "url": "https://job-boards.greenhouse.io/vestwell/jobs/8209363003"
     },
     "greenhouse:vestwell:8209319003": {
       "company": "Vestwell",
