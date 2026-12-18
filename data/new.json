@@ -1,11 +1,11 @@
 {
-  "run_at": "2026-12-17T15:51:42Z",
-  "count": 9,
+  "run_at": "2026-12-18T15:49:39Z",
+  "count": 7,
   "jobs": [
     {
-      "company": "WhiteMatter",
+      "company": "Evio",
       "company_size": null,
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "locations": [
         "Remote in USA"
       ],
@@ -15,21 +15,21 @@
         "feed": "simplify",
         "sponsorship": "Other"
       },
-      "posted_at": "2026-12-17T10:16:32Z",
+      "posted_at": "2026-12-17T19:27:56Z",
       "remote": true,
       "source": "simplify",
       "tags": [
         "loc-preferred",
         "simplify"
       ],
-      "title": "AI Field Developer",
-      "uid": "simplify:whitematter:41beb771-edf9-41fe-8db8-8fc8a46a58a6",
-      "url": "https://ats.rippling.com/quilr-inc/jobs/86a88386-f1a3-4179-b408-08a9bf6148ae"
+      "title": "Associate AI Software Engineer",
+      "uid": "simplify:evio:1b0ab6a6-fabd-4105-a213-f5c5cb52880d",
+      "url": "https://job-boards.greenhouse.io/evio/jobs/4765515005"
     },
     {
-      "company": "Oddball",
+      "company": "EXL",
       "company_size": null,
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "locations": [
         "Remote in USA"
       ],
@@ -41,23 +41,109 @@
         "feed": "simplify",
         "sponsorship": "Other"
       },
-      "posted_at": "2026-12-17T01:12:56Z",
+      "posted_at": "2026-12-17T19:15:59Z",
       "remote": true,
       "source": "simplify",
       "tags": [
         "loc-preferred",
         "simplify"
       ],
-      "title": "Front End Accessibility Engineer",
-      "uid": "simplify:oddball:061a5864-d312-4108-9c2f-d286f7ded3dd",
-      "url": "https://job-boards.greenhouse.io/oddball/jobs/8237487003"
+      "title": "Junior Software Developer",
+      "uid": "simplify:exl:9ad96b8f-7cff-412b-8ac0-8cc952fa542f",
+      "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23855"
     },
     {
-      "company": "ABC Fitness",
+      "company": "Gauntlet Networks",
       "company_size": null,
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "locations": [
-        "Remote in USA"
+        "SF",
+        "LA",
+        "Remote in USA",
+        "NYC",
+        "Remote in Canada"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-17T15:06:56Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Software Engineer – Early Career",
+      "uid": "simplify:gauntlet-networks:81fd4aa4-8dc3-46fd-986a-9b247deedee5",
+      "url": "https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply"
+    },
+    {
+      "company": "Harwood International",
+      "company_size": null,
+      "first_seen": "2026-12-18",
+      "locations": [
+        "Dallas, TX"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-18T15:15:09Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "AI & Business Solutions Analyst",
+      "uid": "simplify:harwood-international:56a3af2c-ffd0-4267-844e-96bf59813191",
+      "url": "https://recruiting2.ultipro.com/HAR1031HARW/JobBoard/c9aeaa76-492e-433b-9455-1daa0f53557f/OpportunityDetail?opportunityId=b6bfe62d-463f-480d-b5e4-4709c0ed435e"
+    },
+    {
+      "company": "NVIDIA",
+      "company_size": null,
+      "first_seen": "2026-12-18",
+      "locations": [
+        "Salt Lake City, UT",
+        "Austin, TX",
+        "Redmond, WA",
+        "Santa Clara, CA",
+        "Durham, NC",
+        "Boulder, CO"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [
+          "Master's",
+          "PhD"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-18T02:30:35Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Developer Technology Engineer New Grad - AI",
+      "uid": "simplify:nvidia:9548272f-11ce-4e09-908a-bad97f0ca3ff",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1"
+    },
+    {
+      "company": "University of Texas at Austin",
+      "company_size": null,
+      "first_seen": "2026-12-18",
+      "locations": [
+        "Austin, TX"
       ],
       "meta": {
         "category": "AI/ML/Data",
@@ -66,166 +152,42 @@
         "sponsorship": "Other"
       },
       "posted_at": "2026-12-17T00:00:00Z",
-      "remote": true,
+      "remote": false,
       "source": "simplify",
       "tags": [
-        "loc-preferred",
+        "loc-acceptable",
         "simplify"
       ],
-      "title": "Data Conversion Analyst",
-      "uid": "simplify:abc-fitness:84229004-513c-418a-bba8-436867b3384f",
-      "url": "https://abcfinancial.wd5.myworkdayjobs.com/abcfinancialservices/job/Remote-United-States/Data-Conversion-Analyst_REQ-1696"
+      "title": "Student Data Analyst",
+      "uid": "simplify:university-of-texas-at-austin:fb25f8b1-3b94-4b75-8ef4-751f41c590dd",
+      "url": "https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/Student-Data-Analyst_R_00049444"
     },
     {
-      "company": "Red Hawk Technologies",
+      "company": "USAA",
       "company_size": null,
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-18",
       "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-16T23:21:45Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "AI Engineer Entry Level",
-      "uid": "simplify:red-hawk-technologies:39667119-9873-4056-9ab6-55558bf51c54",
-      "url": "https://redhawktechnologies.applytojob.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level"
-    },
-    {
-      "company": "neurohire.ai",
-      "company_size": null,
-      "first_seen": "2026-12-17",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "AI/ML/Data",
-        "degrees": [
-          "Master's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-16T19:14:11Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "AI & ML Engineer",
-      "uid": "simplify:neurohire-ai:dcf2b5e7-2e15-4480-bba2-7ceb8bf1d018",
-      "url": "https://apply.workable.com/neurohire-dot-a-i/j/05C3F4EF3F/apply"
-    },
-    {
-      "company": "Hewlett Packard Enterprise",
-      "company_size": null,
-      "first_seen": "2026-12-17",
-      "locations": [
-        "Spring, TX",
-        "Chippewa Falls, WI",
-        "Fort Collins, CO"
+        "Plano, TX",
+        "San Antonio, TX"
       ],
       "meta": {
         "category": "Software",
         "degrees": [
-          "Bachelor's",
-          "Master's"
+          "Bachelor's"
         ],
         "feed": "simplify",
         "sponsorship": "Other"
       },
-      "posted_at": "2026-12-16T00:00:00Z",
+      "posted_at": "2026-12-17T00:00:00Z",
       "remote": false,
       "source": "simplify",
       "tags": [
-        "loc-preferred",
+        "loc-acceptable",
         "simplify"
       ],
-      "title": "Embedded Software Developer",
-      "uid": "simplify:hewlett-packard-enterprise:2b74e0b8-516f-48e0-ae9f-ec4663925925",
-      "url": "https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679-1"
-    },
-    {
-      "company": "Republic Services",
-      "company_size": null,
-      "first_seen": "2026-12-17",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-16T00:00:00Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Full Stack Engineer 1",
-      "uid": "simplify:republic-services:6d0c5ff2-e1ad-4ea1-b1b4-2cdcc9a4a75d",
-      "url": "https://republic.wd5.myworkdayjobs.com/Republic/job/Remote---USA/Full-Stack-Engineer-I_R-190283"
-    },
-    {
-      "company": "ON.energy",
-      "company_size": "S",
-      "first_seen": "2026-12-17",
-      "locations": [
-        "Houston, Texas, United States",
-        "Mexico",
-        "Mexico City, Mexico City, Mexico",
-        "Miami, Florida, United States",
-        "Reston, Virginia, United States"
-      ],
-      "meta": {
-        "feed": "greenhouse:onenergy",
-        "posted_at_field": "first_published"
-      },
-      "posted_at": "2026-12-08T22:21:04Z",
-      "remote": false,
-      "source": "greenhouse",
-      "tags": [
-        "loc-preferred",
-        "watchlist"
-      ],
-      "title": "Applications Engineer",
-      "uid": "greenhouse:onenergy:4538357009",
-      "url": "https://job-boards.greenhouse.io/onenergy/jobs/4538357009"
-    },
-    {
-      "company": "Fervo Energy",
-      "company_size": "M",
-      "first_seen": "2026-12-17",
-      "locations": [
-        "Golden, CO, Houston, TX, Oakland, CA"
-      ],
-      "meta": {
-        "feed": "greenhouse:fervoenergy",
-        "posted_at_field": "first_published"
-      },
-      "posted_at": "2026-12-01T17:00:37Z",
-      "remote": false,
-      "source": "greenhouse",
-      "tags": [
-        "loc-preferred",
-        "watchlist"
-      ],
-      "title": "Agentic AI Engineer",
-      "uid": "greenhouse:fervoenergy:4528771009",
-      "url": "https://job-boards.greenhouse.io/fervoenergy/jobs/4528771009"
+      "title": "Full-Stack Software Engineer",
+      "uid": "simplify:usaa:c1f06b6d-f87f-44c1-acaf-b2805bccbbcc",
+      "url": "https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Entry-Level-Full-Stack-Software-Engineer_R0121830"
     }
   ]
 }
