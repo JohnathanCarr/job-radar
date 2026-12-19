@@ -1,37 +1,14 @@
 {
-  "run_at": "2026-12-18T15:49:39Z",
-  "count": 7,
+  "run_at": "2026-12-19T15:01:50Z",
+  "count": 10,
   "jobs": [
     {
-      "company": "Evio",
+      "company": "TriNet",
       "company_size": null,
-      "first_seen": "2026-12-18",
+      "first_seen": "2026-12-19",
       "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-17T19:27:56Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Associate AI Software Engineer",
-      "uid": "simplify:evio:1b0ab6a6-fabd-4105-a213-f5c5cb52880d",
-      "url": "https://job-boards.greenhouse.io/evio/jobs/4765515005"
-    },
-    {
-      "company": "EXL",
-      "company_size": null,
-      "first_seen": "2026-12-18",
-      "locations": [
-        "Remote in USA"
+        "Remote in USA",
+        "Atlanta, GA"
       ],
       "meta": {
         "category": "Software",
@@ -41,27 +18,75 @@
         "feed": "simplify",
         "sponsorship": "Other"
       },
-      "posted_at": "2026-12-17T19:15:59Z",
+      "posted_at": "2026-12-18T23:56:38Z",
       "remote": true,
       "source": "simplify",
       "tags": [
         "loc-preferred",
         "simplify"
       ],
-      "title": "Junior Software Developer",
-      "uid": "simplify:exl:9ad96b8f-7cff-412b-8ac0-8cc952fa542f",
-      "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23855"
+      "title": "Associate Front-End Developer",
+      "uid": "simplify:trinet:54c05737-dad4-42b3-a5f2-2fc929e0791c",
+      "url": "https://fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3004547"
     },
     {
-      "company": "Gauntlet Networks",
+      "company": "General Dynamics Information Technology",
       "company_size": null,
-      "first_seen": "2026-12-18",
+      "first_seen": "2026-12-19",
       "locations": [
-        "SF",
-        "LA",
-        "Remote in USA",
-        "NYC",
-        "Remote in Canada"
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Master's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-18T00:00:00Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "AI Software Engineer Associate",
+      "uid": "simplify:general-dynamics-information-technology:503a4b9c-d0a0-4f0e-ac0b-2b12e90ca552",
+      "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/AI-Software-Engineer-Associate_RQ234312-1"
+    },
+    {
+      "company": "Trafigura",
+      "company_size": null,
+      "first_seen": "2026-12-19",
+      "locations": [
+        "Houston, TX"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-18T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Associate Forward Deployed Engineer",
+      "uid": "simplify:trafigura:7fb641c7-7c13-4db8-87e8-0fce73ae9aea",
+      "url": "https://trafigura.wd3.myworkdayjobs.com/en-US/TrafiguraCareerSite/job/Houston---Traf-Office/Associate-Forward-Deployed-Engineer---Houston_R-019223"
+    },
+    {
+      "company": "GM Financial",
+      "company_size": null,
+      "first_seen": "2026-12-19",
+      "locations": [
+        "Irving, TX"
       ],
       "meta": {
         "category": "Software",
@@ -69,106 +94,54 @@
         "feed": "simplify",
         "sponsorship": "Other"
       },
-      "posted_at": "2026-12-17T15:06:56Z",
-      "remote": true,
+      "posted_at": "2026-12-18T23:59:21Z",
+      "remote": false,
       "source": "simplify",
       "tags": [
-        "loc-preferred",
+        "loc-acceptable",
         "simplify"
       ],
-      "title": "Software Engineer – Early Career",
-      "uid": "simplify:gauntlet-networks:81fd4aa4-8dc3-46fd-986a-9b247deedee5",
-      "url": "https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply"
+      "title": "Software Development Engineer 1 - Multiple Teams",
+      "uid": "simplify:gm-financial:d3724099-f566-449c-b3a1-6c9c2e3fadf3",
+      "url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261498"
     },
     {
-      "company": "Harwood International",
+      "company": "Scotiabank",
       "company_size": null,
-      "first_seen": "2026-12-18",
+      "first_seen": "2026-12-19",
       "locations": [
         "Dallas, TX"
       ],
       "meta": {
         "category": "Software",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-18T15:15:09Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "AI & Business Solutions Analyst",
-      "uid": "simplify:harwood-international:56a3af2c-ffd0-4267-844e-96bf59813191",
-      "url": "https://recruiting2.ultipro.com/HAR1031HARW/JobBoard/c9aeaa76-492e-433b-9455-1daa0f53557f/OpportunityDetail?opportunityId=b6bfe62d-463f-480d-b5e4-4709c0ed435e"
-    },
-    {
-      "company": "NVIDIA",
-      "company_size": null,
-      "first_seen": "2026-12-18",
-      "locations": [
-        "Salt Lake City, UT",
-        "Austin, TX",
-        "Redmond, WA",
-        "Santa Clara, CA",
-        "Durham, NC",
-        "Boulder, CO"
-      ],
-      "meta": {
-        "category": "AI/ML/Data",
-        "degrees": [
-          "Master's",
-          "PhD"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-18T02:30:35Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "Developer Technology Engineer New Grad - AI",
-      "uid": "simplify:nvidia:9548272f-11ce-4e09-908a-bad97f0ca3ff",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1"
-    },
-    {
-      "company": "University of Texas at Austin",
-      "company_size": null,
-      "first_seen": "2026-12-18",
-      "locations": [
-        "Austin, TX"
-      ],
-      "meta": {
-        "category": "AI/ML/Data",
         "degrees": [],
         "feed": "simplify",
         "sponsorship": "Other"
       },
-      "posted_at": "2026-12-17T00:00:00Z",
+      "posted_at": "2026-12-18T19:54:30Z",
       "remote": false,
       "source": "simplify",
       "tags": [
         "loc-acceptable",
         "simplify"
       ],
-      "title": "Student Data Analyst",
-      "uid": "simplify:university-of-texas-at-austin:fb25f8b1-3b94-4b75-8ef4-751f41c590dd",
-      "url": "https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/Student-Data-Analyst_R_00049444"
+      "title": "Associate AI Engineer",
+      "uid": "simplify:scotiabank:1d71b87e-8aa8-479a-8a4c-0dc1f66f875f",
+      "url": "https://jobs.scotiabank.com/job/Dallas-Associate-AI-Engineer-TX-75219/609123917/?ats=successfactors"
     },
     {
-      "company": "USAA",
+      "company": "Jack Henry",
       "company_size": null,
-      "first_seen": "2026-12-18",
+      "first_seen": "2026-12-19",
       "locations": [
-        "Plano, TX",
-        "San Antonio, TX"
+        "Allen, TX",
+        "Louisville, KY",
+        "Birmingham, AL",
+        "Cedar Falls, IA",
+        "Charlotte, NC",
+        "Monett, MO",
+        "Springfield, MO",
+        "Overland Park, KS"
       ],
       "meta": {
         "category": "Software",
@@ -178,16 +151,119 @@
         "feed": "simplify",
         "sponsorship": "Other"
       },
-      "posted_at": "2026-12-17T00:00:00Z",
+      "posted_at": "2026-12-18T19:51:05Z",
       "remote": false,
       "source": "simplify",
       "tags": [
         "loc-acceptable",
         "simplify"
       ],
-      "title": "Full-Stack Software Engineer",
-      "uid": "simplify:usaa:c1f06b6d-f87f-44c1-acaf-b2805bccbbcc",
-      "url": "https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Entry-Level-Full-Stack-Software-Engineer_R0121830"
+      "title": "Software Engineer",
+      "uid": "simplify:jack-henry:2c6ebb74-af21-4b8c-873d-315033101b39",
+      "url": "https://jackhenry.avature.net/careers/JobDetail/17794"
+    },
+    {
+      "company": "Saronic",
+      "company_size": "M",
+      "first_seen": "2026-12-19",
+      "locations": [
+        "Austin, TX"
+      ],
+      "meta": {
+        "feed": "ashby:saronic",
+        "workplace_type": "OnSite"
+      },
+      "posted_at": "2026-12-18T17:13:33Z",
+      "remote": false,
+      "source": "ashby",
+      "tags": [
+        "loc-acceptable",
+        "watchlist"
+      ],
+      "title": "Junior Interior Designer",
+      "uid": "ashby:saronic:252a61a3-4ae4-418f-82a8-d951cefc2c19",
+      "url": "https://jobs.ashbyhq.com/saronic/252a61a3-4ae4-418f-82a8-d951cefc2c19"
+    },
+    {
+      "company": "AssetMark",
+      "company_size": null,
+      "first_seen": "2026-12-19",
+      "locations": [
+        "Austin, TX"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's",
+          "Master's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-18T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Junior Calculations Software Engineer",
+      "uid": "simplify:assetmark:b4073114-61ce-4465-8bd7-b87c0defe022",
+      "url": "https://assetmark.wd5.myworkdayjobs.com/AssetMark_Careers/job/Austin-TX/Junior-Calculations-Software-Engineer_Req-004115"
+    },
+    {
+      "company": "Q2",
+      "company_size": null,
+      "first_seen": "2026-12-19",
+      "locations": [
+        "Austin, TX"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-18T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Software Engineer",
+      "uid": "simplify:q2:6ab9c691-df98-492d-b870-9a8fc509bcaf",
+      "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-13193"
+    },
+    {
+      "company": "Rosendin",
+      "company_size": null,
+      "first_seen": "2026-12-19",
+      "locations": [
+        "Pflugerville, TX",
+        "Sterling, VA",
+        "Anaheim, CA"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-18T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Pursuits Data Analyst",
+      "uid": "simplify:rosendin:e10641b6-2287-447f-873a-9d249492cc1b",
+      "url": "https://rosendin.wd1.myworkdayjobs.com/Careers/job/Anaheim-CA/Pursuits-Analyst_JR107621"
     }
   ]
 }

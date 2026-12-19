@@ -1,7 +1,270 @@
 {
-  "run_at": "2026-12-18T15:49:39Z",
-  "count": 55,
+  "run_at": "2026-12-19T15:01:50Z",
+  "count": 63,
   "jobs": {
+    "simplify:gm-financial:d3724099-f566-449c-b3a1-6c9c2e3fadf3": {
+      "company": "GM Financial",
+      "company_size": null,
+      "first_seen": "2026-12-19",
+      "locations": [
+        "Irving, TX"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-18T23:59:21Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Software Development Engineer 1 - Multiple Teams",
+      "uid": "simplify:gm-financial:d3724099-f566-449c-b3a1-6c9c2e3fadf3",
+      "url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261498"
+    },
+    "simplify:trinet:54c05737-dad4-42b3-a5f2-2fc929e0791c": {
+      "company": "TriNet",
+      "company_size": null,
+      "first_seen": "2026-12-19",
+      "locations": [
+        "Remote in USA",
+        "Atlanta, GA"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-18T23:56:38Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Associate Front-End Developer",
+      "uid": "simplify:trinet:54c05737-dad4-42b3-a5f2-2fc929e0791c",
+      "url": "https://fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3004547"
+    },
+    "simplify:scotiabank:1d71b87e-8aa8-479a-8a4c-0dc1f66f875f": {
+      "company": "Scotiabank",
+      "company_size": null,
+      "first_seen": "2026-12-19",
+      "locations": [
+        "Dallas, TX"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-18T19:54:30Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Associate AI Engineer",
+      "uid": "simplify:scotiabank:1d71b87e-8aa8-479a-8a4c-0dc1f66f875f",
+      "url": "https://jobs.scotiabank.com/job/Dallas-Associate-AI-Engineer-TX-75219/609123917/?ats=successfactors"
+    },
+    "simplify:jack-henry:2c6ebb74-af21-4b8c-873d-315033101b39": {
+      "company": "Jack Henry",
+      "company_size": null,
+      "first_seen": "2026-12-19",
+      "locations": [
+        "Allen, TX",
+        "Louisville, KY",
+        "Birmingham, AL",
+        "Cedar Falls, IA",
+        "Charlotte, NC",
+        "Monett, MO",
+        "Springfield, MO",
+        "Overland Park, KS"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-18T19:51:05Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Software Engineer",
+      "uid": "simplify:jack-henry:2c6ebb74-af21-4b8c-873d-315033101b39",
+      "url": "https://jackhenry.avature.net/careers/JobDetail/17794"
+    },
+    "ashby:saronic:252a61a3-4ae4-418f-82a8-d951cefc2c19": {
+      "company": "Saronic",
+      "company_size": "M",
+      "first_seen": "2026-12-19",
+      "locations": [
+        "Austin, TX"
+      ],
+      "meta": {
+        "feed": "ashby:saronic",
+        "workplace_type": "OnSite"
+      },
+      "posted_at": "2026-12-18T17:13:33Z",
+      "remote": false,
+      "source": "ashby",
+      "tags": [
+        "loc-acceptable",
+        "watchlist"
+      ],
+      "title": "Junior Interior Designer",
+      "uid": "ashby:saronic:252a61a3-4ae4-418f-82a8-d951cefc2c19",
+      "url": "https://jobs.ashbyhq.com/saronic/252a61a3-4ae4-418f-82a8-d951cefc2c19"
+    },
+    "simplify:assetmark:b4073114-61ce-4465-8bd7-b87c0defe022": {
+      "company": "AssetMark",
+      "company_size": null,
+      "first_seen": "2026-12-19",
+      "locations": [
+        "Austin, TX"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's",
+          "Master's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-18T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Junior Calculations Software Engineer",
+      "uid": "simplify:assetmark:b4073114-61ce-4465-8bd7-b87c0defe022",
+      "url": "https://assetmark.wd5.myworkdayjobs.com/AssetMark_Careers/job/Austin-TX/Junior-Calculations-Software-Engineer_Req-004115"
+    },
+    "simplify:general-dynamics-information-technology:503a4b9c-d0a0-4f0e-ac0b-2b12e90ca552": {
+      "company": "General Dynamics Information Technology",
+      "company_size": null,
+      "first_seen": "2026-12-19",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Master's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-18T00:00:00Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "AI Software Engineer Associate",
+      "uid": "simplify:general-dynamics-information-technology:503a4b9c-d0a0-4f0e-ac0b-2b12e90ca552",
+      "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/AI-Software-Engineer-Associate_RQ234312-1"
+    },
+    "simplify:q2:6ab9c691-df98-492d-b870-9a8fc509bcaf": {
+      "company": "Q2",
+      "company_size": null,
+      "first_seen": "2026-12-19",
+      "locations": [
+        "Austin, TX"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-18T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Software Engineer",
+      "uid": "simplify:q2:6ab9c691-df98-492d-b870-9a8fc509bcaf",
+      "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-13193"
+    },
+    "simplify:rosendin:e10641b6-2287-447f-873a-9d249492cc1b": {
+      "company": "Rosendin",
+      "company_size": null,
+      "first_seen": "2026-12-19",
+      "locations": [
+        "Pflugerville, TX",
+        "Sterling, VA",
+        "Anaheim, CA"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-18T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Pursuits Data Analyst",
+      "uid": "simplify:rosendin:e10641b6-2287-447f-873a-9d249492cc1b",
+      "url": "https://rosendin.wd1.myworkdayjobs.com/Careers/job/Anaheim-CA/Pursuits-Analyst_JR107621"
+    },
+    "simplify:trafigura:7fb641c7-7c13-4db8-87e8-0fce73ae9aea": {
+      "company": "Trafigura",
+      "company_size": null,
+      "first_seen": "2026-12-19",
+      "locations": [
+        "Houston, TX"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-18T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Associate Forward Deployed Engineer",
+      "uid": "simplify:trafigura:7fb641c7-7c13-4db8-87e8-0fce73ae9aea",
+      "url": "https://trafigura.wd3.myworkdayjobs.com/en-US/TrafiguraCareerSite/job/Houston---Traf-Office/Associate-Forward-Deployed-Engineer---Houston_R-019223"
+    },
     "simplify:harwood-international:56a3af2c-ffd0-4267-844e-96bf59813191": {
       "company": "Harwood International",
       "company_size": null,
@@ -610,82 +873,6 @@
       "title": "Full Stack AI Engineer",
       "uid": "simplify:ryan:e1c3fea7-6fd4-4f7d-8b4b-4705b90a4596",
       "url": "https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1"
-    },
-    "simplify:european-dynamics:d22dbb51-a4fc-4ec2-95bc-c4b4194cda64": {
-      "company": "EUROPEAN DYNAMICS",
-      "company_size": null,
-      "first_seen": "2026-12-15",
-      "locations": [
-        "Remote in Finland",
-        "Remote in Poland",
-        "Remote in Portugal",
-        "Remote in Russia",
-        "Remote in Czechia",
-        "Remote in Slovenia",
-        "Remote in Germany",
-        "Remote in Belgium",
-        "Remote in North Macedonia",
-        "Remote in Norway",
-        "Remote in Slovakia",
-        "Remote in Belarus",
-        "Remote in Iceland",
-        "Remote in Monaco",
-        "Remote in Guernsey",
-        "Remote in Jersey",
-        "Remote in UK",
-        "Remote in Ireland",
-        "Remote in Ukraine",
-        "Remote in Greece",
-        "Remote in Faroe Islands",
-        "Remote in Andorra",
-        "Remote in Netherlands",
-        "Remote in Svalbard and Jan Mayen",
-        "Remote in Liechtenstein",
-        "Remote in Hungary",
-        "Remote in San Marino",
-        "Remote in Holy See (Vatican City State)",
-        "Remote in Bulgaria",
-        "Remote in Denmark",
-        "Remote in Malta",
-        "Remote in Albania",
-        "Remote in Serbia",
-        "Remote in Moldova",
-        "Remote in Isle of Man",
-        "Remote in Spain",
-        "Remote in Luxembourg",
-        "Remote in Sweden",
-        "Remote in Switzerland",
-        "Remote in Åland Islands",
-        "Remote in Gibraltar",
-        "Remote in Croatia",
-        "Remote in Montenegro",
-        "Remote in Romania",
-        "Remote in Latvia",
-        "Remote in Bosnia and Herzegovina",
-        "Remote in Austria",
-        "Remote in Italy",
-        "Remote in Lithuania",
-        "Remote in Estonia",
-        "Remote in France"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-14T15:31:31Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Junior Java Web Developer with German",
-      "uid": "simplify:european-dynamics:d22dbb51-a4fc-4ec2-95bc-c4b4194cda64",
-      "url": "https://apply.workable.com/european-dynamics/j/FB5FEAB4D8/apply"
     },
     "simplify:weekday-ai:33ef5292-f99c-4a01-89fc-c928185a05dd": {
       "company": "Weekday AI",
@@ -1456,28 +1643,6 @@
       "title": "Forward Deployed Engineer",
       "uid": "simplify:neurohire-ai:af19d8f3-e4eb-443f-9668-3e0c5ba8d5f1",
       "url": "https://apply.workable.com/neurohire-dot-a-i/j/59974A3466/apply"
-    },
-    "ashby:saronic:5c8201ff-6da7-47a1-a6d4-d698372ded00": {
-      "company": "Saronic",
-      "company_size": "M",
-      "first_seen": "2026-11-19",
-      "locations": [
-        "Austin, TX"
-      ],
-      "meta": {
-        "feed": "ashby:saronic",
-        "workplace_type": "OnSite"
-      },
-      "posted_at": "2026-11-18T20:34:45Z",
-      "remote": false,
-      "source": "ashby",
-      "tags": [
-        "loc-acceptable",
-        "watchlist"
-      ],
-      "title": "Full Stack Engineer",
-      "uid": "ashby:saronic:5c8201ff-6da7-47a1-a6d4-d698372ded00",
-      "url": "https://jobs.ashbyhq.com/saronic/5c8201ff-6da7-47a1-a6d4-d698372ded00"
     }
   }
 }
