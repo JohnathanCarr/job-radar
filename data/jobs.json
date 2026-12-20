@@ -1,7 +1,34 @@
 {
-  "run_at": "2026-12-19T15:01:50Z",
+  "run_at": "2026-12-20T15:17:32Z",
   "count": 63,
   "jobs": {
+    "simplify:gartner:78f3a2ae-f3f0-46b2-b702-483c27e0ef27": {
+      "company": "Gartner",
+      "company_size": null,
+      "first_seen": "2026-12-20",
+      "locations": [
+        "Stamford, CT",
+        "Irving, TX"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-20T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Associate Data Analyst",
+      "uid": "simplify:gartner:78f3a2ae-f3f0-46b2-b702-483c27e0ef27",
+      "url": "https://gartner.wd5.myworkdayjobs.com/EXT/job/Stamford-CT/Associate-Data-Analyst_116838"
+    },
     "simplify:gm-financial:d3724099-f566-449c-b3a1-6c9c2e3fadf3": {
       "company": "GM Financial",
       "company_size": null,
@@ -1617,32 +1644,6 @@
       "title": "Entry Level Developer New Grad",
       "uid": "simplify:further:29d166bb-6682-4439-8684-406f6714ed82",
       "url": "https://job-boards.greenhouse.io/furtherearlycareer/jobs/8906198002"
-    },
-    "simplify:neurohire-ai:af19d8f3-e4eb-443f-9668-3e0c5ba8d5f1": {
-      "company": "neurohire.ai",
-      "company_size": null,
-      "first_seen": "2026-11-20",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Master's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-19T23:04:30Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Forward Deployed Engineer",
-      "uid": "simplify:neurohire-ai:af19d8f3-e4eb-443f-9668-3e0c5ba8d5f1",
-      "url": "https://apply.workable.com/neurohire-dot-a-i/j/59974A3466/apply"
     }
   }
 }

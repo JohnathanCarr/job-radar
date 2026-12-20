@@ -1,14 +1,14 @@
 {
-  "run_at": "2026-12-19T15:01:50Z",
-  "run_date": "2026-12-19",
+  "run_at": "2026-12-20T15:17:32Z",
+  "run_date": "2026-12-20",
   "bootstrap": false,
-  "runtime_seconds": 4.8,
+  "runtime_seconds": 2.1,
   "totals": {
     "feeds": 29,
     "errored": 0,
     "matching": 63,
-    "new": 10,
-    "reported_new": 10
+    "new": 1,
+    "reported_new": 1
   },
   "errored_feeds": [],
   "failed": false,
@@ -48,7 +48,7 @@
     "ashby:horizon3ai": {
       "source": "ashby",
       "company": "Horizon3.ai",
-      "fetched": 188,
+      "fetched": 187,
       "kept": 0,
       "new": 0,
       "error": null
@@ -90,7 +90,7 @@
       "company": "Saronic",
       "fetched": 324,
       "kept": 2,
-      "new": 1,
+      "new": 0,
       "error": null
     },
     "ashby:spruceid": {
@@ -112,7 +112,7 @@
     "greenhouse:affirm": {
       "source": "greenhouse",
       "company": "Affirm",
-      "fetched": 219,
+      "fetched": 218,
       "kept": 1,
       "new": 0,
       "error": null
@@ -240,9 +240,9 @@
     "simplify": {
       "source": "simplify",
       "company": null,
-      "fetched": 17832,
+      "fetched": 17751,
       "kept": 49,
-      "new": 9,
+      "new": 1,
       "error": null
     }
   }
