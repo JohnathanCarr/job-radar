@@ -1,14 +1,44 @@
 {
-  "run_at": "2026-12-20T15:17:32Z",
-  "count": 1,
+  "run_at": "2026-12-21T19:08:40Z",
+  "count": 2,
   "jobs": [
     {
-      "company": "Gartner",
+      "company": "Weekday AI",
       "company_size": null,
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "locations": [
-        "Stamford, CT",
-        "Irving, TX"
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-21T08:31:53Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Associate Forward Deployed Engineer",
+      "uid": "simplify:weekday-ai:543b0d2b-5053-41c6-b370-5165047f095c",
+      "url": "https://apply.workable.com/weekday-1/j/F7299B70B0/apply"
+    },
+    {
+      "company": "Elliott Davis",
+      "company_size": null,
+      "first_seen": "2026-12-21",
+      "locations": [
+        "Nashville, TN",
+        "Remote in USA",
+        "Raleigh, NC",
+        "Greenville, SC",
+        "Charlotte, NC",
+        "Charleston, SC",
+        "Chattanooga, TN",
+        "Columbia, SC"
       ],
       "meta": {
         "category": "AI/ML/Data",
@@ -18,16 +48,16 @@
         "feed": "simplify",
         "sponsorship": "Other"
       },
-      "posted_at": "2026-12-20T00:00:00Z",
-      "remote": false,
+      "posted_at": "2026-12-21T00:00:00Z",
+      "remote": true,
       "source": "simplify",
       "tags": [
-        "loc-acceptable",
+        "loc-preferred",
         "simplify"
       ],
-      "title": "Associate Data Analyst",
-      "uid": "simplify:gartner:78f3a2ae-f3f0-46b2-b702-483c27e0ef27",
-      "url": "https://gartner.wd5.myworkdayjobs.com/EXT/job/Stamford-CT/Associate-Data-Analyst_116838"
+      "title": "Associate Data Engineer",
+      "uid": "simplify:elliott-davis:2b8c7ebd-3a5d-46d9-a21c-a9475ffbb3e9",
+      "url": "https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237"
     }
   ]
 }
