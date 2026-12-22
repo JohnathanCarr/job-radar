@@ -1,12 +1,12 @@
 {
-  "run_at": "2026-12-21T19:08:40Z",
-  "run_date": "2026-12-21",
+  "run_at": "2026-12-22T16:54:47Z",
+  "run_date": "2026-12-22",
   "bootstrap": false,
-  "runtime_seconds": 1.2,
+  "runtime_seconds": 0.7,
   "totals": {
     "feeds": 29,
     "errored": 0,
-    "matching": 59,
+    "matching": 55,
     "new": 2,
     "reported_new": 2
   },
@@ -16,8 +16,8 @@
     "ashby:Zello": {
       "source": "ashby",
       "company": "Zello",
-      "fetched": 6,
-      "kept": 1,
+      "fetched": 5,
+      "kept": 0,
       "new": 0,
       "error": null
     },
@@ -40,15 +40,15 @@
     "ashby:fluidstack": {
       "source": "ashby",
       "company": "Fluidstack",
-      "fetched": 218,
-      "kept": 2,
-      "new": 0,
+      "fetched": 220,
+      "kept": 3,
+      "new": 1,
       "error": null
     },
     "ashby:horizon3ai": {
       "source": "ashby",
       "company": "Horizon3.ai",
-      "fetched": 187,
+      "fetched": 182,
       "kept": 0,
       "new": 0,
       "error": null
@@ -72,7 +72,7 @@
     "ashby:pariveda": {
       "source": "ashby",
       "company": "Pariveda",
-      "fetched": 25,
+      "fetched": 26,
       "kept": 0,
       "new": 0,
       "error": null
@@ -88,7 +88,7 @@
     "ashby:saronic": {
       "source": "ashby",
       "company": "Saronic",
-      "fetched": 324,
+      "fetched": 339,
       "kept": 2,
       "new": 0,
       "error": null
@@ -112,7 +112,7 @@
     "greenhouse:affirm": {
       "source": "greenhouse",
       "company": "Affirm",
-      "fetched": 215,
+      "fetched": 211,
       "kept": 1,
       "new": 0,
       "error": null
@@ -136,7 +136,7 @@
     "greenhouse:clear": {
       "source": "greenhouse",
       "company": "CLEAR",
-      "fetched": 63,
+      "fetched": 64,
       "kept": 0,
       "new": 0,
       "error": null
@@ -169,14 +169,14 @@
       "source": "greenhouse",
       "company": "ON.energy",
       "fetched": 34,
-      "kept": 1,
+      "kept": 0,
       "new": 0,
       "error": null
     },
     "greenhouse:orbisoperations": {
       "source": "greenhouse",
       "company": "Orbis Operations",
-      "fetched": 24,
+      "fetched": 23,
       "kept": 0,
       "new": 0,
       "error": null
@@ -184,7 +184,7 @@
     "greenhouse:pmg": {
       "source": "greenhouse",
       "company": "PMG",
-      "fetched": 75,
+      "fetched": 76,
       "kept": 0,
       "new": 0,
       "error": null
@@ -200,7 +200,7 @@
     "greenhouse:spacex": {
       "source": "greenhouse",
       "company": "SpaceX",
-      "fetched": 3595,
+      "fetched": 3607,
       "kept": 2,
       "new": 0,
       "error": null
@@ -216,7 +216,7 @@
     "greenhouse:vestwell": {
       "source": "greenhouse",
       "company": "Vestwell",
-      "fetched": 34,
+      "fetched": 31,
       "kept": 1,
       "new": 0,
       "error": null
@@ -240,9 +240,9 @@
     "simplify": {
       "source": "simplify",
       "company": null,
-      "fetched": 17707,
-      "kept": 46,
-      "new": 2,
+      "fetched": 17759,
+      "kept": 43,
+      "new": 1,
       "error": null
     }
   }

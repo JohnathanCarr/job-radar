@@ -1,7 +1,60 @@
 {
-  "run_at": "2026-12-21T19:08:40Z",
-  "count": 59,
+  "run_at": "2026-12-22T16:54:47Z",
+  "count": 55,
   "jobs": {
+    "ashby:fluidstack:eabc6d0d-c105-469d-8a58-7c05811fece5": {
+      "company": "Fluidstack",
+      "company_size": "M",
+      "first_seen": "2026-12-22",
+      "locations": [
+        "Austin, TX",
+        "New York, NY",
+        "San Francisco, CA",
+        "U.S. Remote",
+        "Seattle, WA"
+      ],
+      "meta": {
+        "feed": "ashby:fluidstack",
+        "workplace_type": "OnSite"
+      },
+      "posted_at": "2026-12-22T16:14:20Z",
+      "remote": true,
+      "source": "ashby",
+      "tags": [
+        "loc-preferred",
+        "watchlist"
+      ],
+      "title": "Security Software Engineer, Detection & Response",
+      "uid": "ashby:fluidstack:eabc6d0d-c105-469d-8a58-7c05811fece5",
+      "url": "https://jobs.ashbyhq.com/fluidstack/eabc6d0d-c105-469d-8a58-7c05811fece5"
+    },
+    "simplify:nvidia:4b20627d-0c8a-4e6a-8091-a9907c2cb6bb": {
+      "company": "NVIDIA",
+      "company_size": null,
+      "first_seen": "2026-12-22",
+      "locations": [
+        "Austin, TX",
+        "Santa Clara, CA"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [
+          "PhD"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-21T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Postdoctoral Researcher New Grad - Quantum Simulation and AI Research",
+      "uid": "simplify:nvidia:4b20627d-0c8a-4e6a-8091-a9907c2cb6bb",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Postdoctoral-Researcher--Quantum-Simulation-and-AI-Research---New-College-Grad-2027_JR2032089"
+    },
     "simplify:weekday-ai:543b0d2b-5053-41c6-b370-5165047f095c": {
       "company": "Weekday AI",
       "company_size": null,
@@ -137,30 +190,6 @@
       "uid": "simplify:trinet:54c05737-dad4-42b3-a5f2-2fc929e0791c",
       "url": "https://fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3004547"
     },
-    "simplify:scotiabank:1d71b87e-8aa8-479a-8a4c-0dc1f66f875f": {
-      "company": "Scotiabank",
-      "company_size": null,
-      "first_seen": "2026-12-19",
-      "locations": [
-        "Dallas, TX"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-18T19:54:30Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "Associate AI Engineer",
-      "uid": "simplify:scotiabank:1d71b87e-8aa8-479a-8a4c-0dc1f66f875f",
-      "url": "https://jobs.scotiabank.com/job/Dallas-Associate-AI-Engineer-TX-75219/609123917/?ats=successfactors"
-    },
     "simplify:jack-henry:2c6ebb74-af21-4b8c-873d-315033101b39": {
       "company": "Jack Henry",
       "company_size": null,
@@ -242,32 +271,6 @@
       "title": "Junior Calculations Software Engineer",
       "uid": "simplify:assetmark:b4073114-61ce-4465-8bd7-b87c0defe022",
       "url": "https://assetmark.wd5.myworkdayjobs.com/AssetMark_Careers/job/Austin-TX/Junior-Calculations-Software-Engineer_Req-004115"
-    },
-    "simplify:general-dynamics-information-technology:503a4b9c-d0a0-4f0e-ac0b-2b12e90ca552": {
-      "company": "General Dynamics Information Technology",
-      "company_size": null,
-      "first_seen": "2026-12-19",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Master's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-18T00:00:00Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "AI Software Engineer Associate",
-      "uid": "simplify:general-dynamics-information-technology:503a4b9c-d0a0-4f0e-ac0b-2b12e90ca552",
-      "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/AI-Software-Engineer-Associate_RQ234312-1"
     },
     "simplify:q2:6ab9c691-df98-492d-b870-9a8fc509bcaf": {
       "company": "Q2",
@@ -634,56 +637,6 @@
       "uid": "simplify:hewlett-packard-enterprise:2b74e0b8-516f-48e0-ae9f-ec4663925925",
       "url": "https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679-1"
     },
-    "simplify:republic-services:6d0c5ff2-e1ad-4ea1-b1b4-2cdcc9a4a75d": {
-      "company": "Republic Services",
-      "company_size": null,
-      "first_seen": "2026-12-17",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-16T00:00:00Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Full Stack Engineer 1",
-      "uid": "simplify:republic-services:6d0c5ff2-e1ad-4ea1-b1b4-2cdcc9a4a75d",
-      "url": "https://republic.wd5.myworkdayjobs.com/Republic/job/Remote---USA/Full-Stack-Engineer-I_R-190283"
-    },
-    "greenhouse:onenergy:4538357009": {
-      "company": "ON.energy",
-      "company_size": "S",
-      "first_seen": "2026-12-17",
-      "locations": [
-        "Houston, Texas, United States",
-        "Mexico",
-        "Mexico City, Mexico City, Mexico",
-        "Miami, Florida, United States",
-        "Reston, Virginia, United States"
-      ],
-      "meta": {
-        "feed": "greenhouse:onenergy",
-        "posted_at_field": "first_published"
-      },
-      "posted_at": "2026-12-08T22:21:04Z",
-      "remote": false,
-      "source": "greenhouse",
-      "tags": [
-        "loc-preferred",
-        "watchlist"
-      ],
-      "title": "Applications Engineer",
-      "uid": "greenhouse:onenergy:4538357009",
-      "url": "https://job-boards.greenhouse.io/onenergy/jobs/4538357009"
-    },
     "greenhouse:fervoenergy:4528771009": {
       "company": "Fervo Energy",
       "company_size": "M",
@@ -779,6 +732,32 @@
       "title": "Software Engineer",
       "uid": "simplify:impiricus:f41dd550-f235-4648-9c05-2b8594a6430f",
       "url": "https://job-boards.greenhouse.io/impiricus/jobs/5511994008"
+    },
+    "simplify:celestica:95ed956b-cce6-4ac7-92e6-4710d56abf6d": {
+      "company": "Celestica",
+      "company_size": null,
+      "first_seen": "2026-12-15",
+      "locations": [
+        "Austin, TX"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-15T02:54:05Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Software Engineer Graduate Development Program - Software",
+      "uid": "simplify:celestica:95ed956b-cce6-4ac7-92e6-4710d56abf6d",
+      "url": "https://careers.celestica.com/job/Austin-Engineer,-Software-Graduate-Development-Program-TX-73301/1458031533/?ats=successfactors"
     },
     "simplify:accenture:0a7be47b-cac7-43f0-969f-5e7d93def818": {
       "company": "Accenture",
@@ -1178,28 +1157,6 @@
       "uid": "simplify:invesco:8b26914b-b550-4115-ab08-b1eb46a84c0e",
       "url": "https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-1"
     },
-    "ashby:zello:509737e9-edae-4666-a3d0-bd22976b8e2e": {
-      "company": "Zello",
-      "company_size": "S",
-      "first_seen": "2026-12-04",
-      "locations": [
-        "Austin, Texas"
-      ],
-      "meta": {
-        "feed": "ashby:Zello",
-        "workplace_type": "Hybrid"
-      },
-      "posted_at": "2026-12-04T15:46:38Z",
-      "remote": true,
-      "source": "ashby",
-      "tags": [
-        "loc-preferred",
-        "watchlist"
-      ],
-      "title": "Channel Solutions Engineer",
-      "uid": "ashby:zello:509737e9-edae-4666-a3d0-bd22976b8e2e",
-      "url": "https://jobs.ashbyhq.com/Zello/509737e9-edae-4666-a3d0-bd22976b8e2e"
-    },
     "simplify:neurohire-ai:7d129901-669c-47f8-bef9-b772926f4811": {
       "company": "neurohire.ai",
       "company_size": null,
@@ -1381,64 +1338,6 @@
       "title": "Big Data Software Engineer",
       "uid": "simplify:humana:43df0106-07f1-4fd6-91d2-4ef65de3c5f6",
       "url": "https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Louisville-KY/Big-Data-Software-Engineer_R-436474"
-    },
-    "simplify:hewlett-packard-enterprise:3cb57587-6165-46e6-a74b-7f7c4db8c584": {
-      "company": "Hewlett Packard Enterprise",
-      "company_size": null,
-      "first_seen": "2026-11-28",
-      "locations": [
-        "Spring, TX",
-        "Chippewa Falls, WI",
-        "Fort Collins, CO"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's",
-          "Master's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-22T00:00:00Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Embedded Software Developer",
-      "uid": "simplify:hewlett-packard-enterprise:3cb57587-6165-46e6-a74b-7f7c4db8c584",
-      "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679"
-    },
-    "simplify:hewlett-packard-enterprise:acc4ff9a-885b-4a5a-b793-68fd6cd9898c": {
-      "company": "Hewlett Packard Enterprise",
-      "company_size": null,
-      "first_seen": "2026-11-28",
-      "locations": [
-        "Spring, TX",
-        "Chippewa Falls, WI",
-        "Fort Collins, CO"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's",
-          "Master's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-22T00:00:00Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Embedded Software Developer",
-      "uid": "simplify:hewlett-packard-enterprise:acc4ff9a-885b-4a5a-b793-68fd6cd9898c",
-      "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679-2"
     },
     "simplify:bluesight:3b02378c-9648-415b-b534-23055904c610": {
       "company": "Bluesight",

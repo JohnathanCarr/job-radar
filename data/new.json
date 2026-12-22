@@ -1,63 +1,59 @@
 {
-  "run_at": "2026-12-21T19:08:40Z",
+  "run_at": "2026-12-22T16:54:47Z",
   "count": 2,
   "jobs": [
     {
-      "company": "Weekday AI",
-      "company_size": null,
-      "first_seen": "2026-12-21",
+      "company": "Fluidstack",
+      "company_size": "M",
+      "first_seen": "2026-12-22",
       "locations": [
-        "Remote in USA"
+        "Austin, TX",
+        "New York, NY",
+        "San Francisco, CA",
+        "U.S. Remote",
+        "Seattle, WA"
       ],
       "meta": {
-        "category": "Software",
-        "degrees": [],
-        "feed": "simplify",
-        "sponsorship": "Other"
+        "feed": "ashby:fluidstack",
+        "workplace_type": "OnSite"
       },
-      "posted_at": "2026-12-21T08:31:53Z",
+      "posted_at": "2026-12-22T16:14:20Z",
       "remote": true,
-      "source": "simplify",
+      "source": "ashby",
       "tags": [
         "loc-preferred",
-        "simplify"
+        "watchlist"
       ],
-      "title": "Associate Forward Deployed Engineer",
-      "uid": "simplify:weekday-ai:543b0d2b-5053-41c6-b370-5165047f095c",
-      "url": "https://apply.workable.com/weekday-1/j/F7299B70B0/apply"
+      "title": "Security Software Engineer, Detection & Response",
+      "uid": "ashby:fluidstack:eabc6d0d-c105-469d-8a58-7c05811fece5",
+      "url": "https://jobs.ashbyhq.com/fluidstack/eabc6d0d-c105-469d-8a58-7c05811fece5"
     },
     {
-      "company": "Elliott Davis",
+      "company": "NVIDIA",
       "company_size": null,
-      "first_seen": "2026-12-21",
+      "first_seen": "2026-12-22",
       "locations": [
-        "Nashville, TN",
-        "Remote in USA",
-        "Raleigh, NC",
-        "Greenville, SC",
-        "Charlotte, NC",
-        "Charleston, SC",
-        "Chattanooga, TN",
-        "Columbia, SC"
+        "Austin, TX",
+        "Santa Clara, CA"
       ],
       "meta": {
         "category": "AI/ML/Data",
         "degrees": [
-          "Bachelor's"
+          "PhD"
         ],
         "feed": "simplify",
         "sponsorship": "Other"
       },
       "posted_at": "2026-12-21T00:00:00Z",
-      "remote": true,
+      "remote": false,
       "source": "simplify",
       "tags": [
-        "loc-preferred",
+        "loc-acceptable",
         "simplify"
       ],
-      "title": "Associate Data Engineer",
-      "uid": "simplify:elliott-davis:2b8c7ebd-3a5d-46d9-a21c-a9475ffbb3e9",
-      "url": "https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237"
+      "title": "Postdoctoral Researcher New Grad - Quantum Simulation and AI Research",
+      "uid": "simplify:nvidia:4b20627d-0c8a-4e6a-8091-a9907c2cb6bb",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Postdoctoral-Researcher--Quantum-Simulation-and-AI-Research---New-College-Grad-2027_JR2032089"
     }
   ]
 }
