@@ -1,7 +1,139 @@
 {
-  "run_at": "2026-12-22T16:54:47Z",
+  "run_at": "2026-12-23T16:42:17Z",
   "count": 55,
   "jobs": {
+    "simplify:consumer-direct-care-network:fea0962a-f41a-4ce0-96bb-cba68396ff4b": {
+      "company": "Consumer Direct Care Network",
+      "company_size": null,
+      "first_seen": "2026-12-23",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-23T15:40:35Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "IT Data Engineer 1",
+      "uid": "simplify:consumer-direct-care-network:fea0962a-f41a-4ce0-96bb-cba68396ff4b",
+      "url": "https://cdcn.avature.net/careers/JobDetail/10148"
+    },
+    "simplify:aflac:3bb9d1f0-efc9-44ab-8adb-f47d192cad84": {
+      "company": "Aflac",
+      "company_size": null,
+      "first_seen": "2026-12-23",
+      "locations": [
+        "Remote in USA",
+        "United States"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-23T10:35:44Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "IT Data Engineer 1 - AI/LLM",
+      "uid": "simplify:aflac:3bb9d1f0-efc9-44ab-8adb-f47d192cad84",
+      "url": "https://careers.aflac.com/job/IT-Data-Engineer-I-(AILLM's)-GA-31999/1459299500/?ats=successfactors"
+    },
+    "ashby:saronic:9b77f584-bca7-4349-bd25-c050e1244df9": {
+      "company": "Saronic",
+      "company_size": "M",
+      "first_seen": "2026-12-23",
+      "locations": [
+        "Austin, TX"
+      ],
+      "meta": {
+        "feed": "ashby:saronic",
+        "workplace_type": "OnSite"
+      },
+      "posted_at": "2026-12-22T23:50:27Z",
+      "remote": false,
+      "source": "ashby",
+      "tags": [
+        "loc-acceptable",
+        "watchlist"
+      ],
+      "title": "Robotics Software Engineer - Guidance & Controls",
+      "uid": "ashby:saronic:9b77f584-bca7-4349-bd25-c050e1244df9",
+      "url": "https://jobs.ashbyhq.com/saronic/9b77f584-bca7-4349-bd25-c050e1244df9"
+    },
+    "simplify:amazon:f611ea58-154b-46b4-b432-75ce50130362": {
+      "company": "Amazon",
+      "company_size": null,
+      "first_seen": "2026-12-23",
+      "locations": [
+        "Boston, MA",
+        "Seattle, WA",
+        "Austin, TX",
+        "Arlington County, Arlington, VA",
+        "NYC"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-22T23:03:39Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Software Engineer Early Career - AWS Data Services",
+      "uid": "simplify:amazon:f611ea58-154b-46b4-b432-75ce50130362",
+      "url": "https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us"
+    },
+    "simplify:dow-chemical-company:f857f94a-8bfe-408c-9cf1-f827965c587d": {
+      "company": "Dow Chemical Company",
+      "company_size": null,
+      "first_seen": "2026-12-23",
+      "locations": [
+        "Houston, TX",
+        "Midland, MI"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-22T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Associate Software Engineer",
+      "uid": "simplify:dow-chemical-company:f857f94a-8bfe-408c-9cf1-f827965c587d",
+      "url": "https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Midland-MI-USA/Associate-Software-Engineer_R2069479"
+    },
     "ashby:fluidstack:eabc6d0d-c105-469d-8a58-7c05811fece5": {
       "company": "Fluidstack",
       "company_size": "M",
@@ -608,35 +740,6 @@
       "uid": "simplify:neurohire-ai:dcf2b5e7-2e15-4480-bba2-7ceb8bf1d018",
       "url": "https://apply.workable.com/neurohire-dot-a-i/j/05C3F4EF3F/apply"
     },
-    "simplify:hewlett-packard-enterprise:2b74e0b8-516f-48e0-ae9f-ec4663925925": {
-      "company": "Hewlett Packard Enterprise",
-      "company_size": null,
-      "first_seen": "2026-12-17",
-      "locations": [
-        "Spring, TX",
-        "Chippewa Falls, WI",
-        "Fort Collins, CO"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's",
-          "Master's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-16T00:00:00Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Embedded Software Developer",
-      "uid": "simplify:hewlett-packard-enterprise:2b74e0b8-516f-48e0-ae9f-ec4663925925",
-      "url": "https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679-1"
-    },
     "greenhouse:fervoenergy:4528771009": {
       "company": "Fervo Energy",
       "company_size": "M",
@@ -1105,58 +1208,6 @@
       "uid": "greenhouse:affirm:8222697003",
       "url": "https://job-boards.greenhouse.io/affirm/jobs/8222697003"
     },
-    "simplify:invesco:6928373d-a803-4768-8002-eccfe408b430": {
-      "company": "Invesco",
-      "company_size": null,
-      "first_seen": "2026-12-05",
-      "locations": [
-        "Dallas, TX"
-      ],
-      "meta": {
-        "category": "AI/ML/Data",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-04T00:00:00Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "Early Career Analyst - Real Estate - Data Science",
-      "uid": "simplify:invesco:6928373d-a803-4768-8002-eccfe408b430",
-      "url": "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-2"
-    },
-    "simplify:invesco:8b26914b-b550-4115-ab08-b1eb46a84c0e": {
-      "company": "Invesco",
-      "company_size": null,
-      "first_seen": "2026-12-05",
-      "locations": [
-        "Dallas, TX"
-      ],
-      "meta": {
-        "category": "AI/ML/Data",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-04T00:00:00Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "Early Career Analyst - Real Estate - Data Science",
-      "uid": "simplify:invesco:8b26914b-b550-4115-ab08-b1eb46a84c0e",
-      "url": "https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-1"
-    },
     "simplify:neurohire-ai:7d129901-669c-47f8-bef9-b772926f4811": {
       "company": "neurohire.ai",
       "company_size": null,
@@ -1309,36 +1360,6 @@
       "uid": "greenhouse:spacex:8946183002",
       "url": "https://boards.greenhouse.io/spacex/jobs/8946183002?gh_jid=8946183002"
     },
-    "simplify:humana:43df0106-07f1-4fd6-91d2-4ef65de3c5f6": {
-      "company": "Humana",
-      "company_size": null,
-      "first_seen": "2026-11-28",
-      "locations": [
-        "Louisville, KY",
-        "Nashville, TN",
-        "Tampa, FL",
-        "Dallas, TX"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's",
-          "Master's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-25T00:00:00Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "Big Data Software Engineer",
-      "uid": "simplify:humana:43df0106-07f1-4fd6-91d2-4ef65de3c5f6",
-      "url": "https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Louisville-KY/Big-Data-Software-Engineer_R-436474"
-    },
     "simplify:bluesight:3b02378c-9648-415b-b534-23055904c610": {
       "company": "Bluesight",
       "company_size": null,
@@ -1422,30 +1443,6 @@
       "title": "Graduate Developer",
       "uid": "simplify:ghd:7b73b931-c375-4f99-a548-74efc93fbc1b",
       "url": "https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29509"
-    },
-    "simplify:webai:84db8e17-900f-400d-8947-fe2a4d952995": {
-      "company": "WebAI",
-      "company_size": null,
-      "first_seen": "2026-11-24",
-      "locations": [
-        "Austin, TX"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-23T00:00:00Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "Junior Software Developer",
-      "uid": "simplify:webai:84db8e17-900f-400d-8947-fe2a4d952995",
-      "url": "https://jobs.ashbyhq.com/webai/571ff25a-c3ad-44f5-8f35-f4a7944899df/application?embed=true"
     }
   }
 }

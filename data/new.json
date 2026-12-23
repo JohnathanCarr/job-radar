@@ -1,59 +1,138 @@
 {
-  "run_at": "2026-12-22T16:54:47Z",
-  "count": 2,
+  "run_at": "2026-12-23T16:42:17Z",
+  "count": 5,
   "jobs": [
     {
-      "company": "Fluidstack",
-      "company_size": "M",
-      "first_seen": "2026-12-22",
-      "locations": [
-        "Austin, TX",
-        "New York, NY",
-        "San Francisco, CA",
-        "U.S. Remote",
-        "Seattle, WA"
-      ],
-      "meta": {
-        "feed": "ashby:fluidstack",
-        "workplace_type": "OnSite"
-      },
-      "posted_at": "2026-12-22T16:14:20Z",
-      "remote": true,
-      "source": "ashby",
-      "tags": [
-        "loc-preferred",
-        "watchlist"
-      ],
-      "title": "Security Software Engineer, Detection & Response",
-      "uid": "ashby:fluidstack:eabc6d0d-c105-469d-8a58-7c05811fece5",
-      "url": "https://jobs.ashbyhq.com/fluidstack/eabc6d0d-c105-469d-8a58-7c05811fece5"
-    },
-    {
-      "company": "NVIDIA",
+      "company": "Consumer Direct Care Network",
       "company_size": null,
-      "first_seen": "2026-12-22",
+      "first_seen": "2026-12-23",
       "locations": [
-        "Austin, TX",
-        "Santa Clara, CA"
+        "Remote in USA"
       ],
       "meta": {
         "category": "AI/ML/Data",
         "degrees": [
-          "PhD"
+          "Bachelor's"
         ],
         "feed": "simplify",
         "sponsorship": "Other"
       },
-      "posted_at": "2026-12-21T00:00:00Z",
+      "posted_at": "2026-12-23T15:40:35Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "IT Data Engineer 1",
+      "uid": "simplify:consumer-direct-care-network:fea0962a-f41a-4ce0-96bb-cba68396ff4b",
+      "url": "https://cdcn.avature.net/careers/JobDetail/10148"
+    },
+    {
+      "company": "Aflac",
+      "company_size": null,
+      "first_seen": "2026-12-23",
+      "locations": [
+        "Remote in USA",
+        "United States"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-23T10:35:44Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "IT Data Engineer 1 - AI/LLM",
+      "uid": "simplify:aflac:3bb9d1f0-efc9-44ab-8adb-f47d192cad84",
+      "url": "https://careers.aflac.com/job/IT-Data-Engineer-I-(AILLM's)-GA-31999/1459299500/?ats=successfactors"
+    },
+    {
+      "company": "Dow Chemical Company",
+      "company_size": null,
+      "first_seen": "2026-12-23",
+      "locations": [
+        "Houston, TX",
+        "Midland, MI"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-22T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Associate Software Engineer",
+      "uid": "simplify:dow-chemical-company:f857f94a-8bfe-408c-9cf1-f827965c587d",
+      "url": "https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Midland-MI-USA/Associate-Software-Engineer_R2069479"
+    },
+    {
+      "company": "Saronic",
+      "company_size": "M",
+      "first_seen": "2026-12-23",
+      "locations": [
+        "Austin, TX"
+      ],
+      "meta": {
+        "feed": "ashby:saronic",
+        "workplace_type": "OnSite"
+      },
+      "posted_at": "2026-12-22T23:50:27Z",
+      "remote": false,
+      "source": "ashby",
+      "tags": [
+        "loc-acceptable",
+        "watchlist"
+      ],
+      "title": "Robotics Software Engineer - Guidance & Controls",
+      "uid": "ashby:saronic:9b77f584-bca7-4349-bd25-c050e1244df9",
+      "url": "https://jobs.ashbyhq.com/saronic/9b77f584-bca7-4349-bd25-c050e1244df9"
+    },
+    {
+      "company": "Amazon",
+      "company_size": null,
+      "first_seen": "2026-12-23",
+      "locations": [
+        "Boston, MA",
+        "Seattle, WA",
+        "Austin, TX",
+        "Arlington County, Arlington, VA",
+        "NYC"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-22T23:03:39Z",
       "remote": false,
       "source": "simplify",
       "tags": [
         "loc-acceptable",
         "simplify"
       ],
-      "title": "Postdoctoral Researcher New Grad - Quantum Simulation and AI Research",
-      "uid": "simplify:nvidia:4b20627d-0c8a-4e6a-8091-a9907c2cb6bb",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Postdoctoral-Researcher--Quantum-Simulation-and-AI-Research---New-College-Grad-2027_JR2032089"
+      "title": "Software Engineer Early Career - AWS Data Services",
+      "uid": "simplify:amazon:f611ea58-154b-46b4-b432-75ce50130362",
+      "url": "https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us"
     }
   ]
 }
