@@ -1,32 +1,155 @@
 {
-  "run_at": "2026-12-23T16:42:17Z",
-  "count": 55,
+  "run_at": "2026-12-24T16:35:52Z",
+  "count": 59,
   "jobs": {
-    "simplify:consumer-direct-care-network:fea0962a-f41a-4ce0-96bb-cba68396ff4b": {
-      "company": "Consumer Direct Care Network",
+    "simplify:emerson-electric:cced2221-201e-421c-8438-3b28aa656aa6": {
+      "company": "Emerson Electric",
       "company_size": null,
-      "first_seen": "2026-12-23",
+      "first_seen": "2026-12-24",
       "locations": [
-        "Remote in USA"
+        "Round Rock, TX"
       ],
       "meta": {
-        "category": "AI/ML/Data",
+        "category": "Software",
         "degrees": [
-          "Bachelor's"
+          "Bachelor's",
+          "Master's"
         ],
         "feed": "simplify",
         "sponsorship": "Other"
       },
-      "posted_at": "2026-12-23T15:40:35Z",
+      "posted_at": "2026-12-24T02:24:30Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Software Developer - C#/.NET",
+      "uid": "simplify:emerson-electric:cced2221-201e-421c-8438-3b28aa656aa6",
+      "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014844"
+    },
+    "ashby:saronic:6ef9ab5c-3b4c-4b56-9d25-dc79dc01293b": {
+      "company": "Saronic",
+      "company_size": "M",
+      "first_seen": "2026-12-24",
+      "locations": [
+        "Austin, TX"
+      ],
+      "meta": {
+        "feed": "ashby:saronic",
+        "workplace_type": "OnSite"
+      },
+      "posted_at": "2026-12-23T22:51:22Z",
+      "remote": false,
+      "source": "ashby",
+      "tags": [
+        "loc-acceptable",
+        "watchlist"
+      ],
+      "title": "Robotics Software Engineer - Network",
+      "uid": "ashby:saronic:6ef9ab5c-3b4c-4b56-9d25-dc79dc01293b",
+      "url": "https://jobs.ashbyhq.com/saronic/6ef9ab5c-3b4c-4b56-9d25-dc79dc01293b"
+    },
+    "ashby:saronic:26fa5cb1-8630-4a66-b22b-e87ae6929a05": {
+      "company": "Saronic",
+      "company_size": "M",
+      "first_seen": "2026-12-24",
+      "locations": [
+        "Austin, TX"
+      ],
+      "meta": {
+        "feed": "ashby:saronic",
+        "workplace_type": "OnSite"
+      },
+      "posted_at": "2026-12-23T22:50:01Z",
+      "remote": false,
+      "source": "ashby",
+      "tags": [
+        "loc-acceptable",
+        "watchlist"
+      ],
+      "title": "Robotics Software Engineer - Video",
+      "uid": "ashby:saronic:26fa5cb1-8630-4a66-b22b-e87ae6929a05",
+      "url": "https://jobs.ashbyhq.com/saronic/26fa5cb1-8630-4a66-b22b-e87ae6929a05"
+    },
+    "ashby:saronic:4e2aa3a2-d81d-4cd4-b6e5-97e1c453a602": {
+      "company": "Saronic",
+      "company_size": "M",
+      "first_seen": "2026-12-24",
+      "locations": [
+        "Austin, TX"
+      ],
+      "meta": {
+        "feed": "ashby:saronic",
+        "workplace_type": "OnSite"
+      },
+      "posted_at": "2026-12-23T20:02:37Z",
+      "remote": false,
+      "source": "ashby",
+      "tags": [
+        "loc-acceptable",
+        "watchlist"
+      ],
+      "title": "Automation Engineer",
+      "uid": "ashby:saronic:4e2aa3a2-d81d-4cd4-b6e5-97e1c453a602",
+      "url": "https://jobs.ashbyhq.com/saronic/4e2aa3a2-d81d-4cd4-b6e5-97e1c453a602"
+    },
+    "simplify:neurohire-ai:326049be-dc2b-4beb-b3cb-036323cd6315": {
+      "company": "neurohire.ai",
+      "company_size": null,
+      "first_seen": "2026-12-24",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Master's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-23T19:54:05Z",
       "remote": true,
       "source": "simplify",
       "tags": [
         "loc-preferred",
         "simplify"
       ],
-      "title": "IT Data Engineer 1",
-      "uid": "simplify:consumer-direct-care-network:fea0962a-f41a-4ce0-96bb-cba68396ff4b",
-      "url": "https://cdcn.avature.net/careers/JobDetail/10148"
+      "title": "Full Stack Developer",
+      "uid": "simplify:neurohire-ai:326049be-dc2b-4beb-b3cb-036323cd6315",
+      "url": "https://apply.workable.com/neurohire-dot-a-i/j/18DFD3E095/apply"
+    },
+    "simplify:frost:e80e6f22-7750-46f3-b9ac-e060d2647519": {
+      "company": "Frost",
+      "company_size": null,
+      "first_seen": "2026-12-24",
+      "locations": [
+        "Houston, TX",
+        "Austin, TX",
+        "Dallas, TX",
+        "San Antonio, TX",
+        "Fort Worth, TX"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-23T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Software Engineer 1 - Financial Crimes",
+      "uid": "simplify:frost:e80e6f22-7750-46f3-b9ac-e060d2647519",
+      "url": "https://frostbank.wd5.myworkdayjobs.com/External/job/San-Antonio-TX---One-Frost/Software-Engineer-I---Financial-Crimes_R262568"
     },
     "simplify:aflac:3bb9d1f0-efc9-44ab-8adb-f47d192cad84": {
       "company": "Aflac",
@@ -1410,39 +1533,6 @@
       "title": "Software Engineer",
       "uid": "greenhouse:vestwell:8209319003",
       "url": "https://job-boards.greenhouse.io/vestwell/jobs/8209319003"
-    },
-    "simplify:ghd:7b73b931-c375-4f99-a548-74efc93fbc1b": {
-      "company": "GHD",
-      "company_size": null,
-      "first_seen": "2026-11-24",
-      "locations": [
-        "Farmington Hills, MI",
-        "King of Prussia, PA",
-        "Houston, TX",
-        "Dallas, TX",
-        "Philadelphia, PA",
-        "Rosemont, IL",
-        "Chicago, IL",
-        "Golden, CO"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-23T23:51:26Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Graduate Developer",
-      "uid": "simplify:ghd:7b73b931-c375-4f99-a548-74efc93fbc1b",
-      "url": "https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29509"
     }
   }
 }

@@ -1,67 +1,43 @@
 {
-  "run_at": "2026-12-23T16:42:17Z",
-  "count": 5,
+  "run_at": "2026-12-24T16:35:52Z",
+  "count": 6,
   "jobs": [
     {
-      "company": "Consumer Direct Care Network",
+      "company": "neurohire.ai",
       "company_size": null,
-      "first_seen": "2026-12-23",
+      "first_seen": "2026-12-24",
       "locations": [
         "Remote in USA"
       ],
       "meta": {
-        "category": "AI/ML/Data",
+        "category": "Software",
         "degrees": [
-          "Bachelor's"
+          "Master's"
         ],
         "feed": "simplify",
         "sponsorship": "Other"
       },
-      "posted_at": "2026-12-23T15:40:35Z",
+      "posted_at": "2026-12-23T19:54:05Z",
       "remote": true,
       "source": "simplify",
       "tags": [
         "loc-preferred",
         "simplify"
       ],
-      "title": "IT Data Engineer 1",
-      "uid": "simplify:consumer-direct-care-network:fea0962a-f41a-4ce0-96bb-cba68396ff4b",
-      "url": "https://cdcn.avature.net/careers/JobDetail/10148"
+      "title": "Full Stack Developer",
+      "uid": "simplify:neurohire-ai:326049be-dc2b-4beb-b3cb-036323cd6315",
+      "url": "https://apply.workable.com/neurohire-dot-a-i/j/18DFD3E095/apply"
     },
     {
-      "company": "Aflac",
+      "company": "Frost",
       "company_size": null,
-      "first_seen": "2026-12-23",
-      "locations": [
-        "Remote in USA",
-        "United States"
-      ],
-      "meta": {
-        "category": "AI/ML/Data",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-23T10:35:44Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "IT Data Engineer 1 - AI/LLM",
-      "uid": "simplify:aflac:3bb9d1f0-efc9-44ab-8adb-f47d192cad84",
-      "url": "https://careers.aflac.com/job/IT-Data-Engineer-I-(AILLM's)-GA-31999/1459299500/?ats=successfactors"
-    },
-    {
-      "company": "Dow Chemical Company",
-      "company_size": null,
-      "first_seen": "2026-12-23",
+      "first_seen": "2026-12-24",
       "locations": [
         "Houston, TX",
-        "Midland, MI"
+        "Austin, TX",
+        "Dallas, TX",
+        "San Antonio, TX",
+        "Fort Worth, TX"
       ],
       "meta": {
         "category": "Software",
@@ -71,21 +47,48 @@
         "feed": "simplify",
         "sponsorship": "Other"
       },
-      "posted_at": "2026-12-22T00:00:00Z",
+      "posted_at": "2026-12-23T00:00:00Z",
       "remote": false,
       "source": "simplify",
       "tags": [
         "loc-preferred",
         "simplify"
       ],
-      "title": "Associate Software Engineer",
-      "uid": "simplify:dow-chemical-company:f857f94a-8bfe-408c-9cf1-f827965c587d",
-      "url": "https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Midland-MI-USA/Associate-Software-Engineer_R2069479"
+      "title": "Software Engineer 1 - Financial Crimes",
+      "uid": "simplify:frost:e80e6f22-7750-46f3-b9ac-e060d2647519",
+      "url": "https://frostbank.wd5.myworkdayjobs.com/External/job/San-Antonio-TX---One-Frost/Software-Engineer-I---Financial-Crimes_R262568"
+    },
+    {
+      "company": "Emerson Electric",
+      "company_size": null,
+      "first_seen": "2026-12-24",
+      "locations": [
+        "Round Rock, TX"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's",
+          "Master's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-24T02:24:30Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Software Developer - C#/.NET",
+      "uid": "simplify:emerson-electric:cced2221-201e-421c-8438-3b28aa656aa6",
+      "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014844"
     },
     {
       "company": "Saronic",
       "company_size": "M",
-      "first_seen": "2026-12-23",
+      "first_seen": "2026-12-24",
       "locations": [
         "Austin, TX"
       ],
@@ -93,46 +96,60 @@
         "feed": "ashby:saronic",
         "workplace_type": "OnSite"
       },
-      "posted_at": "2026-12-22T23:50:27Z",
+      "posted_at": "2026-12-23T22:51:22Z",
       "remote": false,
       "source": "ashby",
       "tags": [
         "loc-acceptable",
         "watchlist"
       ],
-      "title": "Robotics Software Engineer - Guidance & Controls",
-      "uid": "ashby:saronic:9b77f584-bca7-4349-bd25-c050e1244df9",
-      "url": "https://jobs.ashbyhq.com/saronic/9b77f584-bca7-4349-bd25-c050e1244df9"
+      "title": "Robotics Software Engineer - Network",
+      "uid": "ashby:saronic:6ef9ab5c-3b4c-4b56-9d25-dc79dc01293b",
+      "url": "https://jobs.ashbyhq.com/saronic/6ef9ab5c-3b4c-4b56-9d25-dc79dc01293b"
     },
     {
-      "company": "Amazon",
-      "company_size": null,
-      "first_seen": "2026-12-23",
+      "company": "Saronic",
+      "company_size": "M",
+      "first_seen": "2026-12-24",
       "locations": [
-        "Boston, MA",
-        "Seattle, WA",
-        "Austin, TX",
-        "Arlington County, Arlington, VA",
-        "NYC"
+        "Austin, TX"
       ],
       "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
+        "feed": "ashby:saronic",
+        "workplace_type": "OnSite"
       },
-      "posted_at": "2026-12-22T23:03:39Z",
+      "posted_at": "2026-12-23T22:50:01Z",
       "remote": false,
-      "source": "simplify",
+      "source": "ashby",
       "tags": [
         "loc-acceptable",
-        "simplify"
+        "watchlist"
       ],
-      "title": "Software Engineer Early Career - AWS Data Services",
-      "uid": "simplify:amazon:f611ea58-154b-46b4-b432-75ce50130362",
-      "url": "https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us"
+      "title": "Robotics Software Engineer - Video",
+      "uid": "ashby:saronic:26fa5cb1-8630-4a66-b22b-e87ae6929a05",
+      "url": "https://jobs.ashbyhq.com/saronic/26fa5cb1-8630-4a66-b22b-e87ae6929a05"
+    },
+    {
+      "company": "Saronic",
+      "company_size": "M",
+      "first_seen": "2026-12-24",
+      "locations": [
+        "Austin, TX"
+      ],
+      "meta": {
+        "feed": "ashby:saronic",
+        "workplace_type": "OnSite"
+      },
+      "posted_at": "2026-12-23T20:02:37Z",
+      "remote": false,
+      "source": "ashby",
+      "tags": [
+        "loc-acceptable",
+        "watchlist"
+      ],
+      "title": "Automation Engineer",
+      "uid": "ashby:saronic:4e2aa3a2-d81d-4cd4-b6e5-97e1c453a602",
+      "url": "https://jobs.ashbyhq.com/saronic/4e2aa3a2-d81d-4cd4-b6e5-97e1c453a602"
     }
   ]
 }

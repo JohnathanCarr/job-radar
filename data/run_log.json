@@ -1,14 +1,14 @@
 {
-  "run_at": "2026-12-23T16:42:17Z",
-  "run_date": "2026-12-23",
+  "run_at": "2026-12-24T16:35:52Z",
+  "run_date": "2026-12-24",
   "bootstrap": false,
-  "runtime_seconds": 2.1,
+  "runtime_seconds": 3.6,
   "totals": {
     "feeds": 29,
     "errored": 0,
-    "matching": 55,
-    "new": 5,
-    "reported_new": 5
+    "matching": 59,
+    "new": 6,
+    "reported_new": 6
   },
   "errored_feeds": [],
   "failed": false,
@@ -40,7 +40,7 @@
     "ashby:fluidstack": {
       "source": "ashby",
       "company": "Fluidstack",
-      "fetched": 217,
+      "fetched": 216,
       "kept": 3,
       "new": 0,
       "error": null
@@ -48,7 +48,7 @@
     "ashby:horizon3ai": {
       "source": "ashby",
       "company": "Horizon3.ai",
-      "fetched": 180,
+      "fetched": 179,
       "kept": 0,
       "new": 0,
       "error": null
@@ -64,7 +64,7 @@
     "ashby:marianaminerals": {
       "source": "ashby",
       "company": "Mariana Minerals",
-      "fetched": 94,
+      "fetched": 95,
       "kept": 0,
       "new": 0,
       "error": null
@@ -80,7 +80,7 @@
     "ashby:quora": {
       "source": "ashby",
       "company": "Quora",
-      "fetched": 7,
+      "fetched": 6,
       "kept": 1,
       "new": 0,
       "error": null
@@ -88,9 +88,9 @@
     "ashby:saronic": {
       "source": "ashby",
       "company": "Saronic",
-      "fetched": 340,
-      "kept": 3,
-      "new": 1,
+      "fetched": 347,
+      "kept": 6,
+      "new": 3,
       "error": null
     },
     "ashby:spruceid": {
@@ -112,7 +112,7 @@
     "greenhouse:affirm": {
       "source": "greenhouse",
       "company": "Affirm",
-      "fetched": 203,
+      "fetched": 202,
       "kept": 1,
       "new": 0,
       "error": null
@@ -136,7 +136,7 @@
     "greenhouse:clear": {
       "source": "greenhouse",
       "company": "CLEAR",
-      "fetched": 64,
+      "fetched": 63,
       "kept": 0,
       "new": 0,
       "error": null
@@ -160,7 +160,7 @@
     "greenhouse:neuralink": {
       "source": "greenhouse",
       "company": "Neuralink",
-      "fetched": 77,
+      "fetched": 78,
       "kept": 0,
       "new": 0,
       "error": null
@@ -168,7 +168,7 @@
     "greenhouse:onenergy": {
       "source": "greenhouse",
       "company": "ON.energy",
-      "fetched": 37,
+      "fetched": 36,
       "kept": 0,
       "new": 0,
       "error": null
@@ -184,7 +184,7 @@
     "greenhouse:pmg": {
       "source": "greenhouse",
       "company": "PMG",
-      "fetched": 77,
+      "fetched": 78,
       "kept": 0,
       "new": 0,
       "error": null
@@ -200,7 +200,7 @@
     "greenhouse:spacex": {
       "source": "greenhouse",
       "company": "SpaceX",
-      "fetched": 3626,
+      "fetched": 3638,
       "kept": 2,
       "new": 0,
       "error": null
@@ -240,9 +240,9 @@
     "simplify": {
       "source": "simplify",
       "company": null,
-      "fetched": 17770,
-      "kept": 42,
-      "new": 4,
+      "fetched": 17689,
+      "kept": 43,
+      "new": 3,
       "error": null
     }
   }
