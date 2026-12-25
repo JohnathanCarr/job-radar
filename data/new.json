@@ -1,43 +1,63 @@
 {
-  "run_at": "2026-12-24T16:35:52Z",
-  "count": 6,
+  "run_at": "2026-12-25T16:39:30Z",
+  "count": 4,
   "jobs": [
     {
-      "company": "neurohire.ai",
+      "company": "Gainwell Technologies",
       "company_size": null,
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "locations": [
         "Remote in USA"
       ],
       "meta": {
         "category": "Software",
-        "degrees": [
-          "Master's"
-        ],
+        "degrees": [],
         "feed": "simplify",
         "sponsorship": "Other"
       },
-      "posted_at": "2026-12-23T19:54:05Z",
+      "posted_at": "2026-12-24T19:29:59Z",
       "remote": true,
       "source": "simplify",
       "tags": [
         "loc-preferred",
         "simplify"
       ],
-      "title": "Full Stack Developer",
-      "uid": "simplify:neurohire-ai:326049be-dc2b-4beb-b3cb-036323cd6315",
-      "url": "https://apply.workable.com/neurohire-dot-a-i/j/18DFD3E095/apply"
+      "title": "Associate Software Developer",
+      "uid": "simplify:gainwell-technologies:42a06841-fb86-40b0-8e14-39d18fd989ca",
+      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Associate-Software-Developer-TX-99999/1460540200/?ats=successfactors"
     },
     {
-      "company": "Frost",
+      "company": "Gainwell Technologies",
       "company_size": null,
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "locations": [
-        "Houston, TX",
-        "Austin, TX",
-        "Dallas, TX",
-        "San Antonio, TX",
-        "Fort Worth, TX"
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [
+          "Associate's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-24T19:29:55Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Early Career Business Analyst",
+      "uid": "simplify:gainwell-technologies:d1a1fbb9-6a31-4696-a611-118747c6cc36",
+      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Early-Career-Business-Analyst-NY-99999/1455777800/?ats=successfactors"
+    },
+    {
+      "company": "IBM",
+      "company_size": null,
+      "first_seen": "2026-12-25",
+      "locations": [
+        "Austin, TX"
       ],
       "meta": {
         "category": "Software",
@@ -47,109 +67,42 @@
         "feed": "simplify",
         "sponsorship": "Other"
       },
-      "posted_at": "2026-12-23T00:00:00Z",
+      "posted_at": "2026-12-25T15:42:52Z",
       "remote": false,
       "source": "simplify",
       "tags": [
-        "loc-preferred",
+        "loc-acceptable",
         "simplify"
       ],
-      "title": "Software Engineer 1 - Financial Crimes",
-      "uid": "simplify:frost:e80e6f22-7750-46f3-b9ac-e060d2647519",
-      "url": "https://frostbank.wd5.myworkdayjobs.com/External/job/San-Antonio-TX---One-Frost/Software-Engineer-I---Financial-Crimes_R262568"
+      "title": "Entry Level Software Engineer",
+      "uid": "simplify:ibm:d3342a94-dae3-44ee-9b1d-9a9f00676599",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=146407"
     },
     {
-      "company": "Emerson Electric",
+      "company": "GlobalFoundries",
       "company_size": null,
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "locations": [
-        "Round Rock, TX"
+        "Austin, TX"
       ],
       "meta": {
         "category": "Software",
         "degrees": [
-          "Bachelor's",
-          "Master's"
+          "Bachelor's"
         ],
         "feed": "simplify",
         "sponsorship": "Other"
       },
-      "posted_at": "2026-12-24T02:24:30Z",
+      "posted_at": "2026-12-24T00:00:00Z",
       "remote": false,
       "source": "simplify",
       "tags": [
         "loc-acceptable",
         "simplify"
       ],
-      "title": "Software Developer - C#/.NET",
-      "uid": "simplify:emerson-electric:cced2221-201e-421c-8438-3b28aa656aa6",
-      "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014844"
-    },
-    {
-      "company": "Saronic",
-      "company_size": "M",
-      "first_seen": "2026-12-24",
-      "locations": [
-        "Austin, TX"
-      ],
-      "meta": {
-        "feed": "ashby:saronic",
-        "workplace_type": "OnSite"
-      },
-      "posted_at": "2026-12-23T22:51:22Z",
-      "remote": false,
-      "source": "ashby",
-      "tags": [
-        "loc-acceptable",
-        "watchlist"
-      ],
-      "title": "Robotics Software Engineer - Network",
-      "uid": "ashby:saronic:6ef9ab5c-3b4c-4b56-9d25-dc79dc01293b",
-      "url": "https://jobs.ashbyhq.com/saronic/6ef9ab5c-3b4c-4b56-9d25-dc79dc01293b"
-    },
-    {
-      "company": "Saronic",
-      "company_size": "M",
-      "first_seen": "2026-12-24",
-      "locations": [
-        "Austin, TX"
-      ],
-      "meta": {
-        "feed": "ashby:saronic",
-        "workplace_type": "OnSite"
-      },
-      "posted_at": "2026-12-23T22:50:01Z",
-      "remote": false,
-      "source": "ashby",
-      "tags": [
-        "loc-acceptable",
-        "watchlist"
-      ],
-      "title": "Robotics Software Engineer - Video",
-      "uid": "ashby:saronic:26fa5cb1-8630-4a66-b22b-e87ae6929a05",
-      "url": "https://jobs.ashbyhq.com/saronic/26fa5cb1-8630-4a66-b22b-e87ae6929a05"
-    },
-    {
-      "company": "Saronic",
-      "company_size": "M",
-      "first_seen": "2026-12-24",
-      "locations": [
-        "Austin, TX"
-      ],
-      "meta": {
-        "feed": "ashby:saronic",
-        "workplace_type": "OnSite"
-      },
-      "posted_at": "2026-12-23T20:02:37Z",
-      "remote": false,
-      "source": "ashby",
-      "tags": [
-        "loc-acceptable",
-        "watchlist"
-      ],
-      "title": "Automation Engineer",
-      "uid": "ashby:saronic:4e2aa3a2-d81d-4cd4-b6e5-97e1c453a602",
-      "url": "https://jobs.ashbyhq.com/saronic/4e2aa3a2-d81d-4cd4-b6e5-97e1c453a602"
+      "title": "Data Systems and Automation Analyst",
+      "uid": "simplify:globalfoundries:399b3b34-cbc2-43dc-9cbf-c538919f2868",
+      "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Analyst--Data-Systems-and-Automation--2027-New-College-Graduate--_JR-2604457"
     }
   ]
 }
