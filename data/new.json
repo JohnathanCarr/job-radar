@@ -1,108 +1,137 @@
 {
-  "run_at": "2026-12-25T16:39:30Z",
-  "count": 4,
+  "run_at": "2026-12-26T15:44:33Z",
+  "count": 5,
   "jobs": [
     {
-      "company": "Gainwell Technologies",
+      "company": "Salute",
       "company_size": null,
-      "first_seen": "2026-12-25",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-24T19:29:59Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Associate Software Developer",
-      "uid": "simplify:gainwell-technologies:42a06841-fb86-40b0-8e14-39d18fd989ca",
-      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Associate-Software-Developer-TX-99999/1460540200/?ats=successfactors"
-    },
-    {
-      "company": "Gainwell Technologies",
-      "company_size": null,
-      "first_seen": "2026-12-25",
+      "first_seen": "2026-12-26",
       "locations": [
         "Remote in USA"
       ],
       "meta": {
         "category": "AI/ML/Data",
         "degrees": [
-          "Associate's"
+          "Bachelor's"
         ],
         "feed": "simplify",
         "sponsorship": "Other"
       },
-      "posted_at": "2026-12-24T19:29:55Z",
+      "posted_at": "2026-12-26T11:21:15Z",
       "remote": true,
       "source": "simplify",
       "tags": [
         "loc-preferred",
         "simplify"
       ],
-      "title": "Early Career Business Analyst",
-      "uid": "simplify:gainwell-technologies:d1a1fbb9-6a31-4696-a611-118747c6cc36",
-      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Early-Career-Business-Analyst-NY-99999/1455777800/?ats=successfactors"
+      "title": "Data Analyst",
+      "uid": "simplify:salute:e331193c-f405-462c-b9f9-0e85e6a262a1",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d5856577-2c4f-400c-bcf3-4f80afedad61&jobId=9203188216758_133&requisitionId=9203188216758_133"
     },
     {
-      "company": "IBM",
+      "company": "Lockheed Martin",
       "company_size": null,
-      "first_seen": "2026-12-25",
+      "first_seen": "2026-12-26",
       "locations": [
-        "Austin, TX"
+        "Fort Worth, TX"
       ],
       "meta": {
         "category": "Software",
         "degrees": [
-          "Bachelor's"
+          "Bachelor's",
+          "Master's"
         ],
         "feed": "simplify",
         "sponsorship": "Other"
       },
-      "posted_at": "2026-12-25T15:42:52Z",
+      "posted_at": "2026-12-25T19:57:24Z",
       "remote": false,
       "source": "simplify",
       "tags": [
         "loc-acceptable",
         "simplify"
       ],
-      "title": "Entry Level Software Engineer",
-      "uid": "simplify:ibm:d3342a94-dae3-44ee-9b1d-9a9f00676599",
-      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=146407"
+      "title": "A/AI Machine Learning Engineer - Enterprise Business Services",
+      "uid": "simplify:lockheed-martin:3b10814e-767c-43f1-9b1e-62bb4837ad5a",
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996477966218"
     },
     {
-      "company": "GlobalFoundries",
+      "company": "Lockheed Martin",
       "company_size": null,
-      "first_seen": "2026-12-25",
+      "first_seen": "2026-12-26",
       "locations": [
-        "Austin, TX"
+        "Fort Worth, TX"
       ],
       "meta": {
-        "category": "Software",
+        "category": "AI/ML/Data",
         "degrees": [
           "Bachelor's"
         ],
         "feed": "simplify",
         "sponsorship": "Other"
       },
-      "posted_at": "2026-12-24T00:00:00Z",
+      "posted_at": "2026-12-25T19:55:24Z",
       "remote": false,
       "source": "simplify",
       "tags": [
         "loc-acceptable",
         "simplify"
       ],
-      "title": "Data Systems and Automation Analyst",
-      "uid": "simplify:globalfoundries:399b3b34-cbc2-43dc-9cbf-c538919f2868",
-      "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Analyst--Data-Systems-and-Automation--2027-New-College-Graduate--_JR-2604457"
+      "title": "Data Analyst Early Career",
+      "uid": "simplify:lockheed-martin:98731328-40bc-46f2-9223-b5a3f90d84f0",
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996478012766"
+    },
+    {
+      "company": "Lockheed Martin",
+      "company_size": null,
+      "first_seen": "2026-12-26",
+      "locations": [
+        "Fort Worth, TX"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-25T19:55:23Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Data Scientist Asc – Early Career",
+      "uid": "simplify:lockheed-martin:b2c976b2-7753-4159-94f9-00cc6b62d289",
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996477990513"
+    },
+    {
+      "company": "Lockheed Martin",
+      "company_size": null,
+      "first_seen": "2026-12-26",
+      "locations": [
+        "Fort Worth, TX"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-25T19:55:23Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Data Analyst Early Career - GRS/Core-LMLS Aero Segment",
+      "uid": "simplify:lockheed-martin:c25be901-0050-4a54-832c-fc93bc9eaa2d",
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996478012796"
     }
   ]
 }

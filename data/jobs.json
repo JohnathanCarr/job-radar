@@ -1,7 +1,138 @@
 {
-  "run_at": "2026-12-25T16:39:30Z",
-  "count": 63,
+  "run_at": "2026-12-26T15:44:33Z",
+  "count": 66,
   "jobs": {
+    "simplify:salute:e331193c-f405-462c-b9f9-0e85e6a262a1": {
+      "company": "Salute",
+      "company_size": null,
+      "first_seen": "2026-12-26",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-26T11:21:15Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Data Analyst",
+      "uid": "simplify:salute:e331193c-f405-462c-b9f9-0e85e6a262a1",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d5856577-2c4f-400c-bcf3-4f80afedad61&jobId=9203188216758_133&requisitionId=9203188216758_133"
+    },
+    "simplify:lockheed-martin:3b10814e-767c-43f1-9b1e-62bb4837ad5a": {
+      "company": "Lockheed Martin",
+      "company_size": null,
+      "first_seen": "2026-12-26",
+      "locations": [
+        "Fort Worth, TX"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's",
+          "Master's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-25T19:57:24Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "A/AI Machine Learning Engineer - Enterprise Business Services",
+      "uid": "simplify:lockheed-martin:3b10814e-767c-43f1-9b1e-62bb4837ad5a",
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996477966218"
+    },
+    "simplify:lockheed-martin:98731328-40bc-46f2-9223-b5a3f90d84f0": {
+      "company": "Lockheed Martin",
+      "company_size": null,
+      "first_seen": "2026-12-26",
+      "locations": [
+        "Fort Worth, TX"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-25T19:55:24Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Data Analyst Early Career",
+      "uid": "simplify:lockheed-martin:98731328-40bc-46f2-9223-b5a3f90d84f0",
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996478012766"
+    },
+    "simplify:lockheed-martin:b2c976b2-7753-4159-94f9-00cc6b62d289": {
+      "company": "Lockheed Martin",
+      "company_size": null,
+      "first_seen": "2026-12-26",
+      "locations": [
+        "Fort Worth, TX"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-25T19:55:23Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Data Scientist Asc – Early Career",
+      "uid": "simplify:lockheed-martin:b2c976b2-7753-4159-94f9-00cc6b62d289",
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996477990513"
+    },
+    "simplify:lockheed-martin:c25be901-0050-4a54-832c-fc93bc9eaa2d": {
+      "company": "Lockheed Martin",
+      "company_size": null,
+      "first_seen": "2026-12-26",
+      "locations": [
+        "Fort Worth, TX"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-25T19:55:23Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Data Analyst Early Career - GRS/Core-LMLS Aero Segment",
+      "uid": "simplify:lockheed-martin:c25be901-0050-4a54-832c-fc93bc9eaa2d",
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996478012796"
+    },
     "simplify:ibm:d3342a94-dae3-44ee-9b1d-9a9f00676599": {
       "company": "IBM",
       "company_size": null,
@@ -1584,57 +1715,6 @@
       "title": "Application Security Engineer, X Money",
       "uid": "greenhouse:spacex:8946183002",
       "url": "https://boards.greenhouse.io/spacex/jobs/8946183002?gh_jid=8946183002"
-    },
-    "simplify:bluesight:3b02378c-9648-415b-b534-23055904c610": {
-      "company": "Bluesight",
-      "company_size": null,
-      "first_seen": "2026-11-26",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "AI/ML/Data",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-25T23:03:12Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Data Engineer",
-      "uid": "simplify:bluesight:3b02378c-9648-415b-b534-23055904c610",
-      "url": "https://jobs.lever.co/bluesight/8a3408a8-6909-4b66-92c1-98a5c80ba0a9/apply"
-    },
-    "greenhouse:vestwell:8209319003": {
-      "company": "Vestwell",
-      "company_size": "M",
-      "first_seen": "2026-11-25",
-      "locations": [
-        "New York, NY",
-        "Austin, TX",
-        "King of Prussia, PA",
-        "Scottsdale, AZ"
-      ],
-      "meta": {
-        "feed": "greenhouse:vestwell",
-        "posted_at_field": "first_published"
-      },
-      "posted_at": "2026-11-25T19:12:42Z",
-      "remote": false,
-      "source": "greenhouse",
-      "tags": [
-        "loc-acceptable",
-        "watchlist"
-      ],
-      "title": "Software Engineer",
-      "uid": "greenhouse:vestwell:8209319003",
-      "url": "https://job-boards.greenhouse.io/vestwell/jobs/8209319003"
     }
   }
 }
