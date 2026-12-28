@@ -1,5 +1,30 @@
 {
-  "run_at": "2026-12-27T16:18:48Z",
-  "count": 0,
-  "jobs": []
+  "run_at": "2026-12-28T20:07:41Z",
+  "count": 1,
+  "jobs": [
+    {
+      "company": "Wash U",
+      "company_size": null,
+      "first_seen": "2026-12-28",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-28T00:00:00Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Data Analyst - Nephrology",
+      "uid": "simplify:wash-u:61fadc99-6f96-4e9f-85fa-70222348d8c9",
+      "url": "https://wustl.wd1.myworkdayjobs.com/external/job/Remote/Data-Analyst--Part-Time-Remote----Nephrology_JR99270"
+    }
+  ]
 }

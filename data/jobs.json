@@ -1,7 +1,31 @@
 {
-  "run_at": "2026-12-27T16:18:48Z",
-  "count": 66,
+  "run_at": "2026-12-28T20:07:41Z",
+  "count": 67,
   "jobs": {
+    "simplify:wash-u:61fadc99-6f96-4e9f-85fa-70222348d8c9": {
+      "company": "Wash U",
+      "company_size": null,
+      "first_seen": "2026-12-28",
+      "locations": [
+        "Remote in USA"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-28T00:00:00Z",
+      "remote": true,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Data Analyst - Nephrology",
+      "uid": "simplify:wash-u:61fadc99-6f96-4e9f-85fa-70222348d8c9",
+      "url": "https://wustl.wd1.myworkdayjobs.com/external/job/Remote/Data-Analyst--Part-Time-Remote----Nephrology_JR99270"
+    },
     "simplify:salute:e331193c-f405-462c-b9f9-0e85e6a262a1": {
       "company": "Salute",
       "company_size": null,
@@ -353,36 +377,6 @@
       "title": "Full Stack Developer",
       "uid": "simplify:neurohire-ai:326049be-dc2b-4beb-b3cb-036323cd6315",
       "url": "https://apply.workable.com/neurohire-dot-a-i/j/18DFD3E095/apply"
-    },
-    "simplify:frost:e80e6f22-7750-46f3-b9ac-e060d2647519": {
-      "company": "Frost",
-      "company_size": null,
-      "first_seen": "2026-12-24",
-      "locations": [
-        "Houston, TX",
-        "Austin, TX",
-        "Dallas, TX",
-        "San Antonio, TX",
-        "Fort Worth, TX"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-23T00:00:00Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Software Engineer 1 - Financial Crimes",
-      "uid": "simplify:frost:e80e6f22-7750-46f3-b9ac-e060d2647519",
-      "url": "https://frostbank.wd5.myworkdayjobs.com/External/job/San-Antonio-TX---One-Frost/Software-Engineer-I---Financial-Crimes_R262568"
     },
     "simplify:aflac:3bb9d1f0-efc9-44ab-8adb-f47d192cad84": {
       "company": "Aflac",
@@ -785,6 +779,34 @@
       "title": "Software Engineer",
       "uid": "simplify:q2:6ab9c691-df98-492d-b870-9a8fc509bcaf",
       "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-13193"
+    },
+    "simplify:rosendin:e10641b6-2287-447f-873a-9d249492cc1b": {
+      "company": "Rosendin",
+      "company_size": null,
+      "first_seen": "2026-12-19",
+      "locations": [
+        "Pflugerville, TX",
+        "Sterling, VA",
+        "Anaheim, CA"
+      ],
+      "meta": {
+        "category": "AI/ML/Data",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-18T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Pursuits Data Analyst",
+      "uid": "simplify:rosendin:e10641b6-2287-447f-873a-9d249492cc1b",
+      "url": "https://rosendin.wd1.myworkdayjobs.com/Careers/job/Anaheim-CA/Pursuits-Analyst_JR107621"
     },
     "simplify:trafigura:7fb641c7-7c13-4db8-87e8-0fce73ae9aea": {
       "company": "Trafigura",
