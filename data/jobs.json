@@ -1,7 +1,65 @@
 {
-  "run_at": "2026-12-28T20:07:41Z",
-  "count": 67,
+  "run_at": "2026-12-29T17:21:36Z",
+  "count": 69,
   "jobs": {
+    "simplify:infosys:1467b1fe-b08c-4ddf-bd41-0cea24a79d21": {
+      "company": "Infosys",
+      "company_size": null,
+      "first_seen": "2026-12-29",
+      "locations": [
+        "Houston, TX",
+        "Dallas, TX",
+        "Charlotte, NC",
+        "Atlanta, GA"
+      ],
+      "meta": {
+        "alt_uids": [
+          "simplify:infosys:34c93a57-9858-4c5e-ac32-65ec912e34d9",
+          "simplify:infosys:99edb73f-92dc-4fdc-9d08-aa1c03d4a50b"
+        ],
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-29T01:44:55Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-preferred",
+        "simplify"
+      ],
+      "title": "Enterprise AI/Business Analyst - Data & Analytics-Business Consulting",
+      "uid": "simplify:infosys:1467b1fe-b08c-4ddf-bd41-0cea24a79d21",
+      "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2253134"
+    },
+    "simplify:bitdeer:a6494f89-b792-4e21-a940-91bcdf3e72e4": {
+      "company": "Bitdeer",
+      "company_size": null,
+      "first_seen": "2026-12-29",
+      "locations": [
+        "Austin, TX",
+        "San Jose, CA"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-29T01:36:45Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Site Reliability Engineer Monitoring Platform Software Engineer",
+      "uid": "simplify:bitdeer:a6494f89-b792-4e21-a940-91bcdf3e72e4",
+      "url": "https://bitdeer.breezy.hr/p/ed6314823d0c/apply"
+    },
     "simplify:wash-u:61fadc99-6f96-4e9f-85fa-70222348d8c9": {
       "company": "Wash U",
       "company_size": null,
