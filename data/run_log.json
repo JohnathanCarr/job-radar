@@ -1,14 +1,14 @@
 {
-  "run_at": "2026-12-29T17:21:36Z",
-  "run_date": "2026-12-29",
+  "run_at": "2026-12-30T19:33:08Z",
+  "run_date": "2026-12-30",
   "bootstrap": false,
-  "runtime_seconds": 15.9,
+  "runtime_seconds": 8.4,
   "totals": {
     "feeds": 29,
     "errored": 0,
-    "matching": 69,
-    "new": 2,
-    "reported_new": 2
+    "matching": 65,
+    "new": 1,
+    "reported_new": 1
   },
   "errored_feeds": [],
   "failed": false,
@@ -48,9 +48,9 @@
     "ashby:horizon3ai": {
       "source": "ashby",
       "company": "Horizon3.ai",
-      "fetched": 175,
-      "kept": 0,
-      "new": 0,
+      "fetched": 169,
+      "kept": 1,
+      "new": 1,
       "error": null
     },
     "ashby:isembard": {
@@ -64,7 +64,7 @@
     "ashby:marianaminerals": {
       "source": "ashby",
       "company": "Mariana Minerals",
-      "fetched": 94,
+      "fetched": 96,
       "kept": 0,
       "new": 0,
       "error": null
@@ -112,7 +112,7 @@
     "greenhouse:affirm": {
       "source": "greenhouse",
       "company": "Affirm",
-      "fetched": 197,
+      "fetched": 195,
       "kept": 1,
       "new": 0,
       "error": null
@@ -160,7 +160,7 @@
     "greenhouse:neuralink": {
       "source": "greenhouse",
       "company": "Neuralink",
-      "fetched": 78,
+      "fetched": 76,
       "kept": 0,
       "new": 0,
       "error": null
@@ -168,7 +168,7 @@
     "greenhouse:onenergy": {
       "source": "greenhouse",
       "company": "ON.energy",
-      "fetched": 36,
+      "fetched": 35,
       "kept": 0,
       "new": 0,
       "error": null
@@ -200,7 +200,7 @@
     "greenhouse:spacex": {
       "source": "greenhouse",
       "company": "SpaceX",
-      "fetched": 3629,
+      "fetched": 3632,
       "kept": 2,
       "new": 0,
       "error": null
@@ -216,7 +216,7 @@
     "greenhouse:vestwell": {
       "source": "greenhouse",
       "company": "Vestwell",
-      "fetched": 29,
+      "fetched": 28,
       "kept": 0,
       "new": 0,
       "error": null
@@ -240,9 +240,9 @@
     "simplify": {
       "source": "simplify",
       "company": null,
-      "fetched": 17979,
-      "kept": 56,
-      "new": 2,
+      "fetched": 17991,
+      "kept": 51,
+      "new": 0,
       "error": null
     }
   }

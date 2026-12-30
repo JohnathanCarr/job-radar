@@ -1,7 +1,29 @@
 {
-  "run_at": "2026-12-29T17:21:36Z",
-  "count": 69,
+  "run_at": "2026-12-30T19:33:08Z",
+  "count": 65,
   "jobs": {
+    "ashby:horizon3ai:17176038-68a7-458d-a5ed-17ed3b883060": {
+      "company": "Horizon3.ai",
+      "company_size": "M",
+      "first_seen": "2026-12-30",
+      "locations": [
+        "Remote, US"
+      ],
+      "meta": {
+        "feed": "ashby:horizon3ai",
+        "workplace_type": "Remote"
+      },
+      "posted_at": "2026-12-30T17:52:31Z",
+      "remote": true,
+      "source": "ashby",
+      "tags": [
+        "loc-preferred",
+        "watchlist"
+      ],
+      "title": "Software Engineer, Partner Integrations",
+      "uid": "ashby:horizon3ai:17176038-68a7-458d-a5ed-17ed3b883060",
+      "url": "https://jobs.ashbyhq.com/horizon3ai/17176038-68a7-458d-a5ed-17ed3b883060"
+    },
     "simplify:infosys:1467b1fe-b08c-4ddf-bd41-0cea24a79d21": {
       "company": "Infosys",
       "company_size": null,
@@ -34,55 +56,6 @@
       "title": "Enterprise AI/Business Analyst - Data & Analytics-Business Consulting",
       "uid": "simplify:infosys:1467b1fe-b08c-4ddf-bd41-0cea24a79d21",
       "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2253134"
-    },
-    "simplify:bitdeer:a6494f89-b792-4e21-a940-91bcdf3e72e4": {
-      "company": "Bitdeer",
-      "company_size": null,
-      "first_seen": "2026-12-29",
-      "locations": [
-        "Austin, TX",
-        "San Jose, CA"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-29T01:36:45Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "Site Reliability Engineer Monitoring Platform Software Engineer",
-      "uid": "simplify:bitdeer:a6494f89-b792-4e21-a940-91bcdf3e72e4",
-      "url": "https://bitdeer.breezy.hr/p/ed6314823d0c/apply"
-    },
-    "simplify:wash-u:61fadc99-6f96-4e9f-85fa-70222348d8c9": {
-      "company": "Wash U",
-      "company_size": null,
-      "first_seen": "2026-12-28",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "AI/ML/Data",
-        "degrees": [],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-28T00:00:00Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Data Analyst - Nephrology",
-      "uid": "simplify:wash-u:61fadc99-6f96-4e9f-85fa-70222348d8c9",
-      "url": "https://wustl.wd1.myworkdayjobs.com/external/job/Remote/Data-Analyst--Part-Time-Remote----Nephrology_JR99270"
     },
     "simplify:salute:e331193c-f405-462c-b9f9-0e85e6a262a1": {
       "company": "Salute",
@@ -240,30 +213,6 @@
       "title": "Entry Level Software Engineer",
       "uid": "simplify:ibm:d3342a94-dae3-44ee-9b1d-9a9f00676599",
       "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=146407"
-    },
-    "simplify:gainwell-technologies:42a06841-fb86-40b0-8e14-39d18fd989ca": {
-      "company": "Gainwell Technologies",
-      "company_size": null,
-      "first_seen": "2026-12-25",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-24T19:29:59Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Associate Software Developer",
-      "uid": "simplify:gainwell-technologies:42a06841-fb86-40b0-8e14-39d18fd989ca",
-      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Associate-Software-Developer-TX-99999/1460540200/?ats=successfactors"
     },
     "simplify:gainwell-technologies:d1a1fbb9-6a31-4696-a611-118747c6cc36": {
       "company": "Gainwell Technologies",
@@ -1719,60 +1668,6 @@
       "title": "Associate Software Engineer",
       "uid": "simplify:powerschool-group:d062290a-e9c2-4f17-86d9-cb19e959476e",
       "url": "https://careers-powerschool.icims.com/jobs/53182/job?mobile=true&needsRedirect=false"
-    },
-    "simplify:eide-bailly:8031cb65-408a-4978-abf9-b86f85d503d9": {
-      "company": "Eide Bailly",
-      "company_size": null,
-      "first_seen": "2026-12-02",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-30T00:00:00Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "AI Engineer",
-      "uid": "simplify:eide-bailly:8031cb65-408a-4978-abf9-b86f85d503d9",
-      "url": "https://eb-eidebailly.icims.com/jobs/10092/job?mobile=true&needsRedirect=false"
-    },
-    "simplify:nvidia:bd8218bc-d8fc-4228-9db2-0e017f743011": {
-      "company": "NVIDIA",
-      "company_size": null,
-      "first_seen": "2026-12-02",
-      "locations": [
-        "Remote in USA",
-        "United States"
-      ],
-      "meta": {
-        "category": "AI/ML/Data",
-        "degrees": [
-          "Master's",
-          "PhD"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-11-30T00:00:00Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Deep Learning Software Engineer New Grad - Inference and Model Optimization",
-      "uid": "simplify:nvidia:bd8218bc-d8fc-4228-9db2-0e017f743011",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928"
     },
     "greenhouse:spacex:8946183002": {
       "company": "SpaceX",

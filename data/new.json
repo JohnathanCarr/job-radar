@@ -1,64 +1,28 @@
 {
-  "run_at": "2026-12-29T17:21:36Z",
-  "count": 2,
+  "run_at": "2026-12-30T19:33:08Z",
+  "count": 1,
   "jobs": [
     {
-      "company": "Infosys",
-      "company_size": null,
-      "first_seen": "2026-12-29",
+      "company": "Horizon3.ai",
+      "company_size": "M",
+      "first_seen": "2026-12-30",
       "locations": [
-        "Houston, TX",
-        "Dallas, TX",
-        "Charlotte, NC",
-        "Atlanta, GA"
+        "Remote, US"
       ],
       "meta": {
-        "alt_uids": [
-          "simplify:infosys:34c93a57-9858-4c5e-ac32-65ec912e34d9",
-          "simplify:infosys:99edb73f-92dc-4fdc-9d08-aa1c03d4a50b"
-        ],
-        "category": "Software",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
+        "feed": "ashby:horizon3ai",
+        "workplace_type": "Remote"
       },
-      "posted_at": "2026-12-29T01:44:55Z",
-      "remote": false,
-      "source": "simplify",
+      "posted_at": "2026-12-30T17:52:31Z",
+      "remote": true,
+      "source": "ashby",
       "tags": [
         "loc-preferred",
-        "simplify"
+        "watchlist"
       ],
-      "title": "Enterprise AI/Business Analyst - Data & Analytics-Business Consulting",
-      "uid": "simplify:infosys:1467b1fe-b08c-4ddf-bd41-0cea24a79d21",
-      "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2253134"
-    },
-    {
-      "company": "Bitdeer",
-      "company_size": null,
-      "first_seen": "2026-12-29",
-      "locations": [
-        "Austin, TX",
-        "San Jose, CA"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-29T01:36:45Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "Site Reliability Engineer Monitoring Platform Software Engineer",
-      "uid": "simplify:bitdeer:a6494f89-b792-4e21-a940-91bcdf3e72e4",
-      "url": "https://bitdeer.breezy.hr/p/ed6314823d0c/apply"
+      "title": "Software Engineer, Partner Integrations",
+      "uid": "ashby:horizon3ai:17176038-68a7-458d-a5ed-17ed3b883060",
+      "url": "https://jobs.ashbyhq.com/horizon3ai/17176038-68a7-458d-a5ed-17ed3b883060"
     }
   ]
 }
