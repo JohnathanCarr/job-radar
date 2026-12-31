@@ -1,7 +1,34 @@
 {
-  "run_at": "2026-12-30T19:33:08Z",
-  "count": 65,
+  "run_at": "2026-12-31T17:17:55Z",
+  "count": 61,
   "jobs": {
+    "simplify:q2:fe34787e-74ec-469e-b5e5-06409210c67f": {
+      "company": "Q2",
+      "company_size": null,
+      "first_seen": "2026-12-31",
+      "locations": [
+        "Austin, TX",
+        "Lincoln, NE"
+      ],
+      "meta": {
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
+      },
+      "posted_at": "2026-12-30T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
+      "tags": [
+        "loc-acceptable",
+        "simplify"
+      ],
+      "title": "Software Engineer",
+      "uid": "simplify:q2:fe34787e-74ec-469e-b5e5-06409210c67f",
+      "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-13280"
+    },
     "ashby:horizon3ai:17176038-68a7-458d-a5ed-17ed3b883060": {
       "company": "Horizon3.ai",
       "company_size": "M",
@@ -787,34 +814,6 @@
       "uid": "simplify:q2:6ab9c691-df98-492d-b870-9a8fc509bcaf",
       "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-13193"
     },
-    "simplify:rosendin:e10641b6-2287-447f-873a-9d249492cc1b": {
-      "company": "Rosendin",
-      "company_size": null,
-      "first_seen": "2026-12-19",
-      "locations": [
-        "Pflugerville, TX",
-        "Sterling, VA",
-        "Anaheim, CA"
-      ],
-      "meta": {
-        "category": "AI/ML/Data",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-18T00:00:00Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "Pursuits Data Analyst",
-      "uid": "simplify:rosendin:e10641b6-2287-447f-873a-9d249492cc1b",
-      "url": "https://rosendin.wd1.myworkdayjobs.com/Careers/job/Anaheim-CA/Pursuits-Analyst_JR107621"
-    },
     "simplify:trafigura:7fb641c7-7c13-4db8-87e8-0fce73ae9aea": {
       "company": "Trafigura",
       "company_size": null,
@@ -1050,30 +1049,6 @@
       "title": "Front End Accessibility Engineer",
       "uid": "simplify:oddball:061a5864-d312-4108-9c2f-d286f7ded3dd",
       "url": "https://job-boards.greenhouse.io/oddball/jobs/8237487003"
-    },
-    "simplify:abc-fitness:84229004-513c-418a-bba8-436867b3384f": {
-      "company": "ABC Fitness",
-      "company_size": null,
-      "first_seen": "2026-12-17",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "AI/ML/Data",
-        "degrees": [],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-17T00:00:00Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Data Conversion Analyst",
-      "uid": "simplify:abc-fitness:84229004-513c-418a-bba8-436867b3384f",
-      "url": "https://abcfinancial.wd5.myworkdayjobs.com/abcfinancialservices/job/Remote-United-States/Data-Conversion-Analyst_REQ-1696"
     },
     "simplify:red-hawk-technologies:39667119-9873-4056-9ab6-55558bf51c54": {
       "company": "Red Hawk Technologies",
@@ -1370,33 +1345,6 @@
       "uid": "simplify:ryan:e1c3fea7-6fd4-4f7d-8b4b-4705b90a4596",
       "url": "https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1"
     },
-    "simplify:weekday-ai:33ef5292-f99c-4a01-89fc-c928185a05dd": {
-      "company": "Weekday AI",
-      "company_size": null,
-      "first_seen": "2026-12-15",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's",
-          "Master's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-14T09:32:45Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Software Engineer - AI Expert",
-      "uid": "simplify:weekday-ai:33ef5292-f99c-4a01-89fc-c928185a05dd",
-      "url": "https://apply.workable.com/weekday-1/j/06CE642BF0/apply"
-    },
     "simplify:bnsf-railway:0ec07291-13ab-4c54-9e72-6cd5860c6f55": {
       "company": "BNSF Railway",
       "company_size": null,
@@ -1642,54 +1590,6 @@
       "title": "PLM Solutions Engineer",
       "uid": "ashby:fluidstack:8fb2a52c-9d51-4291-91ba-45b06919417d",
       "url": "https://jobs.ashbyhq.com/fluidstack/8fb2a52c-9d51-4291-91ba-45b06919417d"
-    },
-    "simplify:powerschool-group:d062290a-e9c2-4f17-86d9-cb19e959476e": {
-      "company": "PowerSchool Group",
-      "company_size": null,
-      "first_seen": "2026-12-02",
-      "locations": [
-        "Plano, TX"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-01T00:00:00Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "Associate Software Engineer",
-      "uid": "simplify:powerschool-group:d062290a-e9c2-4f17-86d9-cb19e959476e",
-      "url": "https://careers-powerschool.icims.com/jobs/53182/job?mobile=true&needsRedirect=false"
-    },
-    "greenhouse:spacex:8946183002": {
-      "company": "SpaceX",
-      "company_size": "L",
-      "first_seen": "2026-11-30",
-      "locations": [
-        "Austin, TX"
-      ],
-      "meta": {
-        "feed": "greenhouse:spacex",
-        "posted_at_field": "first_published"
-      },
-      "posted_at": "2026-11-30T20:20:54Z",
-      "remote": false,
-      "source": "greenhouse",
-      "tags": [
-        "loc-acceptable",
-        "watchlist"
-      ],
-      "title": "Application Security Engineer, X Money",
-      "uid": "greenhouse:spacex:8946183002",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8946183002?gh_jid=8946183002"
     }
   }
 }

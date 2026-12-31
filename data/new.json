@@ -1,28 +1,33 @@
 {
-  "run_at": "2026-12-30T19:33:08Z",
+  "run_at": "2026-12-31T17:17:55Z",
   "count": 1,
   "jobs": [
     {
-      "company": "Horizon3.ai",
-      "company_size": "M",
-      "first_seen": "2026-12-30",
+      "company": "Q2",
+      "company_size": null,
+      "first_seen": "2026-12-31",
       "locations": [
-        "Remote, US"
+        "Austin, TX",
+        "Lincoln, NE"
       ],
       "meta": {
-        "feed": "ashby:horizon3ai",
-        "workplace_type": "Remote"
+        "category": "Software",
+        "degrees": [
+          "Bachelor's"
+        ],
+        "feed": "simplify",
+        "sponsorship": "Other"
       },
-      "posted_at": "2026-12-30T17:52:31Z",
-      "remote": true,
-      "source": "ashby",
+      "posted_at": "2026-12-30T00:00:00Z",
+      "remote": false,
+      "source": "simplify",
       "tags": [
-        "loc-preferred",
-        "watchlist"
+        "loc-acceptable",
+        "simplify"
       ],
-      "title": "Software Engineer, Partner Integrations",
-      "uid": "ashby:horizon3ai:17176038-68a7-458d-a5ed-17ed3b883060",
-      "url": "https://jobs.ashbyhq.com/horizon3ai/17176038-68a7-458d-a5ed-17ed3b883060"
+      "title": "Software Engineer",
+      "uid": "simplify:q2:fe34787e-74ec-469e-b5e5-06409210c67f",
+      "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-13280"
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
-  "run_at": "2026-12-30T19:33:08Z",
-  "run_date": "2026-12-30",
+  "run_at": "2026-12-31T17:17:55Z",
+  "run_date": "2026-12-31",
   "bootstrap": false,
-  "runtime_seconds": 8.4,
+  "runtime_seconds": 1.7,
   "totals": {
     "feeds": 29,
     "errored": 0,
-    "matching": 65,
+    "matching": 61,
     "new": 1,
     "reported_new": 1
   },
@@ -16,7 +16,7 @@
     "ashby:Zello": {
       "source": "ashby",
       "company": "Zello",
-      "fetched": 4,
+      "fetched": 3,
       "kept": 0,
       "new": 0,
       "error": null
@@ -48,9 +48,9 @@
     "ashby:horizon3ai": {
       "source": "ashby",
       "company": "Horizon3.ai",
-      "fetched": 169,
+      "fetched": 168,
       "kept": 1,
-      "new": 1,
+      "new": 0,
       "error": null
     },
     "ashby:isembard": {
@@ -112,7 +112,7 @@
     "greenhouse:affirm": {
       "source": "greenhouse",
       "company": "Affirm",
-      "fetched": 195,
+      "fetched": 194,
       "kept": 1,
       "new": 0,
       "error": null
@@ -136,7 +136,7 @@
     "greenhouse:clear": {
       "source": "greenhouse",
       "company": "CLEAR",
-      "fetched": 72,
+      "fetched": 70,
       "kept": 0,
       "new": 0,
       "error": null
@@ -144,7 +144,7 @@
     "greenhouse:fervoenergy": {
       "source": "greenhouse",
       "company": "Fervo Energy",
-      "fetched": 62,
+      "fetched": 59,
       "kept": 1,
       "new": 0,
       "error": null
@@ -152,7 +152,7 @@
     "greenhouse:fourhands": {
       "source": "greenhouse",
       "company": "Four Hands",
-      "fetched": 21,
+      "fetched": 22,
       "kept": 0,
       "new": 0,
       "error": null
@@ -160,7 +160,7 @@
     "greenhouse:neuralink": {
       "source": "greenhouse",
       "company": "Neuralink",
-      "fetched": 76,
+      "fetched": 75,
       "kept": 0,
       "new": 0,
       "error": null
@@ -168,7 +168,7 @@
     "greenhouse:onenergy": {
       "source": "greenhouse",
       "company": "ON.energy",
-      "fetched": 35,
+      "fetched": 33,
       "kept": 0,
       "new": 0,
       "error": null
@@ -200,8 +200,8 @@
     "greenhouse:spacex": {
       "source": "greenhouse",
       "company": "SpaceX",
-      "fetched": 3632,
-      "kept": 2,
+      "fetched": 3655,
+      "kept": 1,
       "new": 0,
       "error": null
     },
@@ -240,9 +240,9 @@
     "simplify": {
       "source": "simplify",
       "company": null,
-      "fetched": 17991,
-      "kept": 51,
-      "new": 0,
+      "fetched": 17966,
+      "kept": 48,
+      "new": 1,
       "error": null
     }
   }
