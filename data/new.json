@@ -1,33 +1,5 @@
 {
-  "run_at": "2026-12-31T17:17:55Z",
-  "count": 1,
-  "jobs": [
-    {
-      "company": "Q2",
-      "company_size": null,
-      "first_seen": "2026-12-31",
-      "locations": [
-        "Austin, TX",
-        "Lincoln, NE"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-30T00:00:00Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "Software Engineer",
-      "uid": "simplify:q2:fe34787e-74ec-469e-b5e5-06409210c67f",
-      "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-13280"
-    }
-  ]
+  "run_at": "2027-01-01T17:32:51Z",
+  "count": 0,
+  "jobs": []
 }

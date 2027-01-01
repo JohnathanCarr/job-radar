@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-12-31T17:17:55Z",
-  "count": 61,
+  "run_at": "2027-01-01T17:32:51Z",
+  "count": 55,
   "jobs": {
     "simplify:q2:fe34787e-74ec-469e-b5e5-06409210c67f": {
       "company": "Q2",
@@ -136,84 +136,6 @@
       "title": "A/AI Machine Learning Engineer - Enterprise Business Services",
       "uid": "simplify:lockheed-martin:3b10814e-767c-43f1-9b1e-62bb4837ad5a",
       "url": "https://lockheedmartin.eightfold.ai/careers/job/996477966218"
-    },
-    "simplify:lockheed-martin:98731328-40bc-46f2-9223-b5a3f90d84f0": {
-      "company": "Lockheed Martin",
-      "company_size": null,
-      "first_seen": "2026-12-26",
-      "locations": [
-        "Fort Worth, TX"
-      ],
-      "meta": {
-        "category": "AI/ML/Data",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-25T19:55:24Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "Data Analyst Early Career",
-      "uid": "simplify:lockheed-martin:98731328-40bc-46f2-9223-b5a3f90d84f0",
-      "url": "https://lockheedmartin.eightfold.ai/careers/job/996478012766"
-    },
-    "simplify:lockheed-martin:b2c976b2-7753-4159-94f9-00cc6b62d289": {
-      "company": "Lockheed Martin",
-      "company_size": null,
-      "first_seen": "2026-12-26",
-      "locations": [
-        "Fort Worth, TX"
-      ],
-      "meta": {
-        "category": "AI/ML/Data",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-25T19:55:23Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "Data Scientist Asc – Early Career",
-      "uid": "simplify:lockheed-martin:b2c976b2-7753-4159-94f9-00cc6b62d289",
-      "url": "https://lockheedmartin.eightfold.ai/careers/job/996477990513"
-    },
-    "simplify:lockheed-martin:c25be901-0050-4a54-832c-fc93bc9eaa2d": {
-      "company": "Lockheed Martin",
-      "company_size": null,
-      "first_seen": "2026-12-26",
-      "locations": [
-        "Fort Worth, TX"
-      ],
-      "meta": {
-        "category": "AI/ML/Data",
-        "degrees": [
-          "Bachelor's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-25T19:55:23Z",
-      "remote": false,
-      "source": "simplify",
-      "tags": [
-        "loc-acceptable",
-        "simplify"
-      ],
-      "title": "Data Analyst Early Career - GRS/Core-LMLS Aero Segment",
-      "uid": "simplify:lockheed-martin:c25be901-0050-4a54-832c-fc93bc9eaa2d",
-      "url": "https://lockheedmartin.eightfold.ai/careers/job/996478012796"
     },
     "simplify:ibm:d3342a94-dae3-44ee-9b1d-9a9f00676599": {
       "company": "IBM",
@@ -1050,30 +972,6 @@
       "uid": "simplify:oddball:061a5864-d312-4108-9c2f-d286f7ded3dd",
       "url": "https://job-boards.greenhouse.io/oddball/jobs/8237487003"
     },
-    "simplify:red-hawk-technologies:39667119-9873-4056-9ab6-55558bf51c54": {
-      "company": "Red Hawk Technologies",
-      "company_size": null,
-      "first_seen": "2026-12-17",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-16T23:21:45Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "AI Engineer Entry Level",
-      "uid": "simplify:red-hawk-technologies:39667119-9873-4056-9ab6-55558bf51c54",
-      "url": "https://redhawktechnologies.applytojob.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level"
-    },
     "simplify:neurohire-ai:dcf2b5e7-2e15-4480-bba2-7ceb8bf1d018": {
       "company": "neurohire.ai",
       "company_size": null,
@@ -1099,28 +997,6 @@
       "title": "AI & ML Engineer",
       "uid": "simplify:neurohire-ai:dcf2b5e7-2e15-4480-bba2-7ceb8bf1d018",
       "url": "https://apply.workable.com/neurohire-dot-a-i/j/05C3F4EF3F/apply"
-    },
-    "greenhouse:fervoenergy:4528771009": {
-      "company": "Fervo Energy",
-      "company_size": "M",
-      "first_seen": "2026-12-17",
-      "locations": [
-        "Golden, CO, Houston, TX, Oakland, CA"
-      ],
-      "meta": {
-        "feed": "greenhouse:fervoenergy",
-        "posted_at_field": "first_published"
-      },
-      "posted_at": "2026-12-01T17:00:37Z",
-      "remote": false,
-      "source": "greenhouse",
-      "tags": [
-        "loc-preferred",
-        "watchlist"
-      ],
-      "title": "Agentic AI Engineer",
-      "uid": "greenhouse:fervoenergy:4528771009",
-      "url": "https://job-boards.greenhouse.io/fervoenergy/jobs/4528771009"
     },
     "ashby:quora:cf34f80e-fe5c-454d-bc9a-4c59993ffda0": {
       "company": "Quora",
@@ -1344,33 +1220,6 @@
       "title": "Full Stack AI Engineer",
       "uid": "simplify:ryan:e1c3fea7-6fd4-4f7d-8b4b-4705b90a4596",
       "url": "https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1"
-    },
-    "simplify:bnsf-railway:0ec07291-13ab-4c54-9e72-6cd5860c6f55": {
-      "company": "BNSF Railway",
-      "company_size": null,
-      "first_seen": "2026-12-11",
-      "locations": [
-        "Remote in USA"
-      ],
-      "meta": {
-        "category": "Software",
-        "degrees": [
-          "Bachelor's",
-          "Master's"
-        ],
-        "feed": "simplify",
-        "sponsorship": "Other"
-      },
-      "posted_at": "2026-12-11T08:02:33Z",
-      "remote": true,
-      "source": "simplify",
-      "tags": [
-        "loc-preferred",
-        "simplify"
-      ],
-      "title": "Product – Platform & Enterprise Full Stack Software Engineer",
-      "uid": "simplify:bnsf-railway:0ec07291-13ab-4c54-9e72-6cd5860c6f55",
-      "url": "https://bnsf.jobs2web.com/job/REMOTE-Product,-Platform-&-Enterprise-Full-Stack-Software-Engineer-III-(Remote-US)-US-76131/1413334400/?ats=successfactors"
     },
     "simplify:pathward:047a78e5-b88c-4c90-8614-dd43ab6e23f6": {
       "company": "Pathward",
