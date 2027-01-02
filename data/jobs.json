@@ -1,6 +1,6 @@
 {
-  "run_at": "2027-01-01T17:32:51Z",
-  "count": 55,
+  "run_at": "2027-01-02T16:22:29Z",
+  "count": 54,
   "jobs": {
     "simplify:q2:fe34787e-74ec-469e-b5e5-06409210c67f": {
       "company": "Q2",
@@ -1415,30 +1415,6 @@
       "title": "Data Analyst",
       "uid": "simplify:neurohire-ai:7d129901-669c-47f8-bef9-b772926f4811",
       "url": "https://apply.workable.com/neurohire-dot-a-i/j/EFA503D5EE/apply"
-    },
-    "ashby:fluidstack:8fb2a52c-9d51-4291-91ba-45b06919417d": {
-      "company": "Fluidstack",
-      "company_size": "M",
-      "first_seen": "2026-12-03",
-      "locations": [
-        "Austin, TX",
-        "Phoenix, AZ",
-        "U.S. Remote"
-      ],
-      "meta": {
-        "feed": "ashby:fluidstack",
-        "workplace_type": "OnSite"
-      },
-      "posted_at": "2026-12-02T16:04:28Z",
-      "remote": true,
-      "source": "ashby",
-      "tags": [
-        "loc-preferred",
-        "watchlist"
-      ],
-      "title": "PLM Solutions Engineer",
-      "uid": "ashby:fluidstack:8fb2a52c-9d51-4291-91ba-45b06919417d",
-      "url": "https://jobs.ashbyhq.com/fluidstack/8fb2a52c-9d51-4291-91ba-45b06919417d"
     }
   }
 }
